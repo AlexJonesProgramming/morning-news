@@ -295,8 +295,19 @@ def live_url(day: dt.date) -> tuple[str, bool]:
         time.sleep(10)
 
 
+def wait_for_sections(day: dt.date, seconds: int = 240) -> None:
+    """Section jobs normally finish first; after a wake-from-sleep catch-up they may still be running."""
+    deadline = time.time() + seconds
+    while time.time() < deadline:
+        if all((DATA / day.isoformat() / f"{key}.json").is_file() for key, _, _ in SECTIONS):
+            return
+        time.sleep(10)
+
+
 def build(publish: bool = True) -> None:
     day = today()
+    if publish:
+        wait_for_sections(day)
     stamp = dt.datetime.now().strftime("%-I:%M %p").lower()
     long_date = day.strftime("%A, %B %-d, %Y")
     body, summary = build_day(day)
