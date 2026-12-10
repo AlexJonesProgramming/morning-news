@@ -179,7 +179,7 @@ h1{font:700 38px/1.1 Georgia,"Times New Roman",serif;margin:6px 0 0;letter-spaci
 nav{position:sticky;top:0;background:var(--bg);padding:12px 0;display:flex;gap:8px;flex-wrap:wrap;border-bottom:1px solid var(--line);z-index:2}
 nav a{font-size:14px;text-decoration:none;color:var(--ink);background:var(--chip);padding:6px 12px;border-radius:999px}
 nav a .n{color:var(--muted);margin-left:4px}
-section{padding-top:34px}
+section{padding-top:34px;scroll-margin-top:52px}
 h2{font:700 26px/1.2 Georgia,"Times New Roman",serif;margin:0}
 .sub{color:var(--muted);font-size:14px;margin:2px 0 14px}
 h3{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:22px 0 8px}
