@@ -1,0 +1,62 @@
+{
+  "section": "movies",
+  "groups": [
+    {
+      "heading": "New and changed release dates",
+      "items": [
+        {
+          "title": "ViQueens",
+          "meta": "May 7, 2027",
+          "summary": "Ketchup Entertainment has dated the animated Viking adventure for a wide US release, a new date logged by The Numbers on December 8. One calendar listing (timefeed.ai) says it was originally scheduled for November 20, 2026, which The Numbers does not mention.",
+          "url": "https://www.the-numbers.com/movies/release-schedule-changes",
+          "source": "The Numbers"
+        }
+      ]
+    },
+    {
+      "heading": "Opening this weekend",
+      "items": [
+        {
+          "title": "Zero A.D.: The Birth of Christ",
+          "meta": "December 11, 2026 - Angel Studios",
+          "summary": "PG-13 Nativity thriller from Sound of Freedom director Alejandro Monteverde recounting the Massacre of the Innocents; box office trackers call it the weekend's only new wide release.",
+          "url": "https://boxofficewatch.com/analysis/week-50",
+          "source": "Box Office Watch"
+        },
+        {
+          "title": "George Michael: The Faith Tour",
+          "meta": "December 11, 2026 - Bleecker Street",
+          "summary": "Concert film built from a 14-camera 35mm shoot of the Faith tour over two nights; The Numbers and Box Office Mojo list it as wide and Bleecker Street bills it as in theaters everywhere, though box office previews do not count it as a wide opener.",
+          "url": "https://bleeckerstreetmedia.com/george-michael-the-faith-tour",
+          "source": "Bleecker Street"
+        },
+        {
+          "title": "Elsinore (wide expansion)",
+          "meta": "December 11, 2026 - Focus Features",
+          "summary": "The film with Andrew Scott as Hamlet expands nationwide after a limited run; it was at 85 percent on Rotten Tomatoes as of December 8.",
+          "url": "https://shortlist.watch/blog/what-to-watch-this-weekend-december-11-2026",
+          "source": "Shortlist"
+        },
+        {
+          "title": "The Odyssey (re-release)",
+          "meta": "December 11, 2026 - Universal",
+          "summary": "Christopher Nolan's July release returns to theaters, including IMAX and 70mm, a week before Avengers: Doomsday and Dune: Part Three; The Numbers lists the re-release as wide.",
+          "url": "https://www.the-numbers.com/movies/release-schedule",
+          "source": "The Numbers"
+        },
+        {
+          "title": "Project Hail Mary (re-release)",
+          "meta": "December 11, 2026 - Amazon MGM Studios",
+          "summary": "The Ryan Gosling sci-fi adventure also comes back to theaters and IMAX this weekend, listed as a wide re-release by The Numbers and Box Office Mojo.",
+          "url": "https://www.boxofficemojo.com/calendar/2026-12-11/",
+          "source": "Box Office Mojo"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Variety, The Hollywood Reporter and TheWrap release-date coverage was not checked directly, only via search results",
+    "Deadline release-dates tag page returned nothing newer than November 10, so recent Deadline stories may be missing",
+    "Studio announcement pages were not checked"
+  ]
+}

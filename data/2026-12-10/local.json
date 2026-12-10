@@ -1,0 +1,109 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "Inbound Parkway East down to one lane overnight in the Bathtub",
+          "meta": "9:00 PM Thursday, December 10 through 5:00 AM Friday, weather permitting; westbound I-376 between Grant Street (Exit 71A) and the I-279 Fort Duquesne Bridge/North Shore (Exit 70C) interchanges",
+          "summary": "PennDOT says westbound (inbound) I-376 will be reduced to a single lane in the Bathtub area for demolition and reconstruction work on the flood control project.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/westbound-i-376--bathtub--flood-control-project-overnight-restri",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Fort Pitt Bridge and Tunnel outbound lane restriction overnight",
+          "meta": "10:00 PM Thursday, December 10 until 4:00 AM Friday, weather permitting; westbound (outbound) I-376 across the Fort Pitt Bridge and through the tunnel",
+          "summary": "PennDOT crews will do electrical work under a single lane restriction on outbound I-376 across the Fort Pitt Bridge and through the Fort Pitt Tunnel.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-fort-pitt-bridge--tunnel-overnight-lane-restrictions-thurs0",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "River Avenue closed for construction on the North Shore",
+          "meta": "Listed as active on the morning of December 10; River Ave both directions between I-279/E General Robinson St and Hope Street",
+          "summary": "WPXI's traffic page lists River Avenue as closed for construction in both directions on the North Shore. The listing gives no end time.",
+          "url": "https://cmg-cmg-tv-10080-prod.cdn.arcpublishing.com/traffic/",
+          "source": "WPXI Traffic"
+        },
+        {
+          "title": "Single-lane restrictions on I-79 Saturday",
+          "meta": "Saturday (posted December 9); Interstate 79 in Robinson and Kennedy townships, Allegheny County",
+          "summary": "PennDOT is announcing single-lane restrictions on I-79 in Robinson and Kennedy townships on Saturday. Hours and direction were not shown in the listing.",
+          "url": "https://actapgh.org/2026/12/",
+          "source": "Airport Corridor Transportation Association (PennDOT notice)"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Santa Claus is Coming to Ross",
+          "meta": "December 12, 2026, 11:00 AM - 2:00 PM, Ross Community Park, 1000 Ross Municipal Drive, Pittsburgh, PA 15237",
+          "summary": "Games, crafts, cookie decorating and a visit with Santa for kids. Registration is required, with the first 150 registrants accepted and a time slot chosen for the Santa visit.",
+          "url": "https://ross.pa.us/calendar.aspx?view=month&year=2026&month=12&CID=32,24,31,25,14",
+          "source": "Ross Township"
+        },
+        {
+          "title": "A Celtic Rock Christmas",
+          "meta": "Thursday, Dec. 10, 6-10:30 p.m., Velum Fermentation",
+          "summary": "A Celtic rock holiday show tonight at Velum Fermentation, listed in NEXTpittsburgh's weekend picks.",
+          "url": "https://nextpittsburgh.com/events/20-things-to-do-this-weekend-dec-10-13/",
+          "source": "NEXTpittsburgh"
+        },
+        {
+          "title": "The Muppet Christmas Carol on the Rangos Giant Cinema screen",
+          "meta": "7 pm, Dec. 11, Rangos Giant Cinema at the Kamin Science Center",
+          "summary": "Part of the holiday movie series on what the listing calls Pittsburgh's largest screen. The Polar Express 3D also plays Dec. 12 and 13, and a Frozen Sing-Along runs at 10 am and 12:15 pm on Dec. 12 and 13.",
+          "url": "https://www.northernconnectionmag.com/post/december-happenings",
+          "source": "Northern Connection Magazine"
+        },
+        {
+          "title": "Winter Heat at Carnegie Museum of Art",
+          "meta": "Friday, Dec. 11, 8 p.m., Carnegie Museum of Art",
+          "summary": "A late-night event tied to the 59th Carnegie International, with music and art as the museum stays open late.",
+          "url": "https://www.pittsburghmagazine.com/things-to-do-this-weekend-in-pittsburgh/",
+          "source": "Pittsburgh Magazine"
+        },
+        {
+          "title": "Highmark Holiday Pops",
+          "meta": "Dec 11 - Dec 20, Heinz Hall",
+          "summary": "The Pittsburgh Symphony Orchestra plays a run of holiday concerts, with nine performances to choose from.",
+          "url": "https://www.steelcitycellar.com/pittsburgh/this-weekend",
+          "source": "Steel City Cellar"
+        },
+        {
+          "title": "Lawrenceville Cookie Tour",
+          "meta": "Dec. 12, Butler Street and Penn Avenue",
+          "summary": "The 30th annual tour from Lawrenceville Together, with free cookies for holiday shoppers at participating small businesses.",
+          "url": "https://www.pittsburghmagazine.com/things-to-do-this-weekend-in-pittsburgh/",
+          "source": "Pittsburgh Magazine"
+        },
+        {
+          "title": "Sounds of the Season concert",
+          "meta": "7:30 pm, Saturday, Dec. 12, New Hazlett Theater",
+          "summary": "A holiday concert at the New Hazlett Theater on the North Side. The listing does not name the performers.",
+          "url": "https://www.northernconnectionmag.com/post/december-happenings",
+          "source": "Northern Connection Magazine"
+        },
+        {
+          "title": "Pittsburgh Record Fest",
+          "meta": "Sunday, Dec. 13, 11 a.m.-7 p.m., Spirit",
+          "summary": "The holiday edition of the record fair, with vendors and shops selling vinyl, cassettes and CDs, plus local DJs and drink specials.",
+          "url": "https://nextpittsburgh.com/events/20-things-to-do-this-weekend-dec-10-13/",
+          "source": "NEXTpittsburgh"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Pittsburgh Regional Transit alerts (alerts page returned HTTP 404; service changes not checked)",
+    "West View Borough site (homepage loaded but showed no current news or notices)",
+    "PennDOT District 11 newsroom index (page loaded without the news list; only two advisories found via search, so I-279, McKnight Road and Route 19 work was not confirmed either way)",
+    "National Weather Service warnings for Allegheny County (not checked)",
+    "North Hills School District notices (not checked beyond the calendar)",
+    "Utility outages and boil-water notices for the Pittsburgh area (not checked)",
+    "TribLive North Hills, WESA, WTAE, KDKA and PublicSource (not checked directly)",
+    "Ross Township and City of Pittsburgh announcements (not checked directly)"
+  ]
+}

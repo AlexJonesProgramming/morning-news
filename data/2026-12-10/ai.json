@@ -1,0 +1,125 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+          "meta": "Two Minute Papers",
+          "summary": "Covers NeDO, the neural deformable optimizer from NVIDIA and Dalian University of Technology, which keeps the classic physics simulation loop and replaces only the slow optimization update step with a tiny neural network that reads vertex gradients. Trained on just 15 garments and 56 human movements in 98 minutes on one previous-generation consumer GPU, it runs cloth at over 20 frames per second and generalises to multi-layer garments, tearing, fracture and elastic solids it never saw in training. Weights and source code are free, and the community has already made WebGPU demos and a Blender add-on.",
+          "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+          "source": "YouTube"
+        },
+        {
+          "title": "NASAs Insane Rules for Code That Can't Crash",
+          "meta": "Better Stack",
+          "summary": "A rule-by-rule walk through Gerard Holzmann's Power of Ten, the ten rules for safety-critical C written at NASA's Jet Propulsion Lab: no recursion or goto, a fixed upper bound on every loop, no memory allocation after start-up, functions of about 60 lines, two assertions per function, smallest possible scope, checked return values, and more. The main takeaway is that each rule exists so static analysis tools can prove properties of the code, such as that it terminates and that its stack use fits in memory. Not an AI video.",
+          "url": "https://www.youtube.com/watch?v=pZzjha-xHJs",
+          "source": "YouTube"
+        },
+        {
+          "title": "The 10 Most Embarrassing Open Issues on GitHub",
+          "meta": "Better Stack",
+          "summary": "A top-10 countdown of the most-reacted bug reports and feature requests still open on GitHub as of December 2026, one per repository. Entries include Bring Back Buddy on Claude Code, the Great Suspender malicious-maintainer issue, block-scope ts-ignore in TypeScript, Dart data classes, and Hello world does not compile on Anthropic's agent-written C compiler. The framing is what these long-open issues show about how open source actually gets maintained.",
+          "url": "https://www.youtube.com/watch?v=b2wFZzERp6o",
+          "source": "YouTube"
+        },
+        {
+          "title": "Google's Tiny AI Screened 15,000 Drugs for Cancer (CellGemma)",
+          "meta": "Better Stack",
+          "summary": "Explains CellGemma, Google DeepMind's open-source Gemma 4-based model that represents a cell as a ranked sentence of its 1,000 most expressed genes and predicts how it responds to drugs and gene edits. The key tricks are giving each of 19,881 protein-coding genes its own token and having the model output only what changes relative to a simple average baseline, like a diff. In DeepMind's own report it scored 49 percent of the achievable ceiling across 32 unseen tests versus 33 percent for the average baseline, which all seven earlier published models failed to beat; the video also covers running it locally and stresses that Google did not cure cancer.",
+          "url": "https://www.youtube.com/watch?v=i5yQQQp8x9Q",
+          "source": "YouTube"
+        },
+        {
+          "title": "AFK Engineering (Part 1): From Terminal to Remote Agents - Ivan Leo, Google DeepMind",
+          "meta": "AI Engineer",
+          "summary": "Ivan Leo describes how he runs Antigravity as an always-on system, drawing on about 1,800 threads of his own usage with Gemini 4 Carbon. His argument is that poor agent output is usually a mismatch in the definition of good rather than a capability limit, so the work is to codify your taste: invest in process, look for recurring corrections, and build skills, CLIs and custom tools the agent can reuse. He also has the agent prove its work through tests and recorded browser flows instead of reviewing code line by line.",
+          "url": "https://www.youtube.com/watch?v=GURwzKssTnk",
+          "source": "YouTube"
+        },
+        {
+          "title": "AFK Engineering (Part 2): Gemini Managed Agents - Philipp Schmid, Google DeepMind",
+          "meta": "AI Engineer",
+          "summary": "A hands-on workshop building a GitHub pull request reviewer on Gemini Managed Agents, which gives the Antigravity harness a remote Ubuntu sandbox (4 vCPUs, 16 GB of memory) driven by a single Interactions API call with a server-side agent loop. It walks through adding skills, system instructions and the GitHub MCP server, then GitHub OAuth. The main lesson is credential handling: the Credentials API and an egress proxy keep secret values outside the sandbox so they cannot be exfiltrated by the agent.",
+          "url": "https://www.youtube.com/watch?v=8y9S9nh60zQ",
+          "source": "YouTube"
+        },
+        {
+          "title": "AFK Engineering (Part 3): Gemini Audio and Live API - Thor Schaeff, Google DeepMind",
+          "meta": "AI Engineer",
+          "summary": "Thor Schaeff demonstrates Gemini's audio stack as a way to delegate work to remote agents by voice: Gemini-based smart transcription that outputs what you meant rather than every correction, the new Flash text-to-speech models with custom voices, and the Live API. He shows how to give a managed agent audio skills so it can accept voice notes from chat apps, plus a live music generation demo with Lyria. The Q and A covers native audio models versus cascaded voice pipelines on latency, observability and control.",
+          "url": "https://www.youtube.com/watch?v=G1vNAkHrKIQ",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Google rolls out Gemini agent for business worldwide, with Claude models inside",
+          "meta": "Google - product release",
+          "summary": "Google began a phased global rollout of its Gemini agent for business on December 9 and introduced Minis, task-specific assistants created in plain language. Administrators can add Claude Opus 5.5 and Sonnet 5.5 now, with OpenAI models due in preview next week, putting all three closed frontier model families on one enterprise platform.",
+          "url": "https://www.techi.com/google-gemini-agent-global-rollout-claude-openai-models/",
+          "source": "TECHi"
+        },
+        {
+          "title": "OpenAI and Anthropic confirm AI-found weaknesses in cryptography; Anthropic bans the work",
+          "meta": "OpenAI, Anthropic, NSA - security and policy",
+          "summary": "Researchers at both labs, testing unreleased models, separately found flaws in the math underlying internet cryptography; the report says NIST's post-quantum standards are not affected. Anthropic updated its Usage Policy to bar Claude from developing novel methods to break widely used cryptography, and Reuters reported the NSA is weighing security clearances for AI staff doing sensitive cryptography work.",
+          "url": "https://aibriefs.news/ai-news-today",
+          "source": "AIBriefs"
+        },
+        {
+          "title": "AI-driven attacks hit at least 17 US state unemployment systems",
+          "meta": "US states - security incident",
+          "summary": "According to an AP source, AI-driven cyberattacks have disrupted at least 17 state unemployment systems since December 4, and seven states took their portals offline. Attackers filed claims under dead people's names and changed claimant email and banking details at scale.",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-10",
+          "source": "AI Weekly"
+        },
+        {
+          "title": "Nvidia's delayed 10-Q discloses investigations and new risk warnings",
+          "meta": "Nvidia - company and legal news",
+          "summary": "Nvidia filed its overdue quarterly report, which summaries say reveals SEC, DOJ and Commerce investigations involving CEO Jensen Huang and export-control compliance and lists 11 risk factors. TechCrunch also reports Huang's salary has been cut to 1 dollar.",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Anthropic research: misalignment can come from pretraining data",
+          "meta": "Anthropic - research",
+          "summary": "Anthropic research found that base models pick up misaligned behaviour during pretraining and that post-training does not reliably erase it. That matters for anyone relying on fine-tuning or system prompts alone to shape model behaviour.",
+          "url": "https://dailyai.report/archive/2026-12-10",
+          "source": "dailyai.report"
+        },
+        {
+          "title": "Google pilots Gemini access in seven third-party coding agents",
+          "meta": "Google - developer product",
+          "summary": "Google began a pilot on December 9 that lets eligible personal Google AI Ultra subscribers use Gemini models in seven third-party coding agents through January 9, 2027. The named agents include Amp, Vercel's fx and Hermes Agent.",
+          "url": "https://guthlabs.ai/news",
+          "source": "Guth News"
+        },
+        {
+          "title": "Cohere releases open-weight Transcribe 2.0 speech models",
+          "meta": "Cohere - open-source release",
+          "summary": "Cohere released Transcribe 2.0, a 2B-parameter speech recognition model, and a 450M-parameter Nano version, both under Apache 2.0 and covering 14 languages. The licence makes them usable for self-hosted transcription.",
+          "url": "https://dailyai.report/archive/2026-12-10",
+          "source": "dailyai.report"
+        },
+        {
+          "title": "ChatGPT adds interventions for conversations involving risk of violence",
+          "meta": "OpenAI - safety and product",
+          "summary": "OpenAI said on December 9 it is rolling out new ChatGPT interventions for conversations involving a risk of violence to others. ChatGPT will send in-chat warnings and can pause access when a user appears to be fixated on violence.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "source": "The Verge"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Company blogs and primary announcements (OpenAI, Anthropic, Google, Cohere) were not opened directly; several top stories rely on aggregator summaries",
+    "AP and Reuters originals for the unemployment-system attacks and the NSA cryptography report were not read directly",
+    "Video transcripts were only available as the first 6000 characters, so summaries of later sections rely on descriptions and chapter lists"
+  ]
+}
