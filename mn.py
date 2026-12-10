@@ -282,13 +282,13 @@ def git(*args: str) -> subprocess.CompletedProcess:
     return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True, timeout=120)
 
 
-def live_url(day: dt.date) -> tuple[str, bool]:
-    """Pick the URL to send and say whether today's page is confirmed live there."""
-    marker = f'data-date="{day.isoformat()}"'
+def live_url(build_id: str) -> tuple[str, bool]:
+    """Pick the URL to send and say whether THIS build is confirmed live there."""
+    marker = f'data-date="{build_id}"'
     deadline = time.time() + 150
     while True:
         for url in (CUSTOM_URL, FALLBACK_URL):
-            if marker in curl(url, timeout=15):
+            if marker in curl(f"{url}?b={int(time.time())}", timeout=15):
                 return url, True
         if time.time() > deadline:
             return FALLBACK_URL, False
@@ -310,13 +310,15 @@ def build(publish: bool = True) -> None:
         wait_for_sections(day)
     stamp = dt.datetime.now().strftime("%-I:%M %p").lower()
     long_date = day.strftime("%A, %B %-d, %Y")
+    # Unique per build, so a stale copy of today's page never passes the live check.
+    build_id = dt.datetime.now().strftime("%Y-%m-%dT%H%M%S")
     body, summary = build_day(day)
 
     DOCS.joinpath("archive").mkdir(parents=True, exist_ok=True)
     DOCS.joinpath(".nojekyll").write_text("", encoding="utf-8")
     DOCS.joinpath("index.html").write_text(
         page(f"Morning news: {long_date}", "Morning news", long_date, "", body,
-             f'Built at {stamp} Eastern. <a href="archive/">Earlier days</a>', day.isoformat()),
+             f'Built at {stamp} Eastern. <a href="archive/">Earlier days</a>', build_id),
         encoding="utf-8")
     DOCS.joinpath("archive", f"{day.isoformat()}.html").write_text(
         page(f"Morning news: {long_date}", "Morning news", long_date, "", body,
@@ -342,7 +344,7 @@ def build(publish: bool = True) -> None:
         if push.returncode != 0:
             problems.append("push to GitHub failed: " + push.stderr.strip()[:200])
         else:
-            url, confirmed = live_url(day)
+            url, confirmed = live_url(build_id)
             if not confirmed:
                 problems.append("the page was pushed but had not gone live after 2.5 minutes; it may be a minute behind")
 
