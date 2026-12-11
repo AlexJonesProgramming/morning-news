@@ -1,0 +1,114 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "I-279 and Fort Duquesne Bridge ramp closures Saturday morning",
+          "meta": "Saturday, December 12, 6:00 AM to noon, City of Pittsburgh, weather permitting",
+          "summary": "For inspection work, PennDOT will close the northbound I-279 Exit 70B off-ramp toward the 10th Street Bypass, Convention Center and Strip District, and the Fort Duquesne Boulevard on-ramp to the Fort Duquesne Bridge. Access to Fort Duquesne Boulevard at the split stays open.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/fort-duquesne-bridge-ramp-inspection-activities-saturday-in-pitt",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Ross commissioners approve half-mill property tax increase for 2027",
+          "meta": "Approved December 7; applies to Ross Township property owners for 2027",
+          "summary": "Ross commissioners adopted a $50.6 million 2027 budget and raised the township rate from 4 to 4.5 mills, a 12.5% increase, on a 7-2 vote. A property at the $134,700 median assessed value will pay $67.35 more, going from $538.80 to $606.15.",
+          "url": "https://community.triblive.com/news/4201337",
+          "source": "TribLive"
+        },
+        {
+          "title": "Eastbound Parkway East down to one lane Sunday",
+          "meta": "Sunday, December 13, 6:00 AM to 3:00 PM, eastbound I-376 between Grant Street (Exit 71A) and Forbes Avenue/Oakland (Exit 72A), weather permitting",
+          "summary": "PennDOT will restrict eastbound I-376 to a single lane for overhead sign inspection work.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-east-restrictions-sunday-morning-in-pittsburgh-",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Parkway East overnight lane closures next week near the Squirrel Hill Tunnel",
+          "meta": "Monday through Thursday nights, December 14-17, I-376 between the Squirrel Hill Tunnel and Edgewood/Swissvale (Exit 77), weather permitting",
+          "summary": "Waterline installation will require overnight single-lane closures in each direction. The PennDOT release gives the hours as 9:00 PM to 5:00 PM, which appears to be a typo in the source.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-east-overnight-lane-restrictions-next-week-in-pitt",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Overnight single-lane restrictions on I-79 at Route 60 end tonight",
+          "meta": "Through Friday night, December 11, 7:00 PM to 6:00 AM, I-79 both directions at the Route 60 Moon Run/Crafton interchange (Exit 60 A/B), weather permitting",
+          "summary": "Crews are replacing compression seals on the bridges carrying I-79 over Route 60 in Robinson and Kennedy townships. Friday is the last scheduled night.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/interstate-79-overnight-operations-begin-wednesday-in-allegheny-",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Periodic closures listed on Jacks Run Road and Bascom Avenue in Ross",
+          "meta": "Ross Township; the county page gives no dates",
+          "summary": "Allegheny County's projects and closures page lists periodic closures on Jacks Run Road between 312 and 344 for West View Water Authority water line work, and on Bascom Avenue between Lucerne Avenue and Gamble Avenue for Columbia Gas line work.",
+          "url": "https://www.alleghenycounty.us/Projects-and-Initiatives/Public-Works/Projects-and-Closures",
+          "source": "Allegheny County"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Fire Fest at Grist House Craft Brewery",
+          "meta": "Saturday, Dec. 12, 12-10 p.m., Grist House Craft Brewery, Millvale",
+          "summary": "The Millvale brewery hosts its Fire Fest, a winter outdoor gathering with beer.",
+          "url": "https://nextpittsburgh.com/events/20-things-to-do-this-weekend-dec-10-13/",
+          "source": "NEXTpittsburgh"
+        },
+        {
+          "title": "14th Annual Handel's Messiah Sing-Along Concert",
+          "meta": "Saturday, Dec. 12, and Sunday, Dec. 13, 4 p.m., Calvary United Methodist Church",
+          "summary": "Annual audience sing-along performance of Handel's Messiah.",
+          "url": "https://nextpittsburgh.com/events/20-things-to-do-this-weekend-dec-10-13/",
+          "source": "NEXTpittsburgh"
+        },
+        {
+          "title": "A Musical Christmas Carol",
+          "meta": "Friday at 7 p.m., Saturday at 1 and 6 p.m., Sunday at 1 p.m., Byham Theater, Downtown Pittsburgh; select days through Dec. 23",
+          "summary": "Confluence Theater of Pittsburgh continues the longtime Pittsburgh CLO tradition with a staging that stars Denis O'Hare and includes traditional carols.",
+          "url": "https://community.triblive.com/c/south-side-news/news/4202636",
+          "source": "TribLive"
+        },
+        {
+          "title": "Holiday Unwrapped at Attack Theatre",
+          "meta": "Friday, Dec. 11, and Saturday, Dec. 12, 7 p.m. and 5 p.m., Attack Theatre",
+          "summary": "A light-hearted contemporary dance performance for the holidays, set to music ranging from classical and jazz to techno and klezmer.",
+          "url": "https://nextpittsburgh.com/events/20-things-to-do-this-weekend-dec-10-13/",
+          "source": "NEXTpittsburgh"
+        },
+        {
+          "title": "Holiday Community Day at the August Wilson African American Cultural Center",
+          "meta": "Saturday, Dec. 12, 12-4 p.m., August Wilson African American Cultural Center, Downtown",
+          "summary": "A free community day with Kwanzaa activities and drumming and dancing performances.",
+          "url": "https://nextpittsburgh.com/events/20-things-to-do-this-weekend-dec-10-13/",
+          "source": "NEXTpittsburgh"
+        },
+        {
+          "title": "Frozen on the Rangos Giant Cinema screen",
+          "meta": "Saturday and Sunday at 10 a.m. and 12:15 p.m., Rangos Giant Cinema at the Kamin Science Center, North Shore",
+          "summary": "The Science Center's weekend of holiday films includes special showings of Disney's Frozen.",
+          "url": "https://community.triblive.com/c/south-side-news/news/4202636",
+          "source": "TribLive"
+        },
+        {
+          "title": "Seth Meyers: Live",
+          "meta": "Saturday at 8 p.m., Citizens Live at the Wylie, Hill District",
+          "summary": "The late-night host performs stand-up in Pittsburgh.",
+          "url": "https://community.triblive.com/c/south-side-news/news/4202636",
+          "source": "TribLive"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "West View Borough site: homepage returned only the calendar, no news items; outcome of the borough council's Dec. 9 vote on the 2027 budget not found",
+    "Pittsburgh Regional Transit: news page URL returned 404; route-level alerts (including O1-Ross Flyer and O12-McKnight Flyer, which are listed as having alerts) not read",
+    "Ross Township events on Dec. 16 (gingerbread house) and Dec. 17 (Polar Express movie night): listed on the township calendar but time and venue not retrieved, so omitted",
+    "National Weather Service warnings, utility outages and boil-water notices for the North Hills not checked directly",
+    "North Hills School District notices not checked",
+    "WESA, Post-Gazette local, WTAE, KDKA, PublicSource, Pittsburgh City Paper not checked"
+  ]
+}

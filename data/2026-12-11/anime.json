@@ -1,0 +1,47 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Resident Evil Fragments animated anthology series announced",
+          "meta": "Animated anthology series, nine episodes - 2027",
+          "summary": "Announced at The Game Awards 2026, the nine-story anthology features episodes by MAPPA, Wit Studio and Orange and will debut in 2027. The first three episodes will be available with Resident Evil Requiem Anniversary Edition.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-10/resident-evil-fragments-animated-anthology-series-announced-featuring-episodes-by-mappa-wit-studio-/.244676",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "A Reincarnated Witch Spells Doom manga gets TV anime",
+          "meta": "TV series - 2027",
+          "summary": "Kadokawa announced on Friday that Tail Yuzuhara and sora's manga, about a girl reincarnated with only destructive spells, is getting a television anime next year. Atelier Peuplier is animating it.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
+          "source": "Anime News Network"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "Grotesqqque anime film to stream worldwide on Netflix",
+          "meta": "December 25, 2026 - worldwide streaming (Netflix)",
+          "summary": "Netflix announced on Thursday that it will exclusively stream Atsushi Nishigori's original omnibus anime film Grotesqqque (previously titled Grotesque) worldwide on December 25. An English-subtitled trailer was also released.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-10/netflix-streams-grotesqqque-anime-film-worldwide-on-december-25/.244654",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "The Fake Alchemist TV anime to premiere in 2027",
+          "meta": "2027 - TV premiere (Japan); no season or date given",
+          "summary": "Kadokawa announced that the previously announced television anime of Jiro Sugiura and Umemaru's The Fake Alchemist manga will premiere in 2027. A main visual and character visuals were also unveiled.",
+          "url": "https://www.animenewsnetwork.com/daily-briefs/2026-12-10/the-fake-alchemist-anime-reveals-visuals-2027-debut/.244655",
+          "source": "Anime News Network"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Crunchyroll News (https://www.crunchyroll.com/news) could not be fetched: the page returned an application error",
+    "Jump Festa 2027 has not happened yet (December 19-20), so there are no stage announcements to cover"
+  ]
+}

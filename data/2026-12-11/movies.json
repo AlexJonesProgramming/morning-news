@@ -1,0 +1,61 @@
+{
+  "section": "movies",
+  "groups": [
+    {
+      "heading": "New and changed release dates",
+      "items": [
+        {
+          "title": "Hollow",
+          "meta": "February 11, 2028",
+          "summary": "Sony has set a new theatrical date for the Sydney Sweeney-starring Sleepy Hollow project from LuckyChap, which Lindsey Anderson Beer is directing, producing and adapting from her debut novel.",
+          "url": "https://deadline.com/2026/12/sydney-sweeney-hollow-release-date-1237247246/",
+          "source": "Deadline"
+        }
+      ]
+    },
+    {
+      "heading": "Opening this weekend",
+      "items": [
+        {
+          "title": "Zero A.D.: The Birth of Christ",
+          "meta": "December 11, 2026 - Angel Studios",
+          "summary": "Alejandro Monteverde's biblical drama recounting the Massacre of the Innocents, with Jim Caviezel as Herod alongside Sam Worthington and Deva Cassel; several weekend previews call it the only new wide release of the weekend.",
+          "url": "https://boxofficewatch.com/analysis/week-50",
+          "source": "Box Office Watch"
+        },
+        {
+          "title": "Elsinore (wide expansion)",
+          "meta": "December 11, 2026 - Focus Features",
+          "summary": "Focus expands the film wide after a limited opening in November that averaged $40,000 per theater from six theaters.",
+          "url": "https://boxofficewatch.com/analysis/december-2026-preview",
+          "source": "Box Office Watch"
+        },
+        {
+          "title": "George Michael: The Faith Tour",
+          "meta": "December 11, 2026 - Bleecker Street",
+          "summary": "Music documentary featuring George Michael, listed as a wide release by The Numbers and Box Office Mojo.",
+          "url": "https://www.the-numbers.com/movies/release-schedule",
+          "source": "The Numbers"
+        },
+        {
+          "title": "The Odyssey (re-release)",
+          "meta": "December 11, 2026 - Universal",
+          "summary": "Christopher Nolan's film returns to theaters, including IMAX, a week before Dune: Part Three opens; The Numbers lists the re-release as wide.",
+          "url": "https://www.the-numbers.com/movies/release-schedule",
+          "source": "The Numbers"
+        },
+        {
+          "title": "Project Hail Mary (re-release)",
+          "meta": "December 11, 2026 - Amazon MGM Studios",
+          "summary": "The Ryan Gosling sci-fi adventure returns to theaters, including IMAX; The Numbers lists the re-release as wide.",
+          "url": "https://www.the-numbers.com/movies/release-schedule",
+          "source": "The Numbers"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Variety, The Hollywood Reporter and TheWrap release-date coverage was checked through search results only, not their own listing pages",
+    "Studio announcements were not checked directly"
+  ]
+}

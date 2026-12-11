@@ -1,0 +1,105 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "Orca Bots: Always-On AI Bots on Your Own Machine",
+          "meta": "Better Stack",
+          "summary": "A look at Orca Bots, a free, open-source always-on agent that runs on your own machine using an existing Claude Code or Codex plan and returns a pull request when mentioned in Slack or run on a schedule.",
+          "url": "https://www.youtube.com/watch?v=KIgVuvexq6Q",
+          "source": "YouTube"
+        },
+        {
+          "title": "OpenAI and Anthropic Won't Say What They Found",
+          "meta": "Better Stack",
+          "summary": "A tier list of math results such as P = NP and P = BQP that could break RSA, elliptic curve and post-quantum encryption, scored against seven parts of a typical stack, plus where the weaknesses OpenAI and Anthropic say they found would land.",
+          "url": "https://www.youtube.com/watch?v=-a6fWKrvdwA",
+          "source": "YouTube"
+        },
+        {
+          "title": "What Your AI Doesn't Know: The Latest Trends in Agent Searches - Jeffrey Pinner, Exa",
+          "meta": "AI Engineer",
+          "summary": "Jeffrey Pinner of Exa argues agents need a search layer on top of model memory, and uses Exa's ATLAS benchmark to compare keyword search with semantic retrieval and concise cited excerpts.",
+          "url": "https://www.youtube.com/watch?v=4P4T9fvAsmA",
+          "source": "YouTube"
+        },
+        {
+          "title": "Building a Safe Software Factory - Andrew Finch, Sonar",
+          "meta": "AI Engineer",
+          "summary": "Andrew Finch describes Sonar's four loops for trusting AI-generated code (pull request checks, verification after deployment, continuous maintenance and shared knowledge) and where engineers still need to intervene.",
+          "url": "https://www.youtube.com/watch?v=c3Zw3I_aowU",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Anthropic says misalignment risk has risen since August, still rates it low",
+          "meta": "Anthropic - safety policy update, Dec 10",
+          "summary": "Anthropic published two updates to its August 2026 Risk Report, saying catastrophic risk from misalignment has increased and it is less confident in its assessment, though the rating stays at low. It adds that without measures to slow the acceleration in AI R&D, its arguments may soon not support even a low rating.",
+          "url": "https://www.anthropic.com/responsible-scaling-policy",
+          "source": "Anthropic"
+        },
+        {
+          "title": "UK Court of Appeal rejects Getty's copyright appeal against Stability AI",
+          "meta": "Getty Images v Stability AI - legal ruling, Dec 10",
+          "summary": "Judges ruled that the Stable Diffusion model cannot be an infringing copy, dismissing Getty's appeal. The decision is a notable precedent in the UK for how copyright applies to trained model weights.",
+          "url": "https://www.law360.com/mlex/artificial-intelligence",
+          "source": "MLex"
+        },
+        {
+          "title": "House draft bill would require notice before open-weight model releases",
+          "meta": "US Congress - proposed legislation",
+          "summary": "A House draft bill would require developers to notify the Commerce Department before releasing open-weight models above a compute threshold, and the department could block a release it finds to be a serious national security risk. Another aggregator describes two House bills targeting open-weight AI, including KYC checks and weight-release bans.",
+          "url": "https://dailyai.report/archive/2026-12-10",
+          "source": "Daily AI Report"
+        },
+        {
+          "title": "Black Forest Labs buys mimic robotics and releases its first language model",
+          "meta": "Black Forest Labs - acquisition and model release, Dec 10",
+          "summary": "The FLUX developer acquired Zurich-based robot learning company mimic robotics in a nine-figure deal with no exact price disclosed. Aggregators also report it released Flung 8B, its first language model, built with the diffusion technique behind its Flux image generator.",
+          "url": "https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html",
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "GitHub Copilot adds programmatic tool calling in public preview",
+          "meta": "GitHub - product release, Dec 10",
+          "summary": "Opt-in programmatic tool calling is now in public preview for Copilot CLI, the Copilot app and the Copilot SDK. GitHub also announced that image generation in Copilot is generally available on paid tiers.",
+          "url": "https://letsdatascience.com/news/archive",
+          "source": "Let's Data Science"
+        },
+        {
+          "title": "Anthropic launches Claude Duet in more than 150 countries",
+          "meta": "Anthropic - product release",
+          "summary": "Claude Duet, described as Anthropic's proactive AI work agent, is now available in more than 150 countries without a waitlist.",
+          "url": "https://themodelbeat.com/day/2026-12-10",
+          "source": "Model Beat"
+        },
+        {
+          "title": "DeepSeek weighs IPO at $250 billion valuation",
+          "meta": "DeepSeek - funding, reported Dec 10",
+          "summary": "Reuters reports, citing people familiar, that DeepSeek is weighing an IPO at a $250 billion valuation with a filing by early February.",
+          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+          "source": "Reuters"
+        },
+        {
+          "title": "AI stocks slide as Nscale pauses a data center over financing",
+          "meta": "Markets - AI infrastructure, Dec 10",
+          "summary": "Nscale paused work on a major data center project while it seeks financing, renewing doubts about whether AI buildouts can be funded. Bloomberg reports Nvidia fell 5.5% on the day.",
+          "url": "https://bloomberg.com/news/newsletters/2026-12-10/ai-nvida-nvda-stocks-tumble-over-funding-fed-rate-worries",
+          "source": "Bloomberg"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "YouTube transcripts were unavailable for all listed videos; summaries are from titles and descriptions only",
+    "Two listed videos (NASA's rules for code, NVIDIA game physics) were left out because they were already reported",
+    "Top stories are based on search snippets and index pages; individual articles were not opened to confirm details",
+    "TechCrunch and The Verge AI pages were only partly read (truncated)"
+  ]
+}
