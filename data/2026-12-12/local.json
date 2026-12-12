@@ -1,0 +1,109 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "West View approves 2027 budget with no property tax increase",
+          "meta": "Approved Wednesday, Dec. 9; applies to West View Borough property taxes in 2027",
+          "summary": "West View Council approved a $5.6 million 2027 budget and left the property tax rate unchanged at 7.8 mills. The budget includes $300,000 for road paving, and council will keep meeting at 6 p.m. on the second Wednesday of each month in 2027.",
+          "url": "https://triblive.com/local/north-hills/west-view-approves-2027-budget-with-no-property-tax-increase/",
+          "source": "TribLive"
+        },
+        {
+          "title": "Kittanning Street closed Saturday in Etna and Shaler",
+          "meta": "Saturday, Dec. 12, 7:00 AM to 5:00 PM, between Catherine Street and Sharps Hill Road, weather permitting",
+          "summary": "PennDOT says Kittanning Street (Route 1003) will close to traffic for utility maintenance work in Etna Borough and Shaler Township. Traffic will be detoured.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-1003-kittanning-street-utility-maintenance-activities-satu",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Alternating lane restrictions on Route 51 Saw Mill Run Boulevard Saturday",
+          "meta": "Saturday, Dec. 12, 6:00 AM to noon, between the ramp to 579 toward Downtown/South Side and Crane Avenue, weather permitting",
+          "summary": "PennDOT says there will be alternating lane restrictions in both directions of Route 51 in Pittsburgh while crews inspect the South Busway structure over the road on behalf of Pittsburgh Regional Transit.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-51-saw-mill-run-boulevard-inspection-activities-saturday-i",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Sheriff's Office holds special Saturday hours for firearm carry licenses",
+          "meta": "Saturday, 8 a.m. to noon, Allegheny County Courthouse",
+          "summary": "The Allegheny County Sheriff's Office is offering Saturday hours for residents to obtain or renew a Pennsylvania License to Carry Firearms. Attendees should bring a completed application, a valid ID and $20 in cash.",
+          "url": "https://www.wpxi.com/news/local/allegheny-county-sheriffs-office-offering-special-saturday-hours-gun-permits/FZIERQHCSNDFTOYTIYLQ5CIAGM/",
+          "source": "WPXI"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Skate into the Holidays at North Park Ice Rink",
+          "meta": "Sunday, December 13, 2026, from 3:00 pm to 7:00 pm at the North and South Park ice rinks",
+          "summary": "Allegheny County's holiday skating event runs at both the North Park and South Park rinks. The county describes the South Park edition as free, with activities and giveaways for all ages.",
+          "url": "https://pittsburgh.kidsoutandabout.com/view/taxonomy-multilist/171%20172",
+          "source": "Kids Out and About Pittsburgh"
+        },
+        {
+          "title": "Holiday Laser Shows at North Park",
+          "meta": "17 Dec 2026 (20 more dates listed), North Park Pool Parking Lot, 9901 S Ridge Drive, Wexford, PA 15044",
+          "summary": "A drive-in, 40-minute laser light show synchronized with holiday music, watched from your own vehicle. The county listing does not show a start time on the calendar page.",
+          "url": "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Holiday-Laser-Show/Holiday-Laser-Shows",
+          "source": "Allegheny County"
+        },
+        {
+          "title": "Holiday Pet Photos at Animal Friends",
+          "meta": "Saturday, December 12, 10:00 am, Animal Friends Campus, 562 Camp Horne Rd, Pittsburgh, PA",
+          "summary": "Holiday pet photo session at the Animal Friends campus on Camp Horne Road, as listed on the Patch Pittsburgh calendar.",
+          "url": "https://thinkingoutsidethecage.org/event/holiday-pet-photos-2/",
+          "source": "Animal Friends via Patch"
+        },
+        {
+          "title": "Holiday Music Program at the Allegheny County Courthouse",
+          "meta": "Weekdays from November 30 to December 22, concerts begin at noon, Allegheny County Courthouse, 436 Grant Street, Pittsburgh, PA 15219",
+          "summary": "Local schools perform holiday concerts at the courthouse every weekday at noon.",
+          "url": "https://www.alleghenycounty.us/Events-Directory",
+          "source": "Allegheny County"
+        },
+        {
+          "title": "No Shade: A Light Art Walking Tour",
+          "meta": "December 10 and 12, Market Square",
+          "summary": "Pittsburgh Downtown Partnership experts lead a guided evening walk through Downtown's light-based public art. The listing says it is accessible to all physical abilities and all ages.",
+          "url": "https://www.eventbrite.com/e/no-shade-a-light-art-walking-tour-tickets-2005481614495",
+          "source": "Visit Pittsburgh"
+        },
+        {
+          "title": "Yuletide! A Holiday Spectacular",
+          "meta": "December 10-13, 17-20, Pittsburgh Playhouse",
+          "summary": "A new family-friendly holiday musical with music, dance and spectacle at the Pittsburgh Playhouse.",
+          "url": "https://playhouse.culturaldistrict.org/production/109274/yuletide-a-holiday-spectacular",
+          "source": "Visit Pittsburgh"
+        },
+        {
+          "title": "The Nutcracker, Pittsburgh Ballet Theatre",
+          "meta": "Saturday, December 12, 7:00 pm and Sunday, December 13, 4:30 pm, listed by Patch under Pittsburgh Ballet Theatre, 2900 Liberty Avenue, Pittsburgh, PA",
+          "summary": "Pittsburgh Ballet Theatre's holiday production has performances this weekend. The address Patch lists is the company's own, so check the ticket page for the performance venue.",
+          "url": "https://pbt.culturaldistrict.org/production/105176/the-nutcracker",
+          "source": "Patch Pittsburgh calendar"
+        },
+        {
+          "title": "Peoples Gas Holiday Market",
+          "meta": "November 20 - December 24, Market Square",
+          "summary": "Downtown's annual holiday market with artists and vendors, seasonal decorations and live music.",
+          "url": "https://www.visitpittsburgh.com/blog/holiday-market/",
+          "source": "Visit Pittsburgh"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "West View Borough website (page loaded with no readable content)",
+    "Ross Township official site (rosstownship.com is a parked domain; official site not checked)",
+    "Pittsburgh Regional Transit detour details (O1 Ross Flyer and O12 McKnight Flyer appear on the detour list, but the details were not read)",
+    "North Hills School District notices",
+    "National Weather Service warnings",
+    "Utility outages and boil-water notices",
+    "WESA, KDKA, WTAE, PublicSource",
+    "Pittsburgh City Paper events"
+  ]
+}

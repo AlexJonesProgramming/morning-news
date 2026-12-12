@@ -1,0 +1,112 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "AI Just Unlocked My Nvidia GPU (in Rust)",
+          "meta": "Better Stack",
+          "summary": "Covers nvdriver, Eric Hartford's open-source Rust replacement for the kernel half of Nvidia's Linux driver, built by AI agents that decompiled Nvidia's closed driver and compared the Rust port against it bit for bit in an emulator. On the host's RTX 3070 Ti it ran Gemma 4 at the same 130 tokens a second as Nvidia's driver and allowed 16 simultaneous video encodes where Nvidia's driver refused anything past 12. It also walks through Hartford's claim that the driver holds a table of 50 rules that switch off features such as GPU-to-GPU P2P on GeForce cards, which the video notes is his own reading of a decompile.",
+          "url": "https://www.youtube.com/watch?v=dP6spjRw9j0",
+          "source": "YouTube"
+        },
+        {
+          "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit - Lucas Meijer",
+          "meta": "AI Engineer",
+          "summary": "Lucas Meijer argues for fixing the problems you actually have with coding agents instead of building elaborate setups. His concrete habits: a fixed follow-up cleanup prompt after every implementation task, checking diff stats split between production code and tests against your intuition, and reviewing in a fresh context where every finding must come with proof a user can hit it, such as an integration test or Playwright script. He admits that review approach is slow and token-hungry and that he has not found a review workflow he is happy with.",
+          "url": "https://www.youtube.com/watch?v=-ZQHi-OiED0",
+          "source": "YouTube"
+        },
+        {
+          "title": "Ship More as a Team of One with Kiro Crew - Doug Clauson, Kiro",
+          "meta": "AI Engineer",
+          "summary": "Kiro product manager Doug Clauson says teams that bolt AI onto an existing process see only 10 to 20 percent gains, while an Amazon Stores study found the median team that changed how it worked got a 4.5x productivity improvement. He describes how the open-source Kiro Crew team runs many agents at once and has merged about 16,500 PRs since its August 4 launch, including over 3,000 in one week. The rest covers the process behind that: memory, pipelines, testing everything, review gates and teaching agents to remove code.",
+          "url": "https://www.youtube.com/watch?v=dhlpFrzDyoU",
+          "source": "YouTube"
+        },
+        {
+          "title": "Why Random Numbers In Code Are Impossible",
+          "meta": "Better Stack",
+          "summary": "Explains how pseudo-random generators work: a hidden state run through a formula, so the seed decides every number that follows. It shows the visible patterns this produced in PHP 5's rand on Windows (only 32,768 possible values, landing on 21 flat sheets when plotted in 3D) and in Chrome 45's Math.random, which led browsers to switch to xorshift128+ at the end of 2015. Not about AI; the later chapters cover why that is still a formula and where real randomness comes from.",
+          "url": "https://www.youtube.com/watch?v=u9djGJSyprY",
+          "source": "YouTube"
+        },
+        {
+          "title": "This Tiny Line of Code Crashes Computers in Seconds",
+          "meta": "Better Stack",
+          "summary": "A tour of inputs that are tiny but trigger runaway resource use: zip bombs (42.zip and David Fifield's non-recursive version), the billion laughs XML and YAML attack that hit Kubernetes, the regex that caused Cloudflare's 27-minute outage in 2019, fork and inode bombs, and MFA fatigue as used against Uber in 2022. Not about AI; the common defence it draws out is limits on input size, expansion, processes and match time.",
+          "url": "https://www.youtube.com/watch?v=YICHuMNxvcs",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "OpenAI releases GPT-6.3 Astra",
+          "meta": "OpenAI - model release",
+          "summary": "OpenAI released a new version of its flagship Astra model on December 11, weeks after a prior update drew mixed reviews; Sam Altman said it is better at coding, visual design and professional work and more economical to use, and Bloomberg reports it can also generate video and sound. Other reports say it takes audio and video input natively and costs 8 dollars per million input tokens and 40 dollars per million output tokens in the API.",
+          "url": "https://www.theedgesingapore.com/news/artificial-intelligence/openai-unveils-new-astra-ai-model-after-backlash-prior-update",
+          "source": "Bloomberg via The Edge Singapore"
+        },
+        {
+          "title": "Update: Anthropic delays pretraining of its next frontier model until January",
+          "meta": "Anthropic - safety and roadmap",
+          "summary": "Following its raised risk assessments, Anthropic is reported to have delayed pretraining of its next frontier model until January, citing an unreleased internal Model 7 that is substantially more capable than the models covered in August. A second report says Model 7 crossed the company's automated R&D threshold, prompting a shift of technical staff toward alignment and security.",
+          "url": "https://learnrudi.com/insights/rudi-daily-ai-news-2026-12-11.html",
+          "source": "The RUDI Daily"
+        },
+        {
+          "title": "Trail of Bits and OpenAI disclose five unpatched flaws in orjson",
+          "meta": "Trail of Bits, OpenAI - security disclosure",
+          "summary": "The two jointly disclosed five unpatched flaws, described as RCE and JWT issues, in orjson, the Python JSON library downloaded about 8 million times a day. Worth checking if orjson is in your dependency tree, since no patch was available at disclosure.",
+          "url": "https://aiweekly.co/ai-news-today/",
+          "source": "AI Weekly"
+        },
+        {
+          "title": "Zyphra releases open-weight diffusion language model ZAYA1.5-8B-Diffusion",
+          "meta": "Zyphra - open-weight model release",
+          "summary": "Zyphra released an 8.8B-parameter diffusion language model with 1.3B active parameters under Apache 2.0, reported to score 61.1% on SWE-bench Verified with 2.1x faster decoding. A small, permissively licensed coding model at that score is notable for local and self-hosted use.",
+          "url": "https://aiweekly.co/ai-news-today/",
+          "source": "AI Weekly"
+        },
+        {
+          "title": "Nvidia plans to lease Vera Rubin systems instead of selling them",
+          "meta": "Nvidia - hardware and export policy",
+          "summary": "Nvidia plans to keep ownership of its Vera Rubin AI systems and lease them, to curb diversion of its chips to China. One report says the change applies to regional cloud providers and was presented to Congress, which would change how smaller clouds get access to top-end compute.",
+          "url": "https://risingmachines.com/day/2026-12-12",
+          "source": "Rising Machines"
+        },
+        {
+          "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+          "meta": "White House - policy",
+          "summary": "President Trump signed a memorandum on December 11 ordering a cybersecurity review across federal civilian agencies, as AI-assisted attacks continue to hit state systems. It is the federal response to the wave of attacks on state unemployment systems reported earlier this week.",
+          "url": "https://www.mercurynews.com/tag/artificial-intelligence/",
+          "source": "Associated Press via The Mercury News"
+        },
+        {
+          "title": "Newsom orders California agencies to prepare AI emergency shutoff guidance",
+          "meta": "California - executive order",
+          "summary": "Governor Gavin Newsom signed his fifth AI executive order of the year, ordering emergency AI shutoff guidance, monitoring metrics for recursive self-improvement and stronger encryption, according to Politico. It signals what California may require of frontier model developers ahead of pending state AI safety bills.",
+          "url": "https://daily.rclabs.in/d/2026-12-12",
+          "source": "RC Labs daily brief (citing Politico)"
+        },
+        {
+          "title": "Google DeepMind releases AlphaFold Kinome",
+          "meta": "Google DeepMind - research release",
+          "summary": "DeepMind released an AlphaFold 3-based model that predicts which kinases attach phosphate tags to a given protein site, along with more than 150 million precomputed predictions across six species in the AlphaFold Database.",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-11",
+          "source": "AI Weekly"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "TechCrunch AI page returned no current headlines",
+    "The Verge AI page returned no headlines",
+    "Primary sources (OpenAI, Anthropic, Google DeepMind, Zyphra, Trail of Bits announcements) not checked directly; top stories rely on news reports and aggregator summaries",
+    "Video summaries are based on the first 6000 characters of each transcript plus the description"
+  ]
+}
