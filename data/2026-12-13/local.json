@@ -1,0 +1,136 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "Pennie health insurance enrollment deadline extended to December 22 after outage",
+          "meta": "New deadline December 22 for coverage starting January 1, 2027; statewide",
+          "summary": "Pennsylvania's health insurance marketplace moved its December 15 deadline to December 22 because its system is down; the Inquirer reports the vendor identified a cybersecurity incident. Sources differ on when the site went offline (WPXI says Friday afternoon, the Inquirer says Thursday evening).",
+          "url": "https://agency.pennie.com/pennies-open-enrollment-deadline-has-been-extended-for-2027-coverage-until-december-22/",
+          "source": "Pennie"
+        },
+        {
+          "title": "62nd Street Bridge lane restrictions and ramp closure Monday",
+          "meta": "Monday, December 14, 9:00 AM to 3:00 PM, weather permitting; Pittsburgh, Etna and Sharpsburg",
+          "summary": "Inspection work will bring single-lane restrictions in each direction on the 62nd Street Bridge (Route 8). The northbound off-ramp to north Route 8 toward Butler will close, with ramp traffic detoured.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/62nd-street-bridge-inspection-activities-monday-in-allegheny-cou",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Overnight restrictions on Highland Park Bridge ramps at Route 8",
+          "meta": "Monday through Friday, December 14-18, 8:00 PM to 5:00 AM each night, weather permitting; Pittsburgh",
+          "summary": "Drilling work will bring single-lane alternating restrictions on the ramps to and from the Highland Park Bridge at Route 8. PennDOT says all ramps will remain open.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/highland-park-bridge-ramps-drilling-activities-begin-monday-in-p",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Daytime flagger restrictions on Route 8 near the zoo and other state roads",
+          "meta": "Weekdays December 14-18, 9:00 AM to 3:00 PM as needed, weather permitting; Allegheny County",
+          "summary": "Drilling work will bring alternating single-lane restrictions on Route 8 between Shetland Street and One Wild Place in Pittsburgh, plus Wolfe Avenue/Brinton Road in North Braddock and Braddock Hills and Brinton Road in Edgewood and Wilkinsburg.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/drilling-work-on-various-roads-begins-monday-in-allegheny-county",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Northbound Route 51 Saw Mill Run Boulevard down to one lane Monday",
+          "meta": "Monday, December 14, 9:00 AM to 3:00 PM, weather permitting; between Overbrook Boulevard and Englert Street, Pittsburgh",
+          "summary": "CCTV repair work will require a single-lane restriction on northbound Route 51.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/northbound-route-51-saw-mill-run-boulevard-electrical-repair-wor",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Roosevelt Road flagger restrictions in Ohio Township",
+          "meta": "Tuesday and Wednesday, December 15-16, 7:00 AM to 5:00 PM, weather permitting; between Mt. Nebo Road and Crawford Road",
+          "summary": "Road maintenance work will bring single-lane alternating traffic controlled by flaggers on Roosevelt Road (Route 4057).",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-4057-roosevelt-road-maintenance-work-tuesday--wednesday-in",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "UPMC opens free 24/7 flu hotline",
+          "meta": "Launched December 8; 1-844-UPMC-FLU; callers must be in Pennsylvania",
+          "summary": "Adults, parents and caregivers with flu or flu-like symptoms can speak with a UPMC nurse at no cost to help decide between home care, a virtual or outpatient visit, or emergency care.",
+          "url": "https://www.upmc.com/media/news/081226-upmc-launches-flu-hotline",
+          "source": "UPMC"
+        },
+        {
+          "title": "Tickets now required for North Hills Middle School choirs concert",
+          "meta": "Concert on December 15; North Hills School District",
+          "summary": "The district says tickets are now required for the December 15 NHMS Choirs Concert and must be reserved in advance, citing growth of the middle school choral program.",
+          "url": "https://www.nhsd.net/",
+          "source": "North Hills School District"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "6th Annual Gingerbread Display",
+          "meta": "Listed daily, including December 13 through 19; The Block Northway",
+          "summary": "Annual gingerbread display at The Block Northway on McKnight Road. The listing excerpt seen did not give hours.",
+          "url": "https://pittsburgh.kidsoutandabout.com/view/taxonomy-multilist/171+172",
+          "source": "Kids Out and About Pittsburgh"
+        },
+        {
+          "title": "Riverview Moon Hike and Observatory Moon Viewing",
+          "meta": "Thursday, December 17; Allegheny Observatory (Perry North)",
+          "summary": "A moon hike in Riverview Park paired with moon viewing at the Allegheny Observatory. The listing seen did not give a start time; check the ticket page.",
+          "url": "https://www.eventbrite.com/e/riverview-moon-hike-and-observatory-moon-viewing-tickets-2002949731565?aff=ebdssbdestsearch&dsrp_sid=eef8c709-49ba-4cf0-a2f2-5b74284c264e&dsrp_item_id=2002949731565",
+          "source": "City Cast Pittsburgh / Eventbrite"
+        },
+        {
+          "title": "Skate with Santa",
+          "meta": "Sun, Dec 13, 1:30 pm; Schenley Park Ice Skating Rink, Pittsburgh, PA",
+          "summary": "Family skating session with Santa at the Schenley Park rink.",
+          "url": "https://downtownpittsburgh.com/event/skate-with-santa-2/",
+          "source": "Pittsburgh Downtown Partnership"
+        },
+        {
+          "title": "An Irish Christmas",
+          "meta": "Monday, December 14; City Winery (Strip District)",
+          "summary": "Irish holiday concert at City Winery. The listing seen did not give a start time.",
+          "url": "https://tickets.citywinery.com/event/an-irish-christmas-with-john-doyle-cathie-ryan-m-udyhrl",
+          "source": "City Cast Pittsburgh / City Winery"
+        },
+        {
+          "title": "End of the Century: The Story of the Ramones",
+          "meta": "Dec 12 to Dec 16; Harris Theater, 809 Liberty Ave, Pittsburgh, PA 15222",
+          "summary": "Screenings of the Ramones documentary at the Harris Theater downtown.",
+          "url": "https://downtownpittsburgh.com/event/end-of-the-century-the-story-of-the-ramones-2/",
+          "source": "Pittsburgh Downtown Partnership"
+        },
+        {
+          "title": "Pittsburgh Zoo Drive Through Lights",
+          "meta": "Dec 14 - 23 2026; Highland Park",
+          "summary": "The zoo's holiday lights are listed in a drive-through format for these dates.",
+          "url": "https://www.discovertheburgh.com/events-in-pittsburgh-calendar/",
+          "source": "Discover the Burgh"
+        },
+        {
+          "title": "A Lyrical Christmas Carol",
+          "meta": "Wednesday, December 16; Gargaro Theater (West End)",
+          "summary": "Holiday stage production listed by the Pittsburgh Cultural Trust. The listing seen did not give a start time.",
+          "url": "https://www.trustarts.org/production/108944/a-lyrical-christmas-carol",
+          "source": "City Cast Pittsburgh / Pittsburgh Cultural Trust"
+        },
+        {
+          "title": "Phipps Holiday Magic",
+          "meta": "01 December - 10 January; Oakland",
+          "summary": "Phipps Conservatory's seasonal holiday show, running daily through January 10.",
+          "url": "https://www.phipps.conservatory.org/calendar/detail/holiday-magic",
+          "source": "Discover the Burgh / Phipps Conservatory"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Pittsburgh Regional Transit alerts (alerts page returned 404; the detours page only lists routes, so specific detours were not read)",
+    "Pittsburgh City Paper events (404)",
+    "PennDOT District 11 newsroom index did not render; advisories taken from search results only, so some may be missing",
+    "West View Borough site loaded but showed no current news items; Ross Township site not checked",
+    "TribLive, WESA, Post-Gazette, WTAE, KDKA and PublicSource not checked directly",
+    "National Weather Service warnings, utility outages and boil-water notices not checked",
+    "Visit Pittsburgh events calendar not checked"
+  ]
+}

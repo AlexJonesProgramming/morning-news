@@ -1,0 +1,104 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "Your Coding Agent Can Teach You Anything Now",
+          "meta": "Better Stack",
+          "summary": "A walkthrough of Game-Anything, an open-source tool that has a coding agent such as Claude Code or Codex interview you, write a sourced rulebook, and build a browser game whose mechanics are the lesson; demos are a Federal Rules of Evidence courtroom game and a Big-O sorting warehouse. The main point is the validation: each rule is paired with its wrong version, and bots that believe the wrong version play the game, which fails if they win about as often as informed bots. Six such checks must pass, and 16 prebuilt games are free to play in the browser.",
+          "url": "https://www.youtube.com/watch?v=EqDY-DbARz8",
+          "source": "YouTube"
+        },
+        {
+          "title": "Claude Code Can Now \"Prove\" Its Code Works",
+          "meta": "Better Stack",
+          "summary": "A review of 100x Engineer, a skill for Claude Code, Cursor, Codex and Pi built around a 367-line, zero-dependency bounded model checker that runs your real functions, returns the shortest failing sequence, and marks earlier passes stale when the covered code's hash changes. The host finds the checking real and useful, but notes it is bounded model checking of small hand-written models, not formal proof that an app works, and says he could not find much to back the 1,000-pull-requests-a-month claim. It is an adaptation of Pstack from Cursor's plugins repo, wrapped in an eight-stage pipeline with second-model review.",
+          "url": "https://www.youtube.com/watch?v=p52w80rcRVo",
+          "source": "YouTube"
+        },
+        {
+          "title": "What It Takes to Run a Company on Agent Swarms - Karan Vaidya, Composio",
+          "meta": "AI Engineer",
+          "summary": "Composio's CTO describes running security, site reliability, go-to-market and hiring work on agent swarms that share one pattern: a cron or event trigger, a fan-out of one focused agent per surface area, and findings routed to the right human for review. He argues company-wide agents are harder than coding agents because context is spread over 100-plus apps with little verifiability and no undo, so they need scoped, minimal access and prompt injection defenses. The Q&A covers coordinating agents, feeding human feedback into memory and skills, and controlling costs.",
+          "url": "https://www.youtube.com/watch?v=UexsaUJzmjg",
+          "source": "YouTube"
+        },
+        {
+          "title": "Earning Autonomy: From Missions to Workstreams - Luke Alvoeiro, Factory",
+          "meta": "AI Engineer",
+          "summary": "Factory's core agent lead explains why the company moved from Missions (plan up front, then run for days) to Workstreams: persistent goals with agent teams, shared memory and scalable sandboxes, with human checkpoints relaxed as the work proves reliable. Missions drew complaints about not being interruptible, cost growth from adversarial review at every milestone, and context locked to one person. He also credits programmatic tool calling with cutting a 150-ticket move from about a million tokens to roughly 60k.",
+          "url": "https://www.youtube.com/watch?v=PEkRWqhBbl4",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "OpenAI reportedly trailing its fourth-quarter revenue targets",
+          "meta": "OpenAI - business",
+          "summary": "The Wall Street Journal reports OpenAI trailed fourth-quarter revenue targets in nearly every segment last month after a lackluster reception for a recent model; Axios, citing the Journal, puts the business product 42% behind internal goals. It lands a day after the GPT-6.3 Astra launch and bears on how hard OpenAI pushes pricing and release pace.",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Update: Maryland declares state of emergency over AI-driven attacks on unemployment system",
+          "meta": "Maryland - security and policy",
+          "summary": "Governor Wes Moore declared a state of emergency on December 11 after AI-assisted cyberattacks forced the BEACON unemployment insurance system offline, and deployed National Guard cyber specialists. Reports say portals in Maryland and more than a dozen other states have been hit since December 4.",
+          "url": "https://dailyai.report/",
+          "source": "dailyai.report"
+        },
+        {
+          "title": "Thinking Machines releases open-weight Inkling 2 Mini Base",
+          "meta": "Thinking Machines Lab - open-weight model release",
+          "summary": "Thinking Machines Lab released Inkling 2 Mini Base, a 26.4-billion-parameter pretrained base checkpoint under Apache 2.0, built on a looped mixture-of-experts design that activates 5.4 billion parameters per token. It is available on Tinker and Hugging Face and is pitched at alignment research.",
+          "url": "https://agent5.news/ai-today",
+          "source": "Agent5"
+        },
+        {
+          "title": "UK AI Security Institute publishes first frontier model guidelines",
+          "meta": "UK AISI - policy",
+          "summary": "Britain's AI safety body published its first technical guidelines for developing the most powerful AI systems, covering monitoring of high-risk internal uses, transparency in automated research, and documenting risks before deployment. One aggregator describes them as three unfinished drafts.",
+          "url": "https://agent5.news/ai-today",
+          "source": "Agent5"
+        },
+        {
+          "title": "Anthropic tests Claude models in simulated household robot scenarios",
+          "meta": "Anthropic - research",
+          "summary": "Anthropic's alignment team tested the five current Claude models in simulated household scenarios and reports embodied failures that text-only tests miss. Relevant to anyone evaluating agents that act in the world rather than in chat.",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-12",
+          "source": "AI Weekly"
+        },
+        {
+          "title": "Cloudflare releases open-weight Clef 2 decision model",
+          "meta": "Cloudflare - open-weight model release",
+          "summary": "Cloudflare released Clef 2, the second generation of its open-weight Clef decision models, on Workers AI as @cf/cloudflare/clef-2, with weights also on Hugging Face.",
+          "url": "https://minutesofai.com/topics/open-source",
+          "source": "Minutes of AI"
+        },
+        {
+          "title": "Anthropic to join the Nasdaq-100 on December 21",
+          "meta": "Anthropic - markets",
+          "summary": "Anthropic is being fast-tracked into the Nasdaq-100 effective December 21; one report says it enters as CoreWeave exits.",
+          "url": "https://dxtoday.com/blog/2026-12-13",
+          "source": "DX Today"
+        },
+        {
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "meta": "Google and Mercor - company news",
+          "summary": "TechCrunch reports that Google may have paused its work with Mercor, a supplier of training data to AI labs. The report is unconfirmed, as the headline's wording indicates.",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "source": "TechCrunch"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Primary sources (company blogs, the original Wall Street Journal report) were not opened; top stories rely on headlines and summaries from TechCrunch and news aggregators",
+    "Transcripts for the 100x Engineer and Factory videos were cut off before the end, so their closing sections are not covered",
+    "Better Stack's 'Why Random Numbers In Code Are Impossible' was in the feed again but left out because it was already reported this week"
+  ]
+}

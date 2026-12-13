@@ -1,0 +1,37 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Girl Meets Rock! manga gets TV anime",
+          "meta": "TV series - July 2027",
+          "summary": "Aniplex announced that Kuwahali and Tetsuo Ideuchi's Girl Meets Rock! (Futsu no Keion-bu) manga is getting a television anime in July 2027. A-1 Pictures and Psyde Kick Studio are producing it, with Takayuki Kikuchi directing.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
+          "source": "Anime News Network"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "Matsurika Kanriden TV anime sets premiere date",
+          "meta": "January 5 - Japan, TV",
+          "summary": "Kadokawa revealed a January 5 debut for the TV anime of the Matsurika Kanriden (The Tale of the Scholar-Official Matsurika) light novels, alongside a second main promo video, new visual and more cast.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Isshiki-san Wants to Know About Love TV anime sets premiere date",
+          "meta": "January 7 - Japan, TV (AT-X at 9:30 p.m.)",
+          "summary": "Kadokawa revealed the TV anime of Ayune Araragi's manga will debut on January 7, airing on AT-X at 9:30 p.m. before other channels later that evening. Asaka performs the ending theme.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
+          "source": "Anime News Network"
+        }
+      ]
+    }
+  ],
+  "gaps": []
+}
