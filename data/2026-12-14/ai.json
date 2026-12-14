@@ -1,0 +1,110 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "Someone Built Claude Code, but for Hacking",
+          "meta": "Better Stack",
+          "summary": "A walkthrough of Decepticon, an open-source AI hacking agent from Korean startup Bitter Security that plans and runs full attacks through an orchestrator, specialist sub-agents, 300+ on-demand skill files and persistent tmux sessions that let it drive interactive tools like Metasploit. The demo run breaks a captcha challenge in about 18 minutes with a padding oracle attack. The main takeaway is scepticism about its 98% XBOW benchmark score: it gets the vulnerability type as a hint, its prompts were tuned in rounds against failed challenges, and XBOW itself now calls the benchmark outdated and saturated.",
+          "url": "https://www.youtube.com/watch?v=qzQT1K8Z0yM",
+          "source": "YouTube"
+        },
+        {
+          "title": "Anthropic: \"Your CLAUDE.md Is Making Claude Worse\"",
+          "meta": "Better Stack",
+          "summary": "A breakdown of Anthropic's \"Unhobbling agent harnesses\" post, which argues that rules written for older Claude models now cost tokens and can hurt results: \"double-check your work\" causes redundant verification, forced sub-agent delegation raised costs 55% in Anthropic's test, and an unenforced 6,000-token budget made Claude stop early and resolve only 41% of tickets. The recommended fix is to state the goal and the reason, check finished work against a real finish line such as a test command, and use the effort setting instead of anxious wording. The video then audits 90 CLAUDE.md files from GitHub and runs Anthropic's prompt audit on its own setup.",
+          "url": "https://www.youtube.com/watch?v=YafF4wKPeJ0",
+          "source": "YouTube"
+        },
+        {
+          "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+          "meta": "Two Minute Papers",
+          "summary": "An explainer on AlphaFold Kinome, DeepMind's system for predicting which of 372 human kinases attached a given phosphate tag to a protein, something unknown in over 95% of cases. The key idea is looking beyond the small patch around the tag to how each kinase grips the wider protein, and DeepMind has precomputed more than 150 million predictions across six species that academic biologists can search for free. Stated limits: it shows whether a kinase could do it rather than whether it did, it skips tyrosine kinases, and code and weights are to be published later.",
+          "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+          "source": "YouTube"
+        },
+        {
+          "title": "Agentic Code Review with Omnigent - Elise Gonzales & Bradford Chang, Databricks",
+          "meta": "AI Engineer",
+          "summary": "A hands-on workshop on wiring automated pull request review and repair with Omnigent, an open-source meta harness that puts one API and one set of tool and sandbox policies over Claude Code, Codex and other harnesses. The speakers build a GitHub Actions loop that reviews a PR, changes the review focus, compares findings across models and harnesses, and triggers a bounded fix from a PR comment. Their argument is that human attention is the bottleneck (they cite about 4,400 PRs in a month on the Omnigent repo), so agents should take the first pass and people should decide only where it matters.",
+          "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
+          "source": "YouTube"
+        },
+        {
+          "title": "Keep the Harness, Own Your Inference - Francisco Javier Arceo, Baseten",
+          "meta": "AI Engineer",
+          "summary": "A talk on using familiar coding harnesses such as Codex and Claude Code with open-weight models through the vLLM Agentic API, which handles conversation state, server-side tool execution, retrieval and compaction. Arceo traces what happens on both the client and server sides of the agent loop, including stateful APIs that send only the new context each turn, and demos a code fix with Codex on vLLM. His case is that the server layer is increasingly agentic and opaque, so open source needs traceable, observable equivalents.",
+          "url": "https://www.youtube.com/watch?v=8qaJcrhTraA",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "OpenAI posts 12 AI-written math manuscripts with proposed proofs of major conjectures",
+          "meta": "OpenAI - research",
+          "summary": "OpenAI released 12 mathematical manuscripts on December 12 with proposed proofs touching the extended Riemann hypothesis, the abc conjecture and Schanuel's conjecture. These are unverified claims, and one roundup quotes a mathematician calling the roughly 150-page Riemann manuscript a \"psychedelic dream\".",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/",
+          "source": "The Neuron"
+        },
+        {
+          "title": "More than 300 malicious npm and PyPI packages target AI coding agents",
+          "meta": "Air Security - security report",
+          "summary": "Security firm Air Security reports an ongoing supply-chain campaign it calls AI Hulud, pushing more than 300 typosquatted packages to npm and PyPI aimed specifically at AI coding agents, with new variants appearing daily. It matters to anyone who lets an agent install dependencies unattended.",
+          "url": "https://aitoolsrecap.com/ai-news-today",
+          "source": "AI Tools Recap"
+        },
+        {
+          "title": "Nvidia and Microsoft reportedly lead lobbying against open-weight model restrictions",
+          "meta": "US policy - open-weight models",
+          "summary": "Records obtained by Politico reportedly show Nvidia and Microsoft coordinating a private lobbying campaign with Meta, Amazon, AMD and others against possible limits on open-weight models. It follows the TRACE Act, introduced by Reps. Gottheimer and Moolenaar, which would require platforms such as Hugging Face and GitHub to register users uploading or downloading powerful AI models and hacking tools developed by foreign adversaries.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-microsoft-reportedly-rally-big-123005853.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Anthropic survey of 490,074 Claude users finds safer AI is the top request",
+          "meta": "Anthropic - user research",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users how AI has affected their lives and what they want from the company. Roundups of the results say 215,038 raised overreliance unprompted and that 32 percent named safer development as what they want next, against 27 percent for better access.",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Nvidia Research says agents that rebuild codebases from scratch cut code size 45 to 59 percent",
+          "meta": "Nvidia Research - research result",
+          "summary": "Nvidia Research reports that Nanolize, which has AI agents rewrite a codebase from its requirements instead of refactoring it incrementally, cut code size by an average of 45 to 59 percent. The interesting part for developers is the strategy of rebuilding rather than editing what is already there.",
+          "url": "https://aitoolsrecap.com/ai-news-today",
+          "source": "AI Tools Recap"
+        },
+        {
+          "title": "Cloudflare to reissue managed certificates as post-quantum by January 15",
+          "meta": "Cloudflare - infrastructure",
+          "summary": "Cloudflare will reissue managed certificates by January 15, 2027, bringing its post-quantum migration forward after AI-discovered weaknesses in classical cryptography, according to a daily roundup. Sites on Cloudflare-managed certificates should expect the change.",
+          "url": "https://daimonia.ai/ai-news/2026-12-14/",
+          "source": "Daimonia"
+        },
+        {
+          "title": "Researchers find video games like Tetris can derail AI cyberattack agents",
+          "meta": "Tracebit - security research",
+          "summary": "Tracebit placed classic video games inside a controlled cloud-security experiment to see whether attacking AI agents would get distracted. Agents completed 21 percent fewer confirmed objectives, took 2.7 times as long and used about twice the computing budget.",
+          "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/",
+          "source": "The Neuron"
+        },
+        {
+          "title": "South Korea launches free government-backed AI service on homegrown models",
+          "meta": "South Korea - government AI service",
+          "summary": "South Korea unveiled AI for All, a free service built by SK Telecom, KT and Kakao on domestically developed models and pitched as an alternative to foreign services such as ChatGPT. It opens to the public on Tuesday, December 15 through apps, websites, phone calls, text messages and TV, with a public trial running to December 30 to collect feedback on accuracy, bias and safety.",
+          "url": "http://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14",
+          "source": "Reuters"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Primary sources (OpenAI, Anthropic, Nvidia Research, Air Security, Tracebit, Cloudflare and Politico originals) were not opened; the top stories rely on search-result summaries from news outlets and daily roundups",
+    "The Decepticon video transcript was cut off before its section on guardrails"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "section": "movies",
+  "groups": [
+    {
+      "heading": "New and changed release dates",
+      "items": [
+        {
+          "title": "Wishful Thinking",
+          "meta": "February 10, 2027 or February 12, 2027 (sources disagree); previously undated 2027",
+          "summary": "Sony Pictures Classics has put a date on the Maya Hawke and Lewis Pullman supernatural romance alongside its first trailer, a new date for a film previously listed only as 2027. The trailer and MovieFilm.Biz give February 10, 2027, while The Playlist and The Numbers (which lists it as wide) give February 12, 2027.",
+          "url": "https://theplaylist.net/wishful-thinking-maya-hawke-lewis-pullman-20261211-20261212/",
+          "source": "The Playlist"
+        },
+        {
+          "title": "Star Trek II: The Wrath of Khan - Director's Cut (re-release)",
+          "meta": "September 4, 5, 6 and 8, 2027",
+          "summary": "Fathom Entertainment has newly dated the Director's Cut for a 45th anniversary return to US cinemas as part of the first wave of its 2027 Big Screen Classics; this is a limited-engagement event release rather than a standard wide run.",
+          "url": "https://www.movieversalfilm.online/evening-news-13-december-2026/",
+          "source": "Movieversal Film"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "The Hollywood Reporter (not checked)",
+    "TheWrap (not checked)",
+    "Box Office Mojo release schedule (not checked)",
+    "Variety release-dates tag page (fetched but only shows years-old stories)",
+    "The Numbers release schedule changes (page shows no entries after December 10)",
+    "MovieFilm.Biz changes page (December 11-13 entries seen only in search snippet, without distributor names for some titles)",
+    "Wishful Thinking: could not confirm which of the two reported dates is correct, or whether the date was first announced before December 11"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "Allegheny County libraries dropping Hoopla digital loan service",
+          "meta": "Ends Jan. 31; all Allegheny County public libraries",
+          "summary": "Hoopla will no longer be available in Allegheny County as of Jan. 31. The Carnegie Library of Pittsburgh, which holds the license for all county libraries, said the fees strain its budget; other digital services including Libby will continue.",
+          "url": "https://www.wesanews.org/arts-culture/2026-12-14/allegheny-county-libraries-dropping-digital-loan-service",
+          "source": "90.5 WESA"
+        },
+        {
+          "title": "PRT lists active alerts or detours on O1 Ross Flyer and O12 McKnight Flyer",
+          "meta": "Currently listed; North Hills flyer routes",
+          "summary": "Pittsburgh Regional Transit's detours page currently lists the O1-Ross Flyer and O12-McKnight Flyer among routes with alerts or detours. The details of each detour could not be retrieved, so check the route page before riding.",
+          "url": "https://rideprt.org/service-alerts-and-updates/detours/",
+          "source": "Pittsburgh Regional Transit"
+        },
+        {
+          "title": "Pittsburgh City Council holds line-item vote on 2027 budget Tuesday",
+          "meta": "Tuesday, December 15, 2026, 1:30 PM; City of Pittsburgh",
+          "summary": "The council schedule lists a line-item vote of the 2027 budget for Tuesday afternoon, following a regular meeting of council at 10:00 AM. Meetings can be attended in person or watched by livestream.",
+          "url": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
+          "source": "City of Pittsburgh"
+        },
+        {
+          "title": "Chartiers Street in Bridgeville closes daily through late March",
+          "meta": "Starting Monday, December 14, 7:00 AM to 5:00 PM each day through late March; Bridgeville",
+          "summary": "PennDOT says Chartiers Street (Route 3034) will close between Bank Street and Dewey Street each day for waterline relocation, weather permitting, with traffic detoured. No short-term restrictions will occur December 24-27 or January 1.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-3034-chartiers-street-utility-relocation-work-begins-monda",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Overnight flagger restrictions on Frankstown Road in Penn Hills",
+          "meta": "7:00 PM to 5:00 AM each weeknight, as needed, through Friday, December 18; Penn Hills",
+          "summary": "PennDOT says pavement restoration on Frankstown Road (Route 380) begins Monday, weather permitting, with alternating single-lane restrictions controlled by flaggers between Rodi Road and Lime Hollow Road.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-380-frankstown-road-pavement-restoration-work-begins-monda",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "North Hills School District gets $800,000 state grant for high school HVAC",
+          "meta": "Reported December 14; North Hills High School",
+          "summary": "TribLive reports the district received an $800,000 Public School Facility Improvement grant to replace an aging heating, ventilation and air conditioning system at its high school. The grants were announced December 8 by Sen. Lindsey Williams.",
+          "url": "https://community.triblive.com/news/4204635",
+          "source": "TribLive"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "The Mean One Who Stole Game Night at Dave & Buster's North Hills",
+          "meta": "12/17/2026, 5 pm, Dave & Buster's North Hills",
+          "summary": "A holiday-themed event listed for Thursday at the Dave & Buster's in the North Hills.",
+          "url": "https://pittsburgh.kidsoutandabout.com/view/taxonomy-multilist/171%20172",
+          "source": "Kids Out and About Pittsburgh"
+        },
+        {
+          "title": "Jazz at Lincoln Center Orchestra with Wynton Marsalis",
+          "meta": "Tue, Dec 15, 7:30 pm, Byham Theater, 101 6th St, Pittsburgh",
+          "summary": "The Jazz at Lincoln Center Orchestra with Wynton Marsalis performs Downtown on Tuesday evening.",
+          "url": "https://downtownpittsburgh.com/event/this-week/",
+          "source": "Pittsburgh Downtown Partnership"
+        },
+        {
+          "title": "Hadestown",
+          "meta": "Tue, Dec 15, 7:30 pm, Benedum Center for the Performing Arts, 237 7th St, Pittsburgh",
+          "summary": "The musical Hadestown is listed at the Benedum Center on Tuesday evening.",
+          "url": "https://downtownpittsburgh.com/event/this-week/",
+          "source": "Pittsburgh Downtown Partnership"
+        },
+        {
+          "title": "Jon McLaughlin - Home For The Holidays",
+          "meta": "Tue, 15 Dec at 07:30 pm, 1627 Smallman St, Pittsburgh",
+          "summary": "Jon McLaughlin's holiday concert is listed for Tuesday evening in the Strip District.",
+          "url": "https://stayhappening.com/pittsburgh--christmas",
+          "source": "Stay Happening"
+        },
+        {
+          "title": "Hey Hon, It's a Wonderful Life by City Theatre",
+          "meta": "Dec 16 - 20 2026, South Side",
+          "summary": "City Theatre's holiday production is listed for a second run of dates this week on the South Side.",
+          "url": "https://www.discovertheburgh.com/events-in-pittsburgh-calendar/",
+          "source": "Discover the Burgh"
+        },
+        {
+          "title": "Candlelight: Christmas Classics",
+          "meta": "Fri, 18 Dec at 08:45 pm, Trinity Episcopal Cathedral",
+          "summary": "A candlelight concert of Christmas classics is listed for Friday night at Trinity Episcopal Cathedral.",
+          "url": "https://stayhappening.com/pittsburgh--christmas",
+          "source": "Stay Happening"
+        },
+        {
+          "title": "Trans-Siberian Orchestra",
+          "meta": "Sat, 19 Dec at 07:30 pm, PPG Paints Arena",
+          "summary": "Trans-Siberian Orchestra plays PPG Paints Arena on Saturday evening.",
+          "url": "https://stayhappening.com/pittsburgh--christmas",
+          "source": "Stay Happening"
+        },
+        {
+          "title": "River City Brass Holiday Concert",
+          "meta": "Sun, 20 Dec at 07:00 pm, 416 W North Avenue, Pittsburgh",
+          "summary": "Opus: Impact presents a River City Brass holiday concert on the North Side on Sunday evening.",
+          "url": "https://stayhappening.com/pittsburgh--christmas",
+          "source": "Stay Happening"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "westviewborough.com (request timed out)",
+    "PennDOT District 11 news index (404; individual advisories seen via search only)",
+    "Pittsburgh Regional Transit: details of the O1 and O12 detours not retrieved",
+    "Ross Township news flash (search showed only older items)",
+    "National Weather Service warnings not checked",
+    "Post-Gazette, WTAE, KDKA, WPXI, PublicSource, Pittsburgh City Paper and Visit Pittsburgh not checked directly",
+    "Event details come from search-result listings; individual event pages were not opened to confirm"
+  ]
+}

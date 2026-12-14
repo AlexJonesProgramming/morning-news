@@ -1,0 +1,55 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Ultimate Exorcist Kiyoshi manga gets TV anime",
+          "meta": "TV series - no premiere window given",
+          "summary": "TOHO animation announced a television anime of Shoichi Usui's manga Ultimate Exorcist Kiyoshi (Exorcist no Kiyoshi-kun). A teaser trailer will debut December 19 at 11:00 a.m. JST on the TOHO animation YouTube channel and at its Jump Festa 2027 booth.",
+          "url": "https://www.anime.com/news/ultimate-exorcist-kiyoshi-tv-anime-announced",
+          "source": "Anime.com News"
+        },
+        {
+          "title": "Pac-Man Fuwafuwa Friends short anime announced",
+          "meta": "Short-form series - January 2027, streaming on YouTube (Japan)",
+          "summary": "Bandai Namco Entertainment announced a short-episode anime featuring Pac-Man and the ghosts as felt dolls, premiering in January 2027 on Pac-Man's official Japanese YouTube channel. The opening is already available.",
+          "url": "https://donotaku.com/en/news/pac-man-gets-adorable-in-new-anime-pac-man-fuwafuwa-friends",
+          "source": "DonOtaku"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "Dengeki Daisy TV anime sets premiere date",
+          "meta": "January 9, 2027 - Japan TV",
+          "summary": "The TV anime of Kyousuke Motomi's shojo manga Dengeki Daisy got its first confirmed premiere date, alongside a second promotional video, theme songs by Tani Yuuki and Leina, and four more cast members.",
+          "url": "https://animenagi.com/dengeki-daisy-anime-january-9-2027-premiere-cast-theme-songs/",
+          "source": "AnimeNagi"
+        },
+        {
+          "title": "Zeikin de Katta Hon TV anime sets premiere window",
+          "meta": "April 2027 - Japan TV",
+          "summary": "The staff of the Zeikin de Katta Hon (The Book Bought with Taxes) TV anime announced an April 2027 premiere on TV Tokyo and affiliates and on BS NTV, along with cast, staff, a teaser video and a teaser visual.",
+          "url": "https://wisevoter.com/world/2026/12/14/zeikin-de-katta-hon-anime-april-2027-premiere",
+          "source": "Wisevoter"
+        },
+        {
+          "title": "The World's Finest Assassin season 2 gets new trailer, US sneak peek tonight",
+          "meta": "January 13, 2027 - Japan TV; US and Canada theatrical sneak peek December 14, 2026 at 7 PM local time",
+          "summary": "Season 2 unveiled a key visual and trailer on Monday and is slated to premiere January 13, 2027 per Anime Corner; a separate report says it will run 12 episodes and that Crunchyroll Anime Nights will screen the premiere at select US and Canadian theaters on December 14. It is not clear from these reports whether the January 13 date is newly announced.",
+          "url": "https://animecorner.me/the-worlds-finest-assassin-season-2-unveils-key-visual-trailer/",
+          "source": "Anime Corner"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing returned a stale page (newest item dated December 9), so December 13-14 ANN coverage was only seen through search snippets",
+    "Crunchyroll News listing showed nothing newer than December 12",
+    "Jump Festa 2027 has not happened yet (December 19-20), so there are no stage announcements to report"
+  ]
+}
