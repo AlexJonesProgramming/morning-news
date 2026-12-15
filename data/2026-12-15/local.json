@@ -1,0 +1,95 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "Inbound Liberty Tunnel closes overnight Tuesday and Thursday",
+          "meta": "Tuesday and Thursday nights, December 15 and 17, 8:00 PM to 5:00 AM, weather permitting; City of Pittsburgh",
+          "summary": "PennDOT says the inbound (northbound) Liberty Tunnel will close each of those nights for roof replacement work, with inbound traffic detoured via Route 51, I-376 and the Fort Pitt Tunnel and Bridge. The outbound direction is not closed at the same time.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/inbound-liberty-tunnel-overnight-closures-this-week-in-pittsburg3",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Peoples gas rates to rise January 1",
+          "meta": "Takes effect January 1; Peoples natural gas customers",
+          "summary": "Axios Pittsburgh reports the Pennsylvania Public Utility Commission voted December 3 to grant Peoples nearly $85 million in additional annual revenue, down from the $164 million the utility requested. The search result did not state the change to a typical bill.",
+          "url": "https://www.axios.com/newsletters/axios-pittsburgh-233845c0-b7b0-4c19-9ea9-11f2925a39c9",
+          "source": "Axios Pittsburgh"
+        },
+        {
+          "title": "Allegheny County 2027 budget signed, with a line-item cut to the Sheriff's Office",
+          "meta": "Signed Sunday, December 13; County Council vote on a related ordinance expected Tuesday, December 15",
+          "summary": "County Executive Sara Innamorato signed the 2027 county budget and vetoed $877,825 from the Sheriff's Office in a dispute over who guards jail inmates during hospital stays; Sheriff Kevin Kraus said the cut strips resources his office uses for public safety and service. Council is expected to vote Tuesday on an ordinance assigning hospital watches of four hours or more to deputies, and Innamorato said the money could be restored by a budget amendment.",
+          "url": "https://www.wesanews.org/politics-government/2026-12-14/allegheny-county-jail-sheriff-budget-veto-hospital-transport-dispute",
+          "source": "90.5 WESA"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Polar Express Movie Night",
+          "meta": "December 17, 2026; listed as 6:00 PM - 8:00 PM at Ross Community Park and as 5:30 PM - 8:00 PM at Ross Township Recreation Center Gymnasium, 1000 Ross Municipal Drive",
+          "summary": "Ross Township recreation movie night. The township calendar lists it twice with different start times and venue names, so check the listing before going.",
+          "url": "https://www.ross.pa.us/calendar.aspx?view=list&year=2026&month=12&day=17",
+          "source": "Ross Township"
+        },
+        {
+          "title": "Allegheny County Holiday Laser Show at North Park",
+          "meta": "Dec. 17 to 23; showtimes 6:30 to 8 p.m., 8 to 9:30 p.m. and 9:30 to 11 p.m.; North Park pool parking lot, 9901 S. Ridge Drive, McCandless",
+          "summary": "A 40-minute drive-in laser show synced to holiday music, watched from your own vehicle. The cost is $30 per vehicle, with one ticket needed per vehicle.",
+          "url": "https://community.triblive.com/news/4204320",
+          "source": "TribLive"
+        },
+        {
+          "title": "Live Nativity at Trinity Lutheran Evangelical Church",
+          "meta": "Dec. 19, 4:30 and 5:30 p.m.; 2500 Brandt School Road, Franklin Park",
+          "summary": "The church holds its annual Live Nativity with two presentations.",
+          "url": "https://community.triblive.com/news/4200206",
+          "source": "TribLive"
+        },
+        {
+          "title": "It's a Wonderful Life in Concert",
+          "meta": "Wed, Dec 16, 7 PM; Heinz Hall",
+          "summary": "The Pittsburgh Symphony Orchestra performs the film score live while the holiday movie plays on screen.",
+          "url": "https://www.steelcitycellar.com/pittsburgh/this-week",
+          "source": "Steel City Cellar"
+        },
+        {
+          "title": "Holiday Brass Spectacular",
+          "meta": "Thu, Dec 17, 7:30 PM; Heinz Hall",
+          "summary": "Pittsburgh Symphony Orchestra brass players perform holiday repertoire.",
+          "url": "https://culturaldistrict.org/calendar?end_date=612&order_by=date&page=1",
+          "source": "Pittsburgh Cultural Trust"
+        },
+        {
+          "title": "Roboto Punk Rock Flea Market",
+          "meta": "Sat Dec 19, 12-5pm; The Mr. Roboto Project (listed in Bloomfield)",
+          "summary": "A pop-up punk rock flea market at the Mr. Roboto Project.",
+          "url": "https://arcane.city/events/this-week",
+          "source": "Arcane City"
+        },
+        {
+          "title": "Hidden Relics holiday market",
+          "meta": "Sun Dec 20, 11 AM; Studebaker Metals, Pittsburgh",
+          "summary": "A handmade-only holiday market with local and traveling vendors plus flash tattoos; listed as all ages.",
+          "url": "https://arcane.city/events/this-week",
+          "source": "Arcane City"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "PennDOT District 11 news index page returned HTTP 404; PennDOT items come from search results only, so other new advisories may be missing",
+    "Pittsburgh Regional Transit alerts page returned HTTP 404; the detours index still lists O1 Ross Flyer and O12 McKnight Flyer but route-level details were not checked",
+    "West View Borough site returned no news or notice content",
+    "North Hills School District notices not checked",
+    "KDKA, WTAE, PublicSource and Pittsburgh City Paper not checked",
+    "Utility outages and boil-water notices: no current Allegheny County notice found in search, utility sites not checked directly",
+    "Weather: NWS winter weather advisory seen only for higher elevations of Fayette County; Allegheny County alert status not checked directly",
+    "Outcome of Tuesday's Pittsburgh City Council line-item budget vote not yet available at run time"
+  ]
+}
