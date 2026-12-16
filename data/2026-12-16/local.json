@@ -1,0 +1,89 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "Slick spots possible this morning as rain changes to snow",
+          "meta": "Wednesday morning, December 16, Pittsburgh area",
+          "summary": "WPXI says to watch for a few slick spots early Wednesday as colder temperatures change rain showers to snow showers. The National Weather Service told TribLive that accumulation in the city would be minimal, about a tenth of an inch, with 2 to 5 inches possible in the ridges by dawn Wednesday.",
+          "url": "https://www.wpxi.com/weather/slick-spots-possible-wednesday-morning-rain-chances-snow/PYTDT4RDPVC5HBI5RQGZ6NBHIU/",
+          "source": "WPXI"
+        },
+        {
+          "title": "PRT opens six new University Line bus stops in Uptown",
+          "meta": "Opened last week; Uptown, between Downtown and Oakland",
+          "summary": "Pittsburgh Regional Transit opened six new stations in Uptown for its $291 million bus rapid-transit line, including Pride Street Station at Pride Street and Forbes Avenue. PRT plans to complete the Downtown-Oakland project by June, and Uptown's new bike lanes are due to open next spring.",
+          "url": "https://triblive.com/local/prt-celebrates-milestone-in-291-million-university-line-project/",
+          "source": "TribLive"
+        },
+        {
+          "title": "Pittsburgh overhauls its snow plow routes",
+          "meta": "City of Pittsburgh streets, this winter",
+          "summary": "WPXI reports the city has overhauled its plow routes and is promising improvement over last winter. This applies to city streets, not West View or Ross.",
+          "url": "https://www.wpxi.com/news/local/pittsburgh-overhauls-plow-routes-promises-improvement-over-last-winter/5EEP3MVIBRHHTILKOPW2JD2OJE/",
+          "source": "WPXI"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "21+ Night: Solstice Soiree",
+          "meta": "Friday, December 18, Kamin Science Center, North Side",
+          "summary": "Adults-only evening at the science center, listed by the Greater Pittsburgh Arts Council in its picks for the week. The listing gives no start time.",
+          "url": "https://www.pittsburghartscouncil.org/blog/cant-miss-pittsburgh-art-exhibits-concerts-and-performances-december-14-20",
+          "source": "Greater Pittsburgh Arts Council"
+        },
+        {
+          "title": "The Polar Express 3D",
+          "meta": "Dec. 19 at 2:45 p.m., Rangos Giant Cinema, Kamin Science Center",
+          "summary": "The annual 3D run of The Polar Express on the giant screen, with additional dates and times through Christmas Eve.",
+          "url": "https://www.pittsburghmagazine.com/things-to-do-this-weekend-in-pittsburgh/",
+          "source": "Pittsburgh Magazine"
+        },
+        {
+          "title": "Penn Avenue Holiday Crawl",
+          "meta": "Saturday, December 19, 12-4 p.m., Penn Avenue in Garfield",
+          "summary": "More than 17 businesses host pop-ups, local vendors and activities for last-minute shopping. Another listing describes it as more than 30 pop-up vendors in the Penn Avenue Arts and Commercial District.",
+          "url": "https://nextpittsburgh.com/events/holiday-market-guide-35-places-to-buy-local",
+          "source": "NEXTpittsburgh"
+        },
+        {
+          "title": "Winter Solstice Make-It-Now",
+          "meta": "Dec. 19, 5-9 p.m., Pittsburgh Glass Center",
+          "summary": "An evening of hot glass demonstrations, candlelit activities, fireside snacks and short hands-on glassmaking sessions with local artists. Registration is required.",
+          "url": "https://www.pittsburghmagazine.com/things-to-do-this-weekend-in-pittsburgh/",
+          "source": "Pittsburgh Magazine"
+        },
+        {
+          "title": "Santa Fun Cruise",
+          "meta": "Dec. 19-20, departs from Station Square",
+          "summary": "Gateway Clipper riverboat cruise with Santa, a DJ dance party for kids and a treat from Santa. Boarding times are on the Gateway Clipper site; the listing mentions a $10-off code, HOLIDAY26, through December.",
+          "url": "https://www.pittsburghmagazine.com/things-to-do-this-weekend-in-pittsburgh/",
+          "source": "Pittsburgh Magazine"
+        },
+        {
+          "title": "Queer Craft Market Winter Bazaar",
+          "meta": "Sunday, Dec. 20, 12-4 p.m., RE360 Warehouse",
+          "summary": "Annual winter market with more than 45 LGBTQIA+ makers, artists and creators from around the region.",
+          "url": "https://nextpittsburgh.com/events/holiday-market-guide-35-places-to-buy-local",
+          "source": "NEXTpittsburgh"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so everything comes from search result snippets only",
+    "West View Borough site (westviewborough.com / wvboro.com) - news and calendar not readable",
+    "Ross Township news flashes - headlines only (2027 trash and recycling info, Jacks Run Road Bridge closure update), no details",
+    "PennDOT District 11 travel advisories - no current advisories retrieved",
+    "Pittsburgh Regional Transit service alerts and detours page - not readable",
+    "Pittsburgh City Council 2027 budget line-item vote outcome - not confirmed",
+    "North Hills School District notices - home page snippet only",
+    "WESA, Pittsburgh Post-Gazette, WTAE, KDKA, PublicSource - not checked",
+    "Pittsburgh City Paper, Visit Pittsburgh and North Hills venue calendars - no usable results; no West View or North Hills events found"
+  ]
+}

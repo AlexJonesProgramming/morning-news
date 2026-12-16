@@ -1,0 +1,49 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "New Digimon TV anime is titled Digimon Crest Azul, premieres April 4",
+          "meta": "TV series - April 4, 2027 (Japan TV, Fuji TV and other channels, 9:00 a.m. JST)",
+          "summary": "The Digimon franchise announced on Tuesday that its all-new television anime is titled Digimon Crest Azul (Digimon Ao no Akashi) and will premiere on April 4 on Fuji TV and other channels at 9:00 a.m. JST. A video revealing cast and staff accompanied the announcement.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-15/new-digimon-tv-anime-video-unveils-cast-staff-digimon-crest-azul-title-april-4-debut/.244807",
+          "source": "Anime News Network"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "Code Geass: Star Chaser Aspal to screen in four parts in Japan from March 5",
+          "meta": "Japan theatrical - March 5, April 2, April 30 and May 28, 2027",
+          "summary": "The new Code Geass anime will screen in Japan in four parts: Part I on March 5, 2027, Part II on April 2, Part III on April 30 and Part IV on May 28. A teaser trailer and more cast were revealed alongside the dates.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-16/new-code-geass-star-chaser-aspal-anime-reveals-teaser-trailer-more-cast-premiere-dates/.244824",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "GKIDS to screen Chiikawa film in North America on April 9",
+          "meta": "North America theatrical - April 9, 2027",
+          "summary": "GKIDS announced on Tuesday that it has acquired the North American rights to Chiikawa the Movie: The Secret of the Mermaid Island, the first Chiikawa anime film, and will screen it in theaters on April 9. Crunchyroll News reports the release as April 2027.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-15/gkids-to-screen-chiikawa-anime-film-in-n-america-on-april-9/.244815",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Crunchyroll announces Winter 2027 streaming lineup",
+          "meta": "US streaming - Winter 2027 season; individual premiere dates listed in the lineup",
+          "summary": "Crunchyroll announced its Winter 2027 lineup on Tuesday, December 15, with over 50 new and returning titles and a separate list of English dubs. The lineup lists The Guy She Was Interested In Wasn't a Guy at All (CloverWorks) for January 8.",
+          "url": "https://www.cbr.com/crunchyroll-winter-2027-anime-lineup/",
+          "source": "CBR"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing page could not be fetched directly (page extraction unavailable); coverage is from search result snippets only, so some December 15-16 items may be missing",
+    "Crunchyroll News listing page could not be fetched directly; coverage is from search result snippets only",
+    "Full Crunchyroll Winter 2027 lineup with per-title premiere dates could not be read",
+    "Jump Festa 2027 has not happened yet (December 19-20), so there are no stage announcements to report"
+  ]
+}

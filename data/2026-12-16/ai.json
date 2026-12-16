@@ -1,0 +1,104 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "DeepSeek's New AI: This Is Where It Gets Insane",
+          "meta": "Two Minute Papers",
+          "summary": "Covers DeepSeek's V4.1 Flash 1214 release, drawing on DeepSeek's API news post and community demos (no transcript available, so details are unknown).",
+          "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+          "source": "YouTube"
+        },
+        {
+          "title": "OpenAI's GPT 6.3 Astra Is Getting Harder To Control",
+          "meta": "Two Minute Papers",
+          "summary": "A look at GPT-6.3 Astra based on OpenAI's system card, with the title pointing at control and safety findings (no transcript available).",
+          "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+          "source": "YouTube"
+        },
+        {
+          "title": "Our Agents Shipped 6,000 PRs. Now They Build Features - Alex Lebedev, PostHog",
+          "meta": "AI Engineer",
+          "summary": "Alex Lebedev shows PostHog agents turning error tracking and session replay data into prioritized reports, sandboxed pull requests and feature requests, with a live demo and the engineering behind scouts, persistent memory, rubric benchmarking and post-merge follow-up checks (description only, no transcript).",
+          "url": "https://www.youtube.com/watch?v=bQp756z71R0",
+          "source": "YouTube"
+        },
+        {
+          "title": "Warning: This Pull Request Contains Graphic Content - Stephen Chin & Cassandra Chin",
+          "meta": "AI Engineer",
+          "summary": "Stephen and Cassandra Chin present Tracetoon, which reconstructs agent sessions into evidence-grounded pull request descriptions and comics, and Relate, a way to connect changes, decisions and checks, with comparisons of writing and review strategies that improve PR quality at lower token cost (description only, no transcript).",
+          "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Google releases Gemini Decision 2",
+          "meta": "Google DeepMind - model release",
+          "summary": "Released December 15 as a hosted Decisions API, it takes text, images, audio, video or PDFs plus a fixed question set and returns probabilities in one pass instead of generated text, at $0.10 per million input tokens with no output charge. Google says it ties for first on the Artificial Analysis Decision Index and handles up to 1,000 questions per request, which makes it a cheap option for classification, routing and guardrail calls inside agents.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "source": "Google"
+        },
+        {
+          "title": "Nvidia releases open-weight Nemotron 3.5 Decision",
+          "meta": "Nvidia - open-weight model release",
+          "summary": "Nvidia's first decision model, released December 15, is a roughly 8.5 billion parameter model built on Mistral's Ministral 3 with open weights on Hugging Face under the OpenMDW 1.1 license, and can be run locally and fine-tuned on your own data. It targets agent judgment calls such as tool selection and action safety checks, returning option probabilities rather than text; speed and benchmark claims are Nvidia's own.",
+          "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+          "source": "NVIDIA Developer Blog"
+        },
+        {
+          "title": "OpenAI's Jalapeno chip posts up to 17x Nvidia Vera Rubin's performance per watt in SemiAnalysis benchmark",
+          "meta": "OpenAI - hardware benchmark",
+          "summary": "In SemiAnalysis's AgentX agentic inference benchmark, OpenAI's in-house Broadcom-built inference chip delivered up to 17 times the performance per watt of Nvidia's Vera Rubin NVL72 while running Meta's Muse Spark Open 816B. Other coverage notes the gap is largest at low latency and narrows sharply at higher latencies, with the two converging at peak batch throughput.",
+          "url": "https://tech.yahoo.com/ai/articles/openai-jalapeno-ai-chip-beats-040011649.html",
+          "source": "Yahoo Tech (Stocktwits)"
+        },
+        {
+          "title": "Nvidia reportedly halts China shipments of export-compliant AI chips",
+          "meta": "Nvidia - export and supply news (sourced report)",
+          "summary": "Two people familiar with the matter told Reuters that Nvidia has told Chinese customers it is suspending shipments of several AI chips it is still permitted to sell under US export rules, and cancelled planned December shipments of a newer model. The sources did not say why or for how long, and Nvidia did not immediately comment.",
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Anthropic says it runs about 43,000 agents at once internally",
+          "meta": "Anthropic - research report",
+          "summary": "A December 15 report on Anthropic's internal agent use says its main agent platform had about 43,000 agents running concurrently by October against roughly 5,300 employees, with about three in four agents working in teams of 10 or more and week-plus tasks rising from 4 percent to about 70 percent of agent output between March and October. All figures are Anthropic's own and not independently verified.",
+          "url": "https://theindependentai.com/news/2026-12-16/anthropic-43000-agents-outnumber-staff",
+          "source": "The Independent AI"
+        },
+        {
+          "title": "Anthropic, OpenAI and Meta detail Russian AI-enabled recruitment operation",
+          "meta": "Anthropic, OpenAI, Meta - security disclosure",
+          "summary": "The three companies jointly said a Russian operation used AI tools to trick young men in Africa and elsewhere into fighting in Ukraine. It is a rare coordinated misuse disclosure across three major labs.",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "source": "Anthropic"
+        },
+        {
+          "title": "Anthropic proposes seven principles for laws embedding independent evaluators in AI labs",
+          "meta": "Anthropic - policy proposal",
+          "summary": "Anthropic urged lawmakers to pass laws in 2027 requiring frontier developers above compute and revenue or spending thresholds to host independent verification organizations with access comparable to internal safety staff. The principles include a focus on catastrophic risks, public reports, government enforcement powers and pooled funding to keep evaluators independent.",
+          "url": "https://nhip.verai.vn/en/2026-12-16",
+          "source": "LLM & Agent Briefing (verai.vn)"
+        },
+        {
+          "title": "Anthropic signs 15-year lease as sole tenant of a Sydney data center",
+          "meta": "Anthropic - infrastructure deal",
+          "summary": "Macquarie Technology Group announced that a wholly owned Anthropic subsidiary will be the sole tenant of its IC3 SuperWest facility in Macquarie Park, Sydney, on an initial 15-year term with renewal options. The announcement comes from the landlord; Anthropic has not posted it on its own newsroom.",
+          "url": "https://www.macquarietechnologygroup.com/news/macquarie-technology-group-signs-ic3-superwest-customer-contract-and-secures-funding/",
+          "source": "Macquarie Technology Group"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run (extract backend error), so TechCrunch, The Verge and smol.ai news could not be read; top stories are drawn from search-result summaries and were not confirmed against the primary pages",
+    "Transcripts unavailable for all four channel videos; summaries are from titles and descriptions only",
+    "Draft US SAFE AI Act (developer liability for frontier-model harm) was mentioned in one digest but could not be confirmed, so it is not included"
+  ]
+}
