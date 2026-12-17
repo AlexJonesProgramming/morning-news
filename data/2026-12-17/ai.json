@@ -1,0 +1,91 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI - Taylor Luttrell-Williams, Sonar",
+          "meta": "AI Engineer",
+          "summary": "A workshop that runs Sonar's Gitar agent over three pull requests in a ticketing app, going from a first review to business-context rules, CI failure diagnosis, automatic fixes and merge controls (summarised from the description; no transcript).",
+          "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+          "source": "YouTube"
+        },
+        {
+          "title": "Build Your First Kiro Crew App - Arundeep Nagaraj & Dan Kiuna, AWS",
+          "meta": "AI Engineer",
+          "summary": "A workshop that builds a Kiro Crew app turning an issue backlog into a board where parallel agents triage, reproduce, fix and review bugs with a human making the merge decision, then packages it for teammates to install (summarised from the description; no transcript).",
+          "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Google launches Gemini Titanium, a cybersecurity model for vetted partners",
+          "meta": "Google - model release, Dec 16",
+          "summary": "Google released Gemini Titanium, a frontier model for cyber defense priced at $6 per million input tokens and $30 per million output tokens, available only to approved partners in the new Fairwind Beacon tier of its Fairwind program. Another report says it found over 100 zero-day flaws in major internet systems during a 48-hour test.",
+          "url": "https://zeniteq.com/news/google-launches-gemini-titanium-for-vetted-cyber-teams-saub69",
+          "source": "Zeniteq"
+        },
+        {
+          "title": "Google DeepMind releases Gemini Live 1 and Gemini Live Duplex 1",
+          "meta": "Google DeepMind - model release",
+          "summary": "Two real-time audio-visual conversation models: Gemini Live Duplex 1 is DeepMind's first full-duplex model that can see, listen and talk at once, and Gemini Live 1 supports 70+ languages and 2000+ voices. Both are in Google AI Studio and the Live Interactions API, which makes them usable for building voice agents now.",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "source": "Google DeepMind"
+        },
+        {
+          "title": "Perplexity open-sources Hydra 1 Flash, a 321B model for multi-agent web research",
+          "meta": "Perplexity - open-weight release, Dec 16",
+          "summary": "Hydra 1 Flash is a 321B-parameter mixture-of-experts model post-trained from GLM-5.3-Flash with reinforcement learning, where several agents share the same weights and coordinate over a message board. Weights are MIT-licensed in FP8, and going from one to four agents reportedly raised its WANDR benchmark reward from 65.5% to 80.6%.",
+          "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "Anthropic in talks for about $17 billion in financing to buy Nvidia chips",
+          "meta": "Anthropic - financing, reported Dec 16",
+          "summary": "Reuters, citing a source familiar with the matter, reports Anthropic is in talks to raise about $17 billion to buy chips from Nvidia as part of the chipmaker's $500 billion financing platform; the headline names Goldman and Apollo as being in the talks.",
+          "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
+          "source": "Reuters"
+        },
+        {
+          "title": "Meta launches Muse Video 2 and Muse Image 2",
+          "meta": "Meta - model release, Dec 16",
+          "summary": "Meta's new video model generates clips up to 30 seconds with synchronized audio from a prompt plus image, video or audio references, alongside a new image model. Both are rolling out in the Muse app and the Meta API, priced at $0.08 per second of video and $0.01 per image.",
+          "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+          "source": "Meta"
+        },
+        {
+          "title": "Physical Intelligence previews its pi-1 robot foundation model",
+          "meta": "Physical Intelligence - research preview, Dec 16",
+          "summary": "The model is pre-trained on actions alongside images, video and text, and is listed with a physical task horizon of just under 7 minutes, roughly 10 times that of the earlier pi-0.7.",
+          "url": "https://pi.website/blog/pi1",
+          "source": "Physical Intelligence"
+        },
+        {
+          "title": "FTC settlement to let schools and parents turn off AI answers in Google Search",
+          "meta": "Google - regulation",
+          "summary": "A record $1 billion FTC settlement will give schools and parents the option of Search without Gemini-powered answers, a choice Google had previously said it could not offer.",
+          "url": "https://zeniteq.com/news/google-will-let-schools-turn-off-ai-in-search-v836pm",
+          "source": "Zeniteq"
+        },
+        {
+          "title": "LangChain releases raven-1, a model for evaluating agent trajectories",
+          "meta": "LangChain - model release",
+          "summary": "LangChain claims raven-1 reaches 90% of Claude Opus 5.5's accuracy at 450x lower cost on its internal benchmark, handles trajectories of millions of tokens and points to the evidence behind each answer. It is free until December 31, 2026 in LangSmith Online Evaluators and is also on OpenRouter.",
+          "url": "https://aitopnews.wiki/items/x0hwyt4d75qkygfixqmwv6l8p",
+          "source": "AiTopNews"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so top stories are based on search-result summaries only and no article or primary source was opened to confirm details",
+    "TechCrunch AI and smol.ai news pages could not be fetched",
+    "Video transcripts were unavailable for all new videos",
+    "Reports of Perplexity raising funding at a $35 billion valuation and an OpenAI proposal for a federal AI safety agency appeared in search results but could not be confirmed, so they are left out"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "section": "movies",
+  "groups": [
+    {
+      "heading": "Opening this weekend",
+      "items": [
+        {
+          "title": "Avengers: Doomsday",
+          "meta": "Friday, December 18, 2026 - Disney / Marvel Studios",
+          "summary": "The Russo brothers' Marvel crossover, with Robert Downey Jr. returning as Doctor Doom, is forecast by Boxoffice Pro to open to $400M-$425M domestically, which would be the biggest opening ever; it is not playing in IMAX in North America.",
+          "url": "https://www.boxofficepro.com/weekend-preview-avengers-doomsday-x-dune-part-three-and-a-record-breaking-weekend/",
+          "source": "Boxoffice Pro"
+        },
+        {
+          "title": "Dune: Part Three",
+          "meta": "Friday, December 18, 2026 - Warner Bros.",
+          "summary": "Denis Villeneuve's trilogy finale, adapting Dune Messiah with Timothee Chalamet and Zendaya, opens against Doomsday with North American IMAX screens to itself for a reported three weeks.",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/",
+          "source": "The Hollywood Reporter"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so nothing could be opened directly; all items rest on search result snippets",
+    "Box Office Mojo release schedule changes page (not readable)",
+    "The Numbers release schedule changes page (not readable)",
+    "Deadline, Variety and TheWrap release date stories from the last 24-36 hours (searches returned no fresh results, so new or changed dates may have been missed)"
+  ]
+}

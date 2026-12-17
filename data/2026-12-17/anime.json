@@ -1,0 +1,62 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Makoto Shinkai's new film is titled Window between us",
+          "meta": "Film - opens 2027 (Japan)",
+          "summary": "Makoto Shinkai announced at a press conference on Thursday that his new feature film is titled Window between us (Mado in Japanese) and will open in 2027. Kurumi Inagaki stars as the protagonist Inaho; no exact date was given.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Midori no Makibao gets new anime project",
+          "meta": "New animation project (format not stated) - spring 2027",
+          "summary": "The official website for the Midori no Makibao TV anime announced a new animation project that will debut in spring 2027 to commemorate the anime's 30th anniversary.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Ochikobore Eishi Minarai no Shonen light novel has anime in the works",
+          "meta": "Anime adaptation - format and premiere window not announced",
+          "summary": "Monthly Comic Rex magazine's X account announced that an anime adaptation of Masai's light novel Ochikobore Eishi Minarai no Shonen. (Jitsu wa) Saikyo Saiaku no Ansatsusha. (The Lazy Boy is, in Fact. The Strongest and Most Brutal Assassin.) is in the works. No studio, format or date has been given.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860",
+          "source": "Anime News Network"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "The Wrong Way to Use Healing Magic season 2 set for July 2027",
+          "meta": "July 2027 - Japan TV premiere",
+          "summary": "The second season, first announced in August 2024, revealed a teaser trailer and visual along with a July 2027 premiere. Kikuko Inoue takes over the role of Rose from the late Atsuko Tanaka.",
+          "url": "https://otakukart.com/the-wrong-way-to-use-healing-magic-season-2-sets-july-2027-premiere-reveals-roses-new-voice-actress/",
+          "source": "OtakuKart"
+        },
+        {
+          "title": "Cherry and Virgin anime film opens March 19 in Japan",
+          "meta": "March 19, 2027 - Japan theatrical",
+          "summary": "Toei began streaming a trailer for Masanao Kawajiri's original anime film Cherry and Virgin, revealing it will open in theaters in Japan on March 19, 2027.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Would you like to be a tanuki? TV anime sets July 2027 debut",
+          "meta": "July 2027 - Japan TV premiere",
+          "summary": "Happinet revealed the first key visual, main cast and a July 2027 debut for the TV anime of Tomo Nagawa's manga. Jun Kamiya is directing at Nippon Animation, with Shogo Yano and Sayumi Suzushiro starring.",
+          "url": "https://animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855",
+          "source": "Anime News Network"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing page could not be fetched directly (page extraction unavailable); ANN coverage is based on search results only and may be incomplete",
+    "Crunchyroll News page could not be fetched directly; coverage is based on search results only",
+    "Jump Festa 2027: no stage announcements found yet in search results; event schedule not confirmed this run"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "Highland Park Bridge ramp from Route 8 closes overnight Thursday for emergency repairs",
+          "meta": "10 p.m. Thursday, Dec. 17 until about 5 a.m. Friday, weather permitting; ramp from southbound Route 8 (Washington Boulevard) to the Highland Park Bridge, Pittsburgh",
+          "summary": "PennDOT crews will make emergency deck repairs on the ramp. Ramp traffic will be detoured.",
+          "url": "https://pennwatch.org/highland-park-bridge-ramp-from-route-8-to-close-overnight-thursday-for-emergency-repairs",
+          "source": "PennWatch (PennDOT announcement)"
+        },
+        {
+          "title": "Overhead sign inspections bring lane restrictions on Allegheny County roads Thursday and Friday",
+          "meta": "9 a.m. to 3 p.m. Thursday and Friday, Dec. 17 and 18, weather permitting; various roads and bridges in Allegheny County",
+          "summary": "PennDOT says sign inspection work will cause alternating single-lane restrictions and traffic shifts on several roads and bridges. The specific locations are listed in the PennDOT advisory and could not be read for this report.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/various-overhead-sign-inspections-thursday--friday-in-allegheny-",
+          "source": "PennDOT District 11"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Concert for Theo",
+          "meta": "Friday, December 18, Mr. Smalls (Millvale)",
+          "summary": "Listed in City Cast Pittsburgh's daily events for Friday. The listing gives no start time.",
+          "url": "https://mrsmalls.com/events/concert-for-theo/",
+          "source": "City Cast Pittsburgh"
+        },
+        {
+          "title": "Ho Ho Honky Tonk",
+          "meta": "Friday, December 18, Bottlerocket (Allentown)",
+          "summary": "Listed in City Cast Pittsburgh's daily events for Friday. The listing gives no start time.",
+          "url": "https://pittsburgh.citycast.fm/events",
+          "source": "City Cast Pittsburgh"
+        },
+        {
+          "title": "Community Campfire",
+          "meta": "Friday, December 18, 3 Rivers Outdoor Co. (Regent Square)",
+          "summary": "A Friday community campfire at the outdoor shop, listed in City Cast Pittsburgh's daily events. The listing gives no start time.",
+          "url": "https://3-rivers-outdoor-co.myshopify.com/blogs/events/community-campfire-fridays-at-3roc",
+          "source": "City Cast Pittsburgh"
+        },
+        {
+          "title": "Square Dance and Holiday Party",
+          "meta": "Saturday, December 19, Steel City Square (Lawrenceville)",
+          "summary": "Listed in City Cast Pittsburgh's daily events for Saturday. The listing gives no start time.",
+          "url": "https://pittsburgh.citycast.fm/events",
+          "source": "City Cast Pittsburgh"
+        },
+        {
+          "title": "Shell Diorama Workshop",
+          "meta": "Sunday, December 20, Ketchup City Creative (Sharpsburg)",
+          "summary": "A build-a-tiny-world shell diorama workshop, listed in City Cast Pittsburgh's daily events for Sunday. The listing gives no start time.",
+          "url": "https://pittsburgh.citycast.fm/events",
+          "source": "City Cast Pittsburgh"
+        },
+        {
+          "title": "Polar Express Hot Cocoa Storytime",
+          "meta": "Sunday, December 20, Riverstone Books (Squirrel Hill)",
+          "summary": "A Polar Express storytime with hot cocoa at the bookstore, listed in City Cast Pittsburgh's daily events for Sunday. The listing gives no start time.",
+          "url": "https://pittsburgh.citycast.fm/events",
+          "source": "City Cast Pittsburgh"
+        },
+        {
+          "title": "Minotaur",
+          "meta": "Fri, Dec 11 - Wed, Dec 23, 2026, Harris Theater",
+          "summary": "Listed on the Pittsburgh Cultural Trust calendar as running at the Harris Theater through December 23. Showtimes were not shown in the listing.",
+          "url": "https://trustarts.org/calendar",
+          "source": "Pittsburgh Cultural Trust"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so everything is from search-result snippets only",
+    "West View Borough site (westviewborough.com) not checked",
+    "Ross Township announcements not checked",
+    "Allegheny County and City of Pittsburgh announcements not checked, including the outcome of Tuesday's City Council 2027 budget vote",
+    "Pittsburgh Regional Transit alerts and holiday schedule pages could not be read",
+    "PennDOT District 11 advisory list could not be read in full; locations of the Dec. 17-18 sign inspections unknown",
+    "TribLive North Hills, WESA, Post-Gazette, KDKA and PublicSource: no current articles read",
+    "North Hills School District notices not checked",
+    "Pittsburgh City Paper and Visit Pittsburgh event calendars could not be read; no North Hills-specific new events found, and event start times are missing"
+  ]
+}
