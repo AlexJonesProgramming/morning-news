@@ -1,0 +1,88 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "Update: Pittsburgh City Council approves 2027 budget with no tax increase",
+          "meta": "Approved Thursday, December 17; applies to the City of Pittsburgh for 2027",
+          "summary": "Council passed Mayor Corey O'Connor's 2027 budget 6-3 with no tax hike or layoffs, relying on more than $30 million in rainy-day funds; the mayor has until the end of 2026 to sign it. Sources differ on the operating total: TribLive and CBS report $727 million, the Pittsburgh Business Times $731 million.",
+          "url": "https://triblive.com/local/pittsburgh-city-council-approves-2027-budget-despite-pushback-from-some-members/",
+          "source": "TribLive"
+        },
+        {
+          "title": "Westbound Route 50 Washington Pike down to one lane near I-79 in Collier",
+          "meta": "Friday, Dec. 18, 7 p.m. to 10 a.m.; Monday and Tuesday, Dec. 21 and 22, 9 a.m. to 3:30 p.m.; between the I-79 interchange and Stafford Avenue, weather permitting",
+          "summary": "PennDOT is doing inlet and drainage repairs on westbound Washington Pike in Collier Township, with a single-lane restriction during the listed periods.",
+          "url": "https://pennwatch.org/drainage-repairs-begin-tonight-on-route-50-washington-pike-in-collier-township",
+          "source": "PennWatch (PennDOT District 11 release)"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Holiday Lights Walking Tour",
+          "meta": "Saturday, December 19, 5 p.m., leaves from 1049 Penn Ave., Downtown (Walk the Burgh)",
+          "summary": "A guided two-hour, roughly two-mile walk past Downtown's Christmas trees, the gingerbread house display, the creche replica and the ice rink, ending at the Peoples Gas Holiday Market in Market Square.",
+          "url": "https://pittsburgh.tablemagazine.com/blog/what-to-do-in-pittsburgh-this-weekend/",
+          "source": "Table Magazine"
+        },
+        {
+          "title": "Highmark Holiday Pops",
+          "meta": "Continues through December 20, Heinz Hall, Downtown",
+          "summary": "The Pittsburgh Symphony Orchestra's annual holiday pops concerts are in their final weekend.",
+          "url": "https://www.pittsburghartscouncil.org/blog/cant-miss-pittsburgh-art-exhibits-concerts-and-performances-december-14-20",
+          "source": "Greater Pittsburgh Arts Council"
+        },
+        {
+          "title": "Santa at the History Center",
+          "meta": "Sunday, Dec. 20, 2026, 10:30 AM - 1:30 PM, Heinz History Center, 1212 Smallman Street, Pittsburgh",
+          "summary": "Santa visits the Heinz History Center in the Strip District; the event is included with general admission.",
+          "url": "https://www.heinzhistorycenter.org/event/santa-at-the-history-center-12202026",
+          "source": "Heinz History Center"
+        },
+        {
+          "title": "Who's Holiday!",
+          "meta": "Dec 18 - 23, Greer Cabaret Theater, Downtown",
+          "summary": "A holiday comedy listed on the Pittsburgh Downtown Partnership calendar, running through Tuesday.",
+          "url": "https://downtownpittsburgh.com/events/",
+          "source": "Pittsburgh Downtown Partnership"
+        },
+        {
+          "title": "The Nutcracker by Carnegie Performing Arts Center",
+          "meta": "Saturday, Dec. 19, 7 p.m. and Sunday, Dec. 20, 2 p.m., Andrew Carnegie Music Hall",
+          "summary": "Local dancers ages 5 through adult perform the holiday ballet. Tickets cost $18, online or starting one hour before each show.",
+          "url": "https://www.kidsburgh.org/your-pittsburgh-family-fun-guide-dec-18-20-performances-storytimes-creating-with-clay-and-more-including-free-diapers/",
+          "source": "Kidsburgh"
+        },
+        {
+          "title": "Music @ Main: Jazz Vinyl Listening Session from Our Pittsburgh Collection",
+          "meta": "Dec 18, 7PM, Carnegie Library of Pittsburgh - Downtown",
+          "summary": "An evening listening session of jazz records drawn from the library's Pittsburgh collection.",
+          "url": "https://downtownpittsburgh.com/events/",
+          "source": "Pittsburgh Downtown Partnership"
+        },
+        {
+          "title": "Holiday Lights 2026 at Kennywood",
+          "meta": "December 18-20, 2026, Kennywood, West Mifflin",
+          "summary": "The seasonal event features more than three million lights, rides and holiday characters including Rudolph and Clarice.",
+          "url": "https://pittsburgh.kidsoutandabout.com/content/things-do-weekend-and-around-pittsburgh",
+          "source": "Kids Out and About Pittsburgh"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so every item rests on search-result snippets only",
+    "West View Borough site (westviewborough.com) not checked",
+    "Ross Township announcements not checked",
+    "PennDOT District 11 advisory list not read directly; weekend closures on I-279, Route 19 and McKnight Road unconfirmed",
+    "Pittsburgh Regional Transit alerts and holiday schedule not checked",
+    "Allegheny County announcements, North Hills School District notices, National Weather Service warnings and utility outage or boil-water notices not checked",
+    "WESA, Post-Gazette, WTAE, WPXI and PublicSource not checked directly",
+    "Pittsburgh City Paper and Visit Pittsburgh event calendars not checked; no new North Hills events found"
+  ]
+}

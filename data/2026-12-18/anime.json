@@ -1,0 +1,34 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Sakana Sakatsuki's Star Tripper manga gets TV anime",
+          "meta": "TV series - 2027",
+          "summary": "MBS announced on Thursday that Star Tripper (Hoshitabi Shonen) is getting a TV anime that will debut in 2027, with Megumi Han starring as 303. Yuta Murano is directing and overseeing the scripts at studio Ajiado.",
+          "url": "https://animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
+          "source": "Anime News Network"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "Kindergarten Wars anime debuts April 10",
+          "meta": "April 10 - Japan TV premiere",
+          "summary": "The official X account for the TV anime of Yu Chiba's Kindergarten WARS manga revealed on Friday that the anime will debut on April 10. The series had previously been given an April 2027 window.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-18/kindergarten-wars-anime-debuts-on-april-10/.244977",
+          "source": "Anime News Network"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing page could not be fetched (page extraction unavailable); ANN coverage is from search results only and may be incomplete",
+    "Crunchyroll News page could not be fetched; coverage is from search results only and may be incomplete",
+    "Jump Festa 2027 stage announcements: the event had not started at run time (sources point to it opening Saturday, December 19), so there is nothing to report from it yet"
+  ]
+}

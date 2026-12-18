@@ -1,0 +1,49 @@
+{
+  "section": "movies",
+  "groups": [
+    {
+      "heading": "New and changed release dates",
+      "items": [
+        {
+          "title": "Monkey Quest",
+          "meta": "August 20th, 2027 (previously dated only as 2027)",
+          "summary": "Lionsgate's wide release Monkey Quest now has a specific date, firming up what was an undated 2027 slot. The Numbers lists the change this week, between December 15 and 17.",
+          "url": "https://www.the-numbers.com/movies/release-schedule-changes",
+          "source": "The Numbers"
+        },
+        {
+          "title": "The Young People",
+          "meta": "August 20th, 2027",
+          "summary": "Neon will release The Young People wide on this date, a new dating listed this week (between December 15 and 17) on The Numbers' schedule changes page.",
+          "url": "https://www.the-numbers.com/movies/release-schedule-changes",
+          "source": "The Numbers"
+        }
+      ]
+    },
+    {
+      "heading": "Opening this weekend",
+      "items": [
+        {
+          "title": "Avengers: Doomsday",
+          "meta": "Friday, December 18, 2026 - Walt Disney (Marvel Studios), 4,020 theaters",
+          "summary": "The Russo brothers' Marvel crossover puts the Avengers, Fantastic Four and X-Men against Robert Downey Jr.'s Doctor Doom; it plays without IMAX screens.",
+          "url": "https://www.the-numbers.com/news/261950830-Theater-counts-Dunesday-weekend-sweeps-across-North-American-theaters",
+          "source": "The Numbers"
+        },
+        {
+          "title": "Dune: Part Three",
+          "meta": "Friday, December 18, 2026 - Warner Bros., 3,602 theaters",
+          "summary": "Denis Villeneuve closes his trilogy with an adaptation of Frank Herbert's Dune Messiah starring Timothee Chalamet and Zendaya, holding the IMAX screens.",
+          "url": "https://www.the-numbers.com/news/261950830-Theater-counts-Dunesday-weekend-sweeps-across-North-American-theaters",
+          "source": "The Numbers"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so everything comes from search-result snippets only",
+    "Deadline, Variety, The Hollywood Reporter and TheWrap release-date stories could not be checked directly",
+    "Box Office Mojo schedule changes and release calendar could not be read in full",
+    "The Numbers schedule changes page was seen only in part: the exact day of the Monkey Quest and The Young People entries, and any Tuesday-Wednesday entries, are unconfirmed"
+  ]
+}
