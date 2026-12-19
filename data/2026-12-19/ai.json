@@ -1,0 +1,70 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "GPT-6.3 Is a Spy (it's scary)",
+          "meta": "Better Stack",
+          "summary": "Per the description, the video pits GPT-6.3 Astra against Claude Fable 5.2 in four tests of reading handwriting, typing, phone texts and lips from video alone, without seeing the page, keyboard or screen (transcript unavailable).",
+          "url": "https://www.youtube.com/watch?v=1-khcO1reIM",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Google releases Gemini Helium, a mid-tier model for coding agents and high-volume work",
+          "meta": "Google - model release, December 18",
+          "summary": "Helium costs $1.50 per million input tokens and $7.50 per million output tokens with a 1-million-token context window, the same as Gemini Hydrogen, which launched five weeks ago and stays in the API. Google says it matches Hydrogen's top intelligence score with over 40% fewer output tokens and cuts estimated coding cost 20 to 30% in its own tests; it is available in the Gemini API, AI Studio and Antigravity.",
+          "url": "https://thenewstack.io/tns-daily/december-18-2026",
+          "source": "The New Stack"
+        },
+        {
+          "title": "OpenAI launches GPT-Live-1.2 with full-duplex video, available in the API",
+          "meta": "OpenAI - model release, December 18",
+          "summary": "The new voice model can listen, speak and see at the same time, and is now the default voice model in ChatGPT for Plus, Pro, Business and Enterprise, with live video and screen sharing on iOS and Android. Developers can use it in the OpenAI API including full-duplex video, with 10 new API voices for a total of 40.",
+          "url": "https://openai.com/blog/introducing-gpt-live-1-2",
+          "source": "OpenAI"
+        },
+        {
+          "title": "Meta releases open-weight Muse Glimmer 1.5, a 30B model built to run locally",
+          "meta": "Meta - open-weight model release",
+          "summary": "Meta describes it as a 30-billion-parameter dense multimodal model for agentic and coding work on a Mac or PC with a single consumer GPU; weights are on Hugging Face. Artificial Analysis says it scores 31 on its Intelligence Index v5.1, the highest of any open-weight model under 40B parameters.",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "source": "Meta"
+        },
+        {
+          "title": "Google DeepMind interpretability lead Neel Nanda resigns, warns of an 'AI Chernobyl'",
+          "meta": "Google DeepMind - departure, AI safety",
+          "summary": "Nanda, who led DeepMind's mechanistic interpretability team, said the industry is advancing too fast, estimated 6 to 12 months before chain-of-thought monitoring can no longer be relied on, and is joining the evaluation nonprofit METR. The Guardian says he left on Thursday while the AP-based Times of Israel report says he resigned Friday; Google declined to comment.",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+          "source": "The Guardian"
+        },
+        {
+          "title": "FAA whistleblower says rushed rollout of AI air traffic tool endangers flyers",
+          "meta": "FAA - whistleblower disclosure to Congress",
+          "summary": "Traffic management specialist Michael Rejent told Congress the AI-powered SMART routing system, launched nationwide in November, has recommended routes that violate weather advisories and left controllers confused and correcting its output. Transportation Secretary Sean Duffy rejected the idea that it was rolled out too quickly and said humans remain in control.",
+          "url": "https://fedscoop.com/faa-whistleblower-smart-ai-platform-safety-risks-disclosure/",
+          "source": "FedScoop"
+        },
+        {
+          "title": "NeurIPS experiments find AI agents lack the ability to reason about science",
+          "meta": "Research - NeurIPS, reported December 18",
+          "summary": "STAT reports that researchers found gaps in AI agents' scientific reasoning, with a key concern being that the systems can get things right without sound reasoning behind the answer. Only the headline and summary were readable, so details are limited.",
+          "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/",
+          "source": "STAT"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so all items rely on search-result excerpts rather than full articles",
+    "TechCrunch, The Verge and smol.ai AI News front pages could not be fetched",
+    "Better Stack video transcript unavailable",
+    "STAT NeurIPS article body not read (headline and summary only)"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "PRT light rail runs modified holiday service on Christmas Day",
+          "meta": "Christmas Day, Friday, December 25; Red, Silver and Blue lines",
+          "summary": "PRT's rail holiday schedule says the Red and Silver lines will operate a modified service on Christmas and New Year's Day, and the Blue Line will not operate on those days. Bus holiday schedules are posted on PRT's holiday schedules page, which could not be read directly this run.",
+          "url": "https://www.rideprt.org/globalassets/active-schedules/rail/2026-holiday-schedule/red_silver-holiday-eff-10.18.26-thxxmasnyd.pdf",
+          "source": "Pittsburgh Regional Transit"
+        },
+        {
+          "title": "Single-lane restrictions on northbound I-79 off-ramp to Route 60 Monday",
+          "meta": "Monday, December 21, 9 a.m. to 3 p.m., weather permitting; Robinson and Kennedy townships",
+          "summary": "PennDOT District 11 says alternating single-lane restrictions will be in place on the northbound I-79 off-ramp to Route 60 while crews install pavement markings.",
+          "url": "https://beavercountyradio.com/news/northbound-interstate-79-to-route-60-ramp-restrictions-monday-in-allegheny-county/",
+          "source": "Beaver County Radio"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Chatham Baroque: A Vivaldi Christmas",
+          "meta": "Sunday, Dec. 20, 2:30 p.m., Carnegie Music Hall in Oakland",
+          "summary": "A period-instrument program including Vivaldi's Winter from The Four Seasons and Pachelbel's Canon, along with works by Biber and Farina.",
+          "url": "https://nextpittsburgh.com/events/15-things-to-do-in-pittsburgh-this-weekend-dec-17-20-2026",
+          "source": "NEXTpittsburgh"
+        },
+        {
+          "title": "Sad Navidad Karaoke",
+          "meta": "Mon., Dec. 21, 6:30-11 p.m., Spirit, 242 51st St., Lawrenceville",
+          "summary": "A holiday-blues themed karaoke night. Free, 21 and over.",
+          "url": "https://pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-17-wed-dec-23",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Pittsburgh Jazz Orchestra Holiday Concert",
+          "meta": "Tue, Dec 22, 2026, 7:00pm, PNC Theatre, Pittsburgh Playhouse, 350 Forbes Ave",
+          "summary": "Big band holiday arrangements, including selections from the orchestra's Joyful Jazz recording and a 65th anniversary celebration of Ellington and Strayhorn's Nutcracker Suite. City Paper lists tickets at $25-45.",
+          "url": "https://playhouse.culturaldistrict.org/production/109716/pittsburgh-jazz-orchestra",
+          "source": "Pittsburgh Playhouse"
+        },
+        {
+          "title": "Feel The Love - A B.E. Taylor Christmas",
+          "meta": "Tue, Dec 22, 2026, 7:00pm, Heinz Hall",
+          "summary": "A one-night concert celebrating B.E. and Veronica Taylor and the long-running B.E. Taylor Christmas Concert tradition.",
+          "url": "https://pittsburghsymphony.org/production/109255/feel-the-love-a-be-taylor-christmas",
+          "source": "Pittsburgh Symphony Orchestra"
+        },
+        {
+          "title": "A Musical Christmas Carol",
+          "meta": "Sun, Dec 20, 11:00 AM (sensory friendly) and 4:00 PM; Tue, Dec 22, 1:00 PM and 7:00 PM; Wed, Dec 23, 2:00 PM; Byham Theater",
+          "summary": "The 34th annual production, with Denis O'Hare as Ebenezer Scrooge, runs through Dec. 23. Listed ticket prices range from $29.68 to $149.52 depending on the performance.",
+          "url": "https://pittsburghclo.culturaldistrict.org/production/109404/list_performances",
+          "source": "Pittsburgh Cultural Trust"
+        },
+        {
+          "title": "White Christmas Sing-Along",
+          "meta": "6 p.m., Row House Hollywood, 1449 Potomac Ave., Dormont; the theater's showtime link is dated 12-23-26",
+          "summary": "A sing-along screening of White Christmas, $18. City Paper's weekly listing gives the time and venue; the date comes from the theater's showtime link, so confirm before going.",
+          "url": "https://pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-17-wed-dec-23",
+          "source": "Pittsburgh City Paper"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so everything is from search result snippets only",
+    "West View Borough site (no readable content)",
+    "Ross Township site (no readable content)",
+    "PennDOT District 11 newsroom (not read directly; only one advisory surfaced via secondary coverage)",
+    "PRT service alerts, detours and bus holiday schedule pages",
+    "TribLive including North Hills coverage",
+    "WESA, Pittsburgh Post-Gazette, WTAE, KDKA, WPXI, PublicSource (no current headlines surfaced)",
+    "Visit Pittsburgh and North Hills venue calendars (no West View or North Hills events found)",
+    "Severe weather warnings and utility outage or boil-water notices for Allegheny County"
+  ]
+}

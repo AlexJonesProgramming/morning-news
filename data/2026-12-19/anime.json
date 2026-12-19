@@ -1,0 +1,70 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "New My Hero Academia anime film in production",
+          "meta": "Film - no release date given",
+          "summary": "A brand-new My Hero Academia film was announced at the series' Jump Festa 2027 stage. Comic Natalie reports that creator Kohei Horikoshi is executive producer and Kenji Nagasaki, who has led the anime since season 1, is directing.",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/19/my-hero-academia-new-anime-film-announced-jump-festa-2027",
+          "source": "Crunchyroll News"
+        },
+        {
+          "title": "Rasubosu Shojo Akari manga gets TV anime",
+          "meta": "TV series - no premiere window given",
+          "summary": "A TV anime of Rasubosu Shojo Akari: Watashi yori Tsuyoi Yatsu ni Ai ni Gendai ni Iku (original story by Kiraku Kishima) was announced at Jump Festa 2027 with a teaser video and visual. Yoshino Aoyama voices lead Akari Yamamoto.",
+          "url": "https://natalie.mu/comic/news/703622",
+          "source": "Comic Natalie"
+        },
+        {
+          "title": "Rilakkuma anime gets season 4",
+          "meta": "TV short series, season 4 - no premiere date given",
+          "summary": "San-X and Aniplex announced a fourth season, titled Nonbiri Shiki Oriori, after episode 37 aired on December 19, with a new trailer and key visual. No premiere date or episode count was announced.",
+          "url": "https://pr-cast.jp/en/releases/12844",
+          "source": "PR-CAST"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "Jujutsu Kaisen season 4 premieres October 2027",
+          "meta": "October 2027 - Japan TV; exact date and international streaming not announced",
+          "summary": "The Jujutsu Kaisen stage at Jump Festa 2027 revealed that season 4, The Culling Game Part 2, will premiere in October 2027, along with a first trailer. The exact day, network and overseas streaming platform have not been announced.",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/19/jujutsu-kaisen-season-4-anime-1st-trailer-october-2027-premiere",
+          "source": "Crunchyroll News"
+        },
+        {
+          "title": "Kagurabachi anime premieres April 3",
+          "meta": "Saturday, April 3, 2027, 10:30 PM JST - Japan TV (TV Tokyo network); Crunchyroll simulcast",
+          "summary": "Kagurabachi's Jump Festa 2027 stage set the premiere for April 3, 2027 on the TV Tokyo network, with a longer first episode and a full trailer. Crunchyroll will simulcast it worldwide excluding Japan, China and Korea, according to Essential Japan.",
+          "url": "https://essential-japan.com/news/kagurabachi-anime-reveals-official-april-2027-release-date-as-jujutsu-kaisens-sukuna-voice-actor-joins-the-cast/",
+          "source": "Essential Japan"
+        },
+        {
+          "title": "World Trigger reboot premieres October 2027",
+          "meta": "October 2027 - Japan TV (TV Asahi network)",
+          "summary": "The World Trigger reboot project's first season, covering the Black Trigger capture arc, begins airing in October 2027 on the TV Asahi network. A teaser trailer was released at Jump Festa 2027.",
+          "url": "https://animecorner.me/jump-festa-2027-all-announcements-and-highlights/",
+          "source": "Anime Corner"
+        },
+        {
+          "title": "Update: Ultimate Exorcist Kiyoshi TV anime set for 2028",
+          "meta": "2028 - TV premiere, year only",
+          "summary": "The first teaser, released by TOHO animation during Jump Festa 2027, gives a 2028 premiere for the TV anime. Other outlets report that Madhouse is animating it and Kakeru Hatano voices Kiyoshi Harai.",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/19/ultimate-exorcist-kiyoshi-tv-anime-2028-premiere-teaser-trailer",
+          "source": "Crunchyroll News"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing and Crunchyroll News front page could not be fetched (page extraction unavailable this run); coverage is from search result snippets only",
+    "Jump Festa 2027 day 1 stages for Sakamoto Days, Kaiju No. 8, Nue's Exorcist, Gokurakugai, Phantom Busters, Kindergarten Wars and the new Kochikame anime: listed in roundups but details not visible, so any dates announced there are not covered",
+    "Jump Festa 2027 day 2 (December 20: Haikyu!!, Chainsaw Man, Dandadan, Spy x Family, Demon Slayer, Akane-banashi, One Piece) had not taken place at run time",
+    "Non-Jump Festa anime news from the last 24-36 hours was only lightly checked"
+  ]
+}
