@@ -1,0 +1,109 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "West End Bridge lane restrictions overnight Monday for barrier repairs",
+          "meta": "6 p.m. Monday, Dec. 21 to 6 a.m. Tuesday, weather permitting; northern end of the West End Bridge (Route 19), Pittsburgh",
+          "summary": "PennDOT says barrier repair work will bring single-lane restrictions and shoulder closures at the northern end of the bridge in both directions, between the Route 19/Route 65/I-279 ramps and the Chateau Street/Western Avenue intersection. The northbound Route 65 on-ramps and off-ramps at the bridge are also affected.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/west-end-bridge-barrier-repair-work-monday-night-in-pittsburgh",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "Monday sign inspections include I-279 HOV lanes in Ross Township",
+          "meta": "Monday, Dec. 21, 9 a.m. to 3 p.m., weather permitting; I-279 HOV work between 10 a.m. and 2 p.m. at the Perrysville Avenue interchange",
+          "summary": "PennDOT overhead sign inspections will bring alternating lane restrictions and traffic shifts at several Allegheny County locations, including the I-279 HOV lanes at Perrysville Avenue in Ross Township during the regular HOV closure. Other sites include the inbound Liberty Bridge ramp to I-579, I-279 and Route 28, Business 22 at the Parkway East in Churchill, and the Academy Street on-ramp to the Parkway West in Carnegie.",
+          "url": "https://www.wpxi.com/news/local/sign-inspections-allegheny-county-bring-lane-restrictions-traffic-shifts/MEBYP5R6Y5FATHOECSVIM4TF4M/",
+          "source": "WPXI"
+        },
+        {
+          "title": "Butler Street utility work begins Monday in Lawrenceville",
+          "meta": "Starts Monday, Dec. 21; 9 a.m. to 3 p.m. weekdays as needed through late December; Butler Street between 47th and 49th Streets",
+          "summary": "PennDOT says waterline replacement work will bring alternating single-lane restrictions on Butler Street (Route 2122) in Pittsburgh, weather permitting.",
+          "url": "https://actapgh.org/route-2122-butler-street-utility-work-begins-monday-in-pittsburgh/",
+          "source": "Airport Corridor Transportation Association (PennDOT release)"
+        },
+        {
+          "title": "Fifth Avenue waterline work continues with alternating one-lane traffic",
+          "meta": "Continues Monday, Dec. 21; 9 a.m. to 3 p.m. each day through late December; Fifth Avenue (Route 8) between Penn Avenue and McPherson Boulevard, Pittsburgh",
+          "summary": "Waterline replacement work will keep single-lane alternating traffic on this stretch of Fifth Avenue, weather permitting. No short-term restrictions will occur Dec. 24-27.",
+          "url": "https://pennwatch.org/fifth-avenue-waterline-work-to-continue-in-pittsburgh-with-lane-restrictions/",
+          "source": "PennWatch"
+        },
+        {
+          "title": "County lists utility closures on Bascom Avenue, Ivory Avenue and Jacks Run Road in Ross",
+          "meta": "Ross Township; the listing seen gave no dates",
+          "summary": "Allegheny County's Projects and Closures page lists periodic closures on Bascom Avenue between Lucerne and Gamble avenues for gas line work, periodic lane closures on Ivory Avenue between 411 and 509 for gas line work, and periodic closures on Jacks Run Road between 312 and 344 for West View Water Authority water line work. It also lists a southbound lane closure on Evergreen Road between Tally Drive and Evergreen Community Park.",
+          "url": "https://alleghenycounty.us/Projects-and-Initiatives/Public-Works/Projects-and-Closures",
+          "source": "Allegheny County Public Works"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Santa at the Heritage Center",
+          "meta": "December 20, 2026, 1:00 PM - 4:00 PM, McCandless/Northern Allegheny Heritage and Cultural Center",
+          "summary": "Santa visit listed on the Town of McCandless events calendar, today only.",
+          "url": "https://townofmccandless.org/calendar.aspx?CID=14",
+          "source": "Town of McCandless"
+        },
+        {
+          "title": "Santa Photos at Ross Park Mall",
+          "meta": "Sunday, Dec. 20: 10am-7pm; December 21 - December 23, Monday-Wednesday: 9am-9pm; December 24: 9am-5pm; Ross Park Mall",
+          "summary": "Final days for photos with Santa, who is at the mall through December 24. The mall advises booking a reservation early.",
+          "url": "https://simon.com/mall/ross-park-mall/stores/santa-photo-experience/stream/santa-photos-6289479",
+          "source": "Ross Park Mall (Simon)"
+        },
+        {
+          "title": "Holiday Music Program at the Allegheny County Courthouse",
+          "meta": "Weekdays through December 22, concerts begin at noon; Allegheny County Courthouse, 436 Grant Street, Pittsburgh, PA 15219",
+          "summary": "Local schools perform holiday concerts at the courthouse; Monday and Tuesday are the last two dates. The program benefits the Holiday Project.",
+          "url": "https://www.alleghenycounty.us/Events-Directory",
+          "source": "Allegheny County"
+        },
+        {
+          "title": "Ellington and Strayhorn's Nutcracker Suite by the Adam Lee-Morgan Jazz Orchestra",
+          "meta": "Mon., Dec. 21, 7 p.m., Andrew Carnegie Free Library and Music Hall, 300 Beechwood Ave., Carnegie. $20",
+          "summary": "A 17-piece big band performs the 1960 jazz reimagining of Tchaikovsky's Nutcracker for one night only, with stories and commentary about the music.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-17-wed-dec-23/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Winter Reading: Cozy Adult Storytime",
+          "meta": "Tuesday, December 22, 7:00 PM - 8:30 PM, Andrew Carnegie Free Library & Music Hall, 300 Beechwood Avenue, Carnegie",
+          "summary": "Adults read poetry, short fiction and essays aloud around the library fireplace, with snacks and cocoa. Registration is encouraged but walk-ins are welcome.",
+          "url": "https://community.pghcitypaper.com/events?page=2&v=d",
+          "source": "Pittsburgh City Paper Events"
+        },
+        {
+          "title": "A Charlie Brown Christmas featuring The Pleaktunes Trio",
+          "meta": "Wed., Dec. 23, 8 p.m., doors at 7 p.m., Thunderbird Music Hall, 4053 Butler St., Lawrenceville. $32.51-39.17",
+          "summary": "Live trio performance of the Charlie Brown Christmas music, listed in City Paper's holiday event guide.",
+          "url": "https://www.pghcitypaper.com/listings/pittsburgh-holiday-events-guide-2026-gift-ideas-christmas-concerts/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Santa Rave at Jergel's Rhythm Grille",
+          "meta": "Wed., Dec. 23, 7:30 p.m., Jergel's Rhythm Grille, 103 Slade Ln., Warrendale. $21.15-23.15. 18 and over",
+          "summary": "A seasonal dance party with festive hits, remixes, EDM, dubstep and techno.",
+          "url": "https://www.pghcitypaper.com/listings/pittsburgh-holiday-events-guide-2026-gift-ideas-christmas-concerts/",
+          "source": "Pittsburgh City Paper"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so everything comes from search result snippets only",
+    "West View Borough site (westviewborough.com) not checked",
+    "Ross Township announcements not checked",
+    "Pittsburgh Regional Transit alerts and holiday schedule pages not readable",
+    "National Weather Service Pittsburgh warnings not confirmed",
+    "North Hills School District notices not checked",
+    "TribLive, WESA, Post-Gazette, WTAE, KDKA and PublicSource local news from the last 36 hours not directly checked",
+    "No events found for December 24-27"
+  ]
+}

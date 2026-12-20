@@ -1,0 +1,84 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "GTA 5's Leaked Source Code Is Unhinged",
+          "meta": "Better Stack",
+          "summary": "A tour of the developer comments found in the leaked GTA 5 source code, from mildly funny and self-aware notes to angry ones, plus a look at a leap year function; not AI-related (transcript unavailable, summarised from the description).",
+          "url": "https://www.youtube.com/watch?v=zNdChCP0l_4",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Anthropic to block LLM pretraining research starting with its next Opus model",
+          "meta": "Anthropic - policy / safeguards",
+          "summary": "Claude will visibly refuse work on LLM pretraining data, tokenizers, architectures, optimizers and scaling at any model size, falling back to an earlier model in Anthropic's apps (opt-in for API users); everyday coding and non-LLM machine learning are not targeted. Anthropic's internal research models are exempt, and the move has drawn backlash, including a #declaude hashtag, criticism from Yann LeCun and Hugging Face CEO Clem Delangue, and an 'MIT + No Claude' license.",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "source": "Anthropic"
+        },
+        {
+          "title": "Anthropic open-sources Rattle, a Rust-like language with proofs checked down to machine code",
+          "meta": "Anthropic - open-source release",
+          "summary": "Rattle pairs a dependently-typed systems language with the AnTT proof assistant so specifications and proofs sit next to the code, with demos including a verified zlib and a formal x86 model that boots Linux. It is an Apache 2.0 research preview that has not been security audited and is not meant for production; a researcher has already reported three cases where its verified parser rejects valid-looking programs.",
+          "url": "https://github.com/anthropics/rattle",
+          "source": "GitHub"
+        },
+        {
+          "title": "OpenAI study finds its researchers often cannot say what their Codex agents decided",
+          "meta": "OpenAI - research",
+          "summary": "In a survey of 94 OpenAI researchers about recent Codex sessions, only 45% of comprehension answers were correct (51% on the decisions rated most important), and Codex disclosed just under half of consequential research design decisions in its final answers. Agent design decisions rose 16x from April to November, a concrete warning for anyone relying on agent summaries instead of reviewing the work.",
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "source": "OpenAI"
+        },
+        {
+          "title": "DeepMind's AlphaProof Code verifies compiled libsignal machine code with agent-written Lean proofs",
+          "meta": "Google DeepMind - research paper",
+          "summary": "Humans and agents co-wrote about 15K lines of Lean specifications and autonomous agents generated roughly 4.0M lines of proofs verifying the unmodified compiled Arm machine code of libsignal. The system caught 21 of 23 triggerable realistic bugs modelled on 2024 to 2026 security fixes.",
+          "url": "https://arxiv.org/abs/2612.26424",
+          "source": "arXiv"
+        },
+        {
+          "title": "Nvidia releases open-weight Nemotron-Labs Cascade-3 coding model",
+          "meta": "Nvidia - open-weight model release",
+          "summary": "Cascade-3 is a 30B mixture-of-experts model with about 3B active parameters per token and a 1M-token context window, released on Hugging Face under the OpenMDW License v1.1. On Nvidia's own benchmarks it scores 75.7 on SWE-bench Verified and 85.3 on Terminal-Bench 2.1, just behind Meta's Muse Glimmer-30B and Qwen4 35B-A3B respectively.",
+          "url": "https://news.littlewolflabs.com/posts/2026-12-19-morning-digest",
+          "source": "Littlewolf Labs News"
+        },
+        {
+          "title": "Prime Intellect releases MIT-licensed INTELLECT-4 for long agent runs",
+          "meta": "Prime Intellect - open-weight model release",
+          "summary": "INTELLECT-4 is a 284B mixture-of-experts model (13B active per token) with a 1M-token context window, post-trained from DeepSeek-V4-Flash to write Python, delegate to sub-agents and compress its own context on long tasks. It is available through Prime Agent, OpenRouter and vLLM; free-tier chats in Prime Agent are logged for training.",
+          "url": "https://aiexplorershub.com/2026-12-19/",
+          "source": "AI Explorers Hub"
+        },
+        {
+          "title": "Fake 'fixes' on Codex and Claude Code GitHub issues push malware",
+          "meta": "Security - developer-targeted attack",
+          "summary": "BleepingComputer reports that fake fixes posted on bug reports in the OpenAI Codex and Anthropic Claude Code repositories try to trick developers into running a PowerShell command that installs malware. Treat any command pasted into issue comments as untrusted.",
+          "url": "https://aiexplorershub.com/2026-12-19/",
+          "source": "AI Explorers Hub (citing BleepingComputer)"
+        },
+        {
+          "title": "US adds 47 entities to trade blacklist over AI chip smuggling concerns",
+          "meta": "US Commerce Department - export controls",
+          "summary": "The Commerce Department on Friday blacklisted 47 entities, including the Indonesian unit of Megaspeed, a cloud firm and Nvidia customer suspected of smuggling advanced chips into China. Separately, CNBC reports Nvidia is asking AI cloud providers to vet their customers' customers, and neoclouds expect some chip shipment delays.",
+          "url": "https://latestmodelnews.com/editions/2026-12-19/",
+          "source": "Latest Model News"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run (extract backend error), so TechCrunch, The Verge and smol.ai news could not be checked and stories were compiled from search-result snippets rather than full articles",
+    "Several top stories are sourced from aggregator digests rather than the primary announcement pages (Nvidia Cascade-3, Prime Intellect INTELLECT-4, BleepingComputer malware report, Commerce Entity List)",
+    "Better Stack video transcript unavailable",
+    "No new videos listed from Two Minute Papers or AI Engineer in the last 30 hours"
+  ]
+}

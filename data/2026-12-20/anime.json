@@ -1,0 +1,82 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Reborn! (Katekyo Hitman Reborn!) gets a new anime project",
+          "meta": "New anime project - format and date not announced",
+          "summary": "Jump Festa '27 announced on Sunday that a new anime project based on Akira Amano's manga is in production, with an announcement video and a new illustration by Amano. Format, staff, cast and release date were not revealed; the presenters said more details will come later.",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/20/reborn-new-anime-project-announced",
+          "source": "Crunchyroll News"
+        },
+        {
+          "title": "DAN DA DAN: The Movie announced, adapting the Zuma arc",
+          "meta": "Film - 2028",
+          "summary": "The DAN DA DAN stage at Jump Festa announced an anime film set for release in 2028, continuing the story from season 3. Fuga Yamashiro, director of seasons 1 and 2, returns to direct at Science SARU.",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/20/dandadan-season-3-anime-july-2027-movie-2028-teaser-visuals",
+          "source": "Crunchyroll News"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "One Piece Film God Valley opens August 6, 2027 in Japan",
+          "meta": "August 6, 2027 - Japan theatrical",
+          "summary": "The One Piece stage at Jump Festa closed with a teaser trailer and visual giving the film's Japanese release date. Yasunori Koyama directs, with Eiichiro Oda credited for the original story and as general producer; no US date was given.",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/20/one-piece-film-god-valley-anime-film-august-6-2027-release-japan-teaser-trailer-visual",
+          "source": "Crunchyroll News"
+        },
+        {
+          "title": "Chainsaw Man Assassins Arc TV anime premieres summer 2027",
+          "meta": "Summer 2027 - Japan TV",
+          "summary": "A new teaser trailer at Jump Festa set the Assassins Arc TV anime for summer 2027 in Japan and added five cast members. Tatsuya Yoshihara directs at MAPPA; no exact date or streaming details were given.",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/20/chainsaw-man-assassins-arc-tv-anime-summer-2027-premiere-teaser-trailer",
+          "source": "Crunchyroll News"
+        },
+        {
+          "title": "DAN DA DAN season 3 premieres July 2027",
+          "meta": "July 2027 - TV premiere (no exact date given)",
+          "summary": "Jump Festa revealed a key visual and a July 2027 premiere for season 3. Tetsuya Wakano takes over as director at Science SARU.",
+          "url": "https://animenewsnetwork.com/news/2026-12-19/dan-da-dan-reveals-july-2027-debut-for-season-3-anime-film-adapting-zuma-arc-debuting-in-2028/.245004",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "SPY x FAMILY season 4 set for October 2027, second film for winter 2027",
+          "meta": "Season 4: October 2027 - Japan TV; second film: winter 2027 - Japan theatrical",
+          "summary": "The SPY x FAMILY stage announced that season 4 begins airing in October 2027 on TV Tokyo and other channels, and that the second film opens in Japanese theaters in winter 2027. The film has an original story overseen by creator Tatsuya Endo; Crunchyroll has said it will stream season 4.",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/20/spy-x-family-anime-season-4-october-2027-movie-2-winter-2027-release",
+          "source": "Crunchyroll News"
+        },
+        {
+          "title": "Haikyu!! the Movie: VS The Little Giant gets a June 4, 2027 date",
+          "meta": "June 4, 2027 - Japan theatrical (as reported)",
+          "summary": "Anime Corner's Jump Festa recap says the second Haikyu!! film revealed its main trailer and a June 4, 2027 premiere date, and that the Haikyu!! Where Monsters Go anime got a teaser trailer. One social media roundup lists July 4 instead, so the date is worth confirming.",
+          "url": "https://animecorner.me/jump-festa-2027-all-announcements-and-highlights/",
+          "source": "Anime Corner"
+        },
+        {
+          "title": "Witch Watch season 2 premieres October 2027",
+          "meta": "October 2027 - Japan TV",
+          "summary": "A teaser video at Jump Festa confirmed that season 2 will air from October 2027 on MBS and the TBS network's 28-station Sunday 5pm slot in Japan.",
+          "url": "https://natalie.mu/comic/news/703622/page/2",
+          "source": "Comic Natalie"
+        },
+        {
+          "title": "Dark Gathering season 2 premieres July 2027",
+          "meta": "July 2027 - TV premiere (no exact date given)",
+          "summary": "A teaser trailer for Dark Gathering Season 2 Kyoto Operation Bellflower Regicide Arc announced a July 2027 premiere. Hiroshi Ikehata returns as director at OLM; HIDIVE streams the first season.",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/20/dark-gathering-season-2-kyoto-operation-bellflower-regicide-arc-anime-july-2027-premiere-teaser-trailer",
+          "source": "Crunchyroll News"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network and Crunchyroll News listing pages could not be fetched directly (page extraction is unavailable); coverage comes from search results only, so non-Jump Festa news from the last 24-36 hours may be missing",
+    "Jump Festa recaps also list windows for Phantom Busters (2027), Nue's Exorcist (summer 2027), Oblivion Battery season 2 (April 2027), Akane-banashi season 2 (January 2027), the Kaiju No. 8 film (2027), the new KochiKame anime (April 2027) and a February 4, 2027 Netflix date for The One Piece; these were left out because it could not be confirmed whether the dates are new"
+  ]
+}
