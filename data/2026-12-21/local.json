@@ -1,0 +1,109 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "West View approves 2027 budget with no property tax increase",
+          "meta": "Approved Wednesday, Dec. 9; applies to 2027 West View Borough property taxes",
+          "summary": "Borough council approved a $5.6 million budget for 2027 and left the property tax rate unchanged at 7.8 mills. The rate was last raised for 2026, from 6.3 mills to 7.8 mills.",
+          "url": "https://community.triblive.com/news/4203358",
+          "source": "TribLive"
+        },
+        {
+          "title": "North Hills School District winter break starts Wednesday",
+          "meta": "No school from Wednesday, December 23; North Hills School District",
+          "summary": "The district calendar lists Tuesday, December 22 as a school day with elementary winter parties, then Winter Break - No School from Wednesday, December 23, continuing through at least Monday, December 28.",
+          "url": "http://www.nhsd.net/district/calendars",
+          "source": "North Hills School District"
+        },
+        {
+          "title": "Ross Township Municipal Building closes at noon Christmas Eve",
+          "meta": "Thursday, December 24, 8:00 AM - 12:00 PM; closed all day Friday, December 25",
+          "summary": "The township calendar lists the Municipal Building closing at noon on Christmas Eve and closed on Christmas Day.",
+          "url": "https://ross.pa.us/calendar.aspx",
+          "source": "Ross Township"
+        },
+        {
+          "title": "Northland Library on reduced holiday hours this week",
+          "meta": "Wednesday, December 23 closing at 5 p.m.; closed Thursday, December 24 and Friday, December 25; 300 Cumberland Road",
+          "summary": "Northland Public Library closes early Wednesday and is closed Christmas Eve and Christmas Day. It also closes at 5 p.m. on Thursday, December 31.",
+          "url": "https://northlandlibrary.org/",
+          "source": "Northland Public Library"
+        },
+        {
+          "title": "Allegheny County offices closed Christmas Day",
+          "meta": "Friday, December 25, 2026",
+          "summary": "The county's holiday listing says all County offices will be closed on December 25, 2026.",
+          "url": "https://www.alleghenycounty.us/Events-Directory/County-Holidays/Christmas-Day",
+          "source": "Allegheny County"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Andrea Bocelli",
+          "meta": "Mon Dec 21, 8 PM, PPG Paints Arena",
+          "summary": "Andrea Bocelli performs tonight at PPG Paints Arena, according to a Pittsburgh events listing for the week.",
+          "url": "https://pittsburgh.whatsupin.ai/week/2026-W52/",
+          "source": "Pittsburgh Events"
+        },
+        {
+          "title": "Pittsburgh Ballet Theatre's The Nutcracker",
+          "meta": "Tue, Dec 22 and Wed, Dec 23, 7:00PM; Sat, Dec 26, 2:00PM and 7:00PM; Sun, Dec 27, 12:00PM and 4:30PM; Benedum Center",
+          "summary": "Pittsburgh Ballet Theatre's staging of the holiday classic runs through Sunday, December 27.",
+          "url": "https://trustarts.org/calendar?order_by=date",
+          "source": "Pittsburgh Cultural Trust"
+        },
+        {
+          "title": "Whose Trick is it Anyway? Holiday Edition",
+          "meta": "Wed, Dec 23, 7:30PM; Sat, Dec 26 and Sun, Dec 27, 5:00PM and 8:00PM; Liberty Magic, 811 Liberty Ave",
+          "summary": "An unscripted improv magic show with Pittsburgh magicians, continuing through Sunday, December 27. Visit Pittsburgh lists admission at $49.45 - $89.70.",
+          "url": "https://www.visitpittsburgh.com/events/whose-trick-is-it-anyway-holiday-edition/",
+          "source": "Visit Pittsburgh"
+        },
+        {
+          "title": "The Stars of Disaster",
+          "meta": "Wed., Dec. 23, 9 p.m., Arsenal Bowl, 212 44th St., Lawrenceville",
+          "summary": "A music and bowling night listed in City Paper's top events for the week. $13.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-17-wed-dec-23/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Dandy Andy: Warhol's Queer History",
+          "meta": "Sat, Dec 26, 3:00 pm, The Andy Warhol Museum, 117 Sandusky St",
+          "summary": "A guided tour exploring Andy Warhol's relationships with men, set against the broader history of gay rights in America.",
+          "url": "https://downtownpittsburgh.com/event/this-week/",
+          "source": "Pittsburgh Downtown Partnership"
+        },
+        {
+          "title": "Bill Deasy's Annual Boxing Day",
+          "meta": "Sat Dec 26, 8 PM, Club Cafe",
+          "summary": "Bill Deasy's annual Boxing Day show at Club Cafe, according to a Pittsburgh events listing for the week.",
+          "url": "https://pittsburgh.whatsupin.ai/week/2026-W52/",
+          "source": "Pittsburgh Events"
+        },
+        {
+          "title": "Steel City Horror Show",
+          "meta": "Sun, Dec 27, 7:30 pm, Harris Theater, 809 Liberty Ave",
+          "summary": "A film program presented by the Pittsburgh Cultural Trust at the Harris Theater.",
+          "url": "https://downtownpittsburgh.com/event/this-week/",
+          "source": "Pittsburgh Downtown Partnership"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so everything comes from search result snippets only",
+    "PennDOT District 11 travel advisories and 511PA (no current road closure or restriction notices could be read)",
+    "Pittsburgh Regional Transit alerts and holiday schedule page (Christmas Eve and New Year's service details not confirmed)",
+    "West View Borough site (westviewborough.com)",
+    "Allegheny County and City of Pittsburgh news releases, including the city's holiday refuse collection schedule",
+    "Outcome of Ross Township's 2027 budget and proposed property tax increase vote scheduled for Dec. 7 (not confirmed)",
+    "Current local news from TribLive, WESA, Post-Gazette, WTAE, KDKA, WPXI and PublicSource for the last 24-36 hours",
+    "Weather warnings (National Weather Service Pittsburgh) and utility outage notices"
+  ]
+}

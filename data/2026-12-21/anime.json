@@ -1,0 +1,41 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Tank Chair anime gets a second season",
+          "meta": "TV series, season 2 - 2027",
+          "summary": "Bandai Namco Filmworks announced a second season for 2027 after the season 1 finale aired on Sunday. No broadcast date, staff or cast have been given yet.",
+          "url": "https://animenewsnetwork.com/news/2026-12-20/tank-chair-anime-gets-2nd-season-in-2027/.245024",
+          "source": "Anime News Network"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "Aoashi season 2 part 2 debuts in April 2027",
+          "meta": "April 2027 - Japan TV (NHK Educational)",
+          "summary": "The staff revealed on Sunday that the second cours of Aoashi season 2 will debut on NHK Educational in April 2027 and run 12 episodes. The first cours ended with its 12th episode the same day.",
+          "url": "https://animenewsnetwork.com/news/2026-12-20/aoashi-season-2-anime-2nd-part-debuts-in-april-2027/.245054",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "New KochiKame: Tokyo Beat Cops anime premieres in April 2027",
+          "meta": "April 2027 - premiere window as stated in the headline; country and platform not confirmed",
+          "summary": "Crunchyroll News (Brazilian Portuguese edition) lists a December 20 headline saying the new KochiKame anime premieres in April 2027 and has an opening theme. Only the headline was seen, so further details are unconfirmed.",
+          "url": "https://www.crunchyroll.com/pt-br/news/latest/",
+          "source": "Crunchyroll News"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing and Crunchyroll News could not be opened directly (page extraction was unavailable this run); coverage is based on search-result snippets of those pages only",
+    "Jump Festa 2027 Day 2 roundup articles (Anime Corner, Anime Updates, Crunchyroll) could not be read in full, so smaller stage announcements may be missing",
+    "KochiKame April 2027 premiere seen only as a headline on the Crunchyroll pt-br listing; no full article checked"
+  ]
+}
