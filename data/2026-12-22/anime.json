@@ -1,0 +1,41 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Not Your Typical Reincarnation Story webcomic gets TV anime",
+          "meta": "TV series - no premiere window given",
+          "summary": "TV Asahi announced a television anime adaptation of the webcomic by A-jin, DOYOSAY and Lemon Frog on Tuesday, with a teaser visual and main staff. Chihiro Kumano directs at 100studio x NAMU Animation.",
+          "url": "https://animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
+          "source": "Anime News Network"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "The Fledgling Demon Lord's Starter Shop gets December 31 advance streaming ahead of January 4 TV premiere",
+          "meta": "December 31 at 11:30 p.m. JST - advance streaming on Prime Video; January 4 at 11:30 p.m. JST (9:30 a.m. EST) - Japan TV",
+          "summary": "The anime will stream on Prime Video four days ahead of its television premiere on Tokyo MX and BS11 on January 4. Crunchyroll will stream the anime as it airs.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-21/the-fledgling-demon-lord-starter-shop-anime-reveals-4-new-cast-members-december-31-advance-streaming/.245091",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "From Far Away anime's second cour starts January 3",
+          "meta": "January 3 - Japan TV",
+          "summary": "The anime's official website announced on Monday that the second cour will start on January 3 with episode 13. The series premiered on October 4 and Crunchyroll streams it as it airs.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-21/from-far-away-anime-announces-start-of-2nd-part-on-january-3/.245094",
+          "source": "Anime News Network"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing and Crunchyroll News pages could not be fetched directly (page extraction is unavailable); coverage comes from search result snippets only and may be incomplete",
+    "Magic Knight Rayearth cour 2: a new trailer was reported with a January 6 premiere, but it could not be confirmed whether that date is newly announced, so it was left out",
+    "Jump Festa 2027 recap articles (Crunchyroll, Anime Corner, ComicBook.com) could not be opened to check for announcements missed in earlier reports"
+  ]
+}

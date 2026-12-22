@@ -1,0 +1,96 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "I-79 lane restrictions today for guide rail repairs",
+          "meta": "Tuesday, Dec. 22, 10 a.m. to 3 p.m., both directions of I-79 between the South Fayette rest area and the Warrendale interchange (Exit 75)",
+          "summary": "PennDOT says various lanes will be restricted as needed in both directions of I-79 across Allegheny County for guide rail repair work, weather permitting.",
+          "url": "https://pennwatch.org/lane-restrictions-planned-tuesday-on-i-79-in-allegheny-county-for-guide-rail-repairs/",
+          "source": "PennWatch"
+        },
+        {
+          "title": "Update: PRT buses run Sunday schedules on Christmas Day and New Year's Day",
+          "meta": "Friday, December 25 and Friday, January 1",
+          "summary": "Pittsburgh Regional Transit's holiday service release, dated December 21, says buses will operate on Sunday schedules on both holidays, with bus and light-rail service on modified schedules.",
+          "url": "https://www.rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+          "source": "Pittsburgh Regional Transit"
+        },
+        {
+          "title": "Overnight single-lane traffic on Route 910 near Route 28 in Harmar",
+          "meta": "Tuesday and Wednesday nights, Dec. 22 and 23, 7 p.m. to 5 a.m., Route 910 (Indianola Road) between Locust Hill Road/Rich Hill Road and the southbound Route 28 ramps",
+          "summary": "Flaggers will alternate traffic through one lane while crews repair a median barrier at the structure over Deer Creek, weather permitting.",
+          "url": "https://pennwatch.org/overnight-median-barrier-repairs-set-for-route-910-in-harmar-township/",
+          "source": "PennWatch"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Peoples Gas Holiday Market, final days",
+          "meta": "November 20 @ 11:00 am - December 24 @ 3:00 pm, Market Square, Pittsburgh",
+          "summary": "The 15th-anniversary holiday market in Market Square has wooden chalets, local makers, international artisans, Gluhwein, strudel and live music. Free.",
+          "url": "https://inpittsburgh.org/events/",
+          "source": "IN PITTSBURGH"
+        },
+        {
+          "title": "International Art House Classics: White Nights",
+          "meta": "Dec 22 - 23, Harris Theater",
+          "summary": "Film screening in the Harris Theater's International Art House Classics series, Downtown. The listing seen did not give showtimes.",
+          "url": "https://downtownpittsburgh.com/event/international-art-house-classics-white-nights/",
+          "source": "Pittsburgh Downtown Partnership"
+        },
+        {
+          "title": "Andi Gladwin in Shuffled",
+          "meta": "Dec 22 - 23, Liberty Magic",
+          "summary": "Magic show at Liberty Magic, Downtown, in its last two listed days. The listing seen did not give showtimes.",
+          "url": "https://downtownpittsburgh.com/event/andi-gladwin-in-shuffled/",
+          "source": "Pittsburgh Downtown Partnership"
+        },
+        {
+          "title": "Benny Benack II Holiday Show",
+          "meta": "Wed 23 Dec, 7:00 PM - 10:00 PM, Con Alma",
+          "summary": "Holiday jazz show at Con Alma.",
+          "url": "https://locally-social.com/events/pittsburgh-pa/benny-benack-ii-holiday-show-083277c47eff",
+          "source": "loso"
+        },
+        {
+          "title": "Laser Holiday Magic",
+          "meta": "Through 26 Dec, Kamin Science Center (Buhl Planetarium), One Allegheny Avenue, North Side",
+          "summary": "Laser show set to traditional and contemporary holiday music on the planetarium dome. City Paper lists tickets at $6-7.",
+          "url": "https://kaminsciencecenter.org/calendar/laser-holiday-magic/2026-12-13/1/",
+          "source": "Kamin Science Center"
+        },
+        {
+          "title": "Dirty Burgh Brass Band",
+          "meta": "Sat, Dec 26, 7:00 PM, Con Alma",
+          "summary": "Brass band show at Con Alma the night after Christmas.",
+          "url": "https://conalmapgh.com/jazz/40s36lgzs405s9o79ach09ngd6j17j",
+          "source": "Con Alma"
+        },
+        {
+          "title": "The Rink at PPG Place",
+          "meta": "Nov. 15, 2026 to Feb. 28, 2027, 1 PPG Place, Pittsburgh",
+          "summary": "Outdoor ice skating around the Christmas tree at PPG Place, with extended holiday hours. Listed at $4-$12.",
+          "url": "https://inpittsburgh.org/events/",
+          "source": "IN PITTSBURGH"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so every item is based on search-result snippets only, not full articles",
+    "westviewborough.com (could not be fetched)",
+    "Ross Township announcements (not checked)",
+    "Pittsburgh Regional Transit alerts page (could not be fetched; only the holiday service release snippet was seen)",
+    "PennDOT District 11 newsroom (not fetched directly; only search snippets)",
+    "National Weather Service warnings (not checked)",
+    "TribLive, WESA, Post-Gazette, WTAE, KDKA and PublicSource (no current results surfaced)",
+    "Utility outages and boil-water notices (not checked)",
+    "North Hills and West View event calendars (no upcoming dated events found)"
+  ]
+}

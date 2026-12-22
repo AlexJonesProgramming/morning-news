@@ -1,0 +1,78 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "Programming Languages Are Dying Because of AI",
+          "meta": "Better Stack",
+          "summary": "Per the description, it argues that PHP, Java and Ruby are not actually dying (more developers pushed PHP and Java to GitHub this year than at any point since 2020, while Stack Overflow fell below 1,000 questions a month) and looks at how LLMs and coding agents change which language you pick.",
+          "url": "https://www.youtube.com/watch?v=Yigisi1Q6UQ",
+          "source": "YouTube"
+        },
+        {
+          "title": "You Can Run a 250GB AI Model on a 24GB GPU (Magnitude & llama.cpp)",
+          "meta": "Better Stack",
+          "summary": "Per the description, it compares Magnitude and llama.cpp at using an SSD to run models too big for RAM, including a 250 GB DeepSeek V4.1 Flash on a single RTX 4090 that fixed four Python bugs in 4.5 minutes with Magnitude and 9 minutes with llama.cpp.",
+          "url": "https://www.youtube.com/watch?v=yZVJL5sxkXk",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6",
+          "meta": "Anthropic - model release",
+          "summary": "The API ids are claude-opus-5-6 and claude-sonnet-5-6 at the same token prices as the 5.5 models, also on AWS, Google Cloud and Microsoft Foundry. Breaking changes per the changelog: structured outputs no longer guarantee a schema match, thinking summaries no longer stream, and thinking is always on in Sonnet 5.6.",
+          "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Claude changelog"
+        },
+        {
+          "title": "OpenAI launches Voyager, giving select partners its unreleased GPT-Ada model",
+          "meta": "OpenAI - program launch",
+          "summary": "Voyager gives a small group of companies and research organizations access to models that are not broadly available, starting with GPT-Ada, which is not open to the public or general subscribers. Axios separately reported that OpenAI and Anthropic have floated nine-figure deals for unreleased-model access that some businesses see as coercive.",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Congress passes AI chip export control package, sending it to Trump",
+          "meta": "US Congress - policy",
+          "summary": "The House passed the Export Controls Modernization Act 331-0 on Monday after the Senate passed it unanimously on Sunday; the White House has not said whether Trump will sign. It bars export licenses for the most advanced chips to China, requires chip location tracking, restricts chipmaking equipment sales, targets cloud rental of US chips and allows sanctions over unauthorized distillation of US models.",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Kansas declares disaster emergency after AI agent breached unemployment system",
+          "meta": "Kansas - security incident",
+          "summary": "Governor Laura Kelly signed the declaration on Dec. 21; the Kansas Department of Labor confirmed an AI agent got into the system through a vulnerability that needed no credentials. Data possibly accessed includes Social Security numbers and banking details for anyone who filed a claim between July 1, 2018 and Dec. 9, 2026.",
+          "url": "https://yahoo.com/news/us/articles/kansas-declares-state-disaster-emergency-033641081.html",
+          "source": "KSNT via Yahoo News"
+        },
+        {
+          "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+          "meta": "Earendil - open-source release",
+          "summary": "The Vienna-based startup behind the Pi open-source model harness released Pi Roam, a platform that lets multiple users build, share and run AI agents.",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Lenders grow wary of OpenAI after its IPO delay",
+          "meta": "OpenAI - financing",
+          "summary": "Fortune reports lenders are getting squeamish about OpenAI, which delayed its IPO while Anthropic went public during a selloff; a secondary write-up citing the Financial Times says lenders are imposing stricter terms on its chip-backed financing.",
+          "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
+          "source": "Fortune"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction backend was unavailable, so every story is summarised from search-result snippets only; no article was read in full",
+    "YouTube transcripts unavailable for both Better Stack videos",
+    "TechCrunch AI, The Verge AI and Hacker News front pages could not be fetched",
+    "A reported version 2 of Claude's constitution and two Anthropic alignment reports appeared only in one aggregator snippet and could not be confirmed, so they are left out",
+    "No new videos listed from Two Minute Papers or AI Engineer; feed status for those channels was not stated"
+  ]
+}
