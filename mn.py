@@ -348,15 +348,17 @@ def build(publish: bool = True) -> None:
             if not confirmed:
                 problems.append("the page was pushed but had not gone live after 2.5 minutes; it may be a minute behind")
 
-    lines = [f"**Morning news: {day.strftime('%A, %B %-d')}**", url]
-    for title, count, first in summary:
-        if count < 0:
-            lines.append(f"- {title}: section missing today")
-        elif count == 0:
-            lines.append(f"- {title}: nothing new")
-        else:
-            more = f" (+{count - 1} more)" if count > 1 else ""
-            lines.append(f"- {title}: {first[:110]}{more}")
+    # A short, conversational note: the link, plus only what he needs to know
+    # about (a section that could not be built, or a publishing problem).
+    lines = [f"Good morning, Alexei! {day.strftime('%A')}'s news is ready whenever you are:", url]
+    missing = [title for title, count, _ in summary if count < 0]
+    if len(missing) == 1:
+        lines.append(f"One thing to know: I couldn't put the {missing[0]} section together today, so it shows as missing.")
+    elif missing:
+        names = ", ".join(missing[:-1]) + f" and {missing[-1]}"
+        lines.append(f"One thing to know: I couldn't put the {names} sections together today, so they show as missing.")
+    if summary and all(count == 0 for _, count, _ in summary):
+        lines.append("It's a quiet one: nothing new in any section.")
     for problem in problems:
         lines.append(f"Problem: {problem}")
     print("\n".join(lines))

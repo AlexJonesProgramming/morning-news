@@ -1,0 +1,60 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "New Ikki Tousen anime, Archetype Advent, announced",
+          "meta": "Four-episode anime - 2027 (Japan; format not specified beyond 'airing')",
+          "summary": "Ikki Tousen Archetype Advent will air in 2027 as a four-episode anime marking the 20th anniversary of Ikki Tousen: Dragon Destiny, retelling the Dong Zhuo (Toutaku) arc with new interpretations by creator Yuji Shiozaki. Anime News Network describes it as inspired by the Shin Ikki Tousen manga, while other outlets say it adapts the original manga's arc.",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/23/ikki-tousen-archetype-advent-anime-2027-premiere-teaser-trailer-visual",
+          "source": "Crunchyroll News"
+        },
+        {
+          "title": "My Bias Is Obsessed with Me webtoon gets TV anime",
+          "meta": "TV series (reported by Anime News Network as a 'light anime') - April 2027, Japan",
+          "summary": "The romantic fantasy webtoon My Bias Is Obsessed with Me is getting a TV anime adaptation that will premiere on MBS and Tokyo MX in April 2027.",
+          "url": "https://myanimelist.net/forum/?topicid=2290779",
+          "source": "MyAnimeList News"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "That Time I Got Reincarnated as a Slime season 4 dates its remaining parts",
+          "meta": "Parts 3 and 4: July 2027; part 5: April 2028 (Japan, TV)",
+          "summary": "Season 4's third and fourth broadcast blocks will air back to back in Japan from July 2027, and the fifth and final block begins in April 2028. The Clayman's Revenge spinoff anime, previously set for April 2027, also got its first video and more cast.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Yaiba: Samurai Legend season 2 gets US streaming dates",
+          "meta": "January 9 on Hulu (US, streaming); May 15 on Netflix (streaming)",
+          "summary": "Viz Media announced that season 2 of Yaiba: Samurai Legend premieres on Hulu in the US on January 9 and on Netflix on May 15. Hulu will also release the English dub on February 27.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Suikoden anime's second part starts January 5",
+          "meta": "January 5 (Japan, TV)",
+          "summary": "A new promotional video for the Suikoden anime revealed that its second cour will start on January 5, along with new opening and ending theme songs.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "THE CROW donghua sets spring 2027 premiere with simultaneous Japanese dub",
+          "meta": "Spring 2027 (streaming, China and Japan; no exact date)",
+          "summary": "The Chinese animated horror series THE CROW will be released in spring 2027, with an Aniplex-produced Japanese dub debuting at the same time as the original Chinese release.",
+          "url": "https://www.crunchyroll.com/news/latest/2026/12/22/the-crow-donghua-japanese-dub-cast-spring-2027-release-date",
+          "source": "Crunchyroll News"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing and Crunchyroll News front page could not be fetched directly (page extraction unavailable); coverage is based on web search results only and may be incomplete"
+  ]
+}

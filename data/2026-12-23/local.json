@@ -1,0 +1,62 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "Inbound Liberty Tunnel closed overnight again tonight",
+          "meta": "Wednesday night, Dec. 23, 8 p.m. to 5 a.m., weather permitting; inbound Liberty Tunnel (Route 3069), Pittsburgh",
+          "summary": "PennDOT is closing the inbound (northbound) Liberty Tunnel overnight Tuesday and Wednesday, Dec. 22 and 23, for the tunnel roof replacement project. The closure runs from 8 p.m. to 5 a.m. each night.",
+          "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/inbound-liberty-tunnel-overnight-closures-this-week-in-pittsburg4",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "McKeesport-Duquesne Bridge traffic stoppages may fall today",
+          "meta": "Possibly Wednesday, Dec. 23, 9 a.m. to 3 p.m.; McKeesport-Duquesne Bridge (Route 2114)",
+          "summary": "PennDOT scheduled intermittent traffic stoppages of 15 minutes or less for Tuesday for bridge jacking work, and said they would move to Wednesday at the same hours if equipment arrived late. I could not confirm which day the work actually took place.",
+          "url": "https://pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/mckeesport-duquesne-bridge-traffic-stoppages-tuesday-in-alleghen",
+          "source": "PennDOT District 11"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Musiq Soulchild",
+          "meta": "Sun, Dec 27, 2026 6:00 PM, City Winery - Pittsburgh, PA, Pittsburgh",
+          "summary": "Live music at City Winery Pittsburgh. The listing shows one additional performance without giving its time in the result I saw.",
+          "url": "https://fore.events/events/pittsburgh",
+          "source": "Fore.events"
+        },
+        {
+          "title": "Steelers Game on the Big Screen",
+          "meta": "Sunday, December 27 2026, 1:00 PM, Bakery Square Courtyard, 6425 Penn Ave, Pittsburgh, PA 15206",
+          "summary": "Outdoor watch party for the Steelers game in the Bakery Square courtyard, with food and drink available from the square's businesses.",
+          "url": "https://www.bakery-square.com/events",
+          "source": "Bakery Square"
+        },
+        {
+          "title": "Pittsburgh Holiday Hoops Classic",
+          "meta": "Sun, Dec 27, 2026 12:00 PM, PPG Paints Arena, Pittsburgh",
+          "summary": "The fourth annual high school basketball classic at PPG Paints Arena.",
+          "url": "https://fore.events/events/pittsburgh",
+          "source": "Fore.events"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction tool was unavailable this run, so everything is from search result snippets only",
+    "westviewborough.com (could not be fetched)",
+    "Ross Township announcements (not checked)",
+    "North Hills School District notices (not checked)",
+    "Pittsburgh Regional Transit alerts page (could not be fetched; only the news release list was seen, nothing new since the Dec. 21 holiday service notice)",
+    "Allegheny County and City of Pittsburgh announcements, including holiday trash collection changes (no usable results)",
+    "National Weather Service warnings (no usable results)",
+    "TribLive North Hills, WESA, Post-Gazette, WTAE, KDKA, PublicSource (no new relevant items surfaced in search; pages not read)",
+    "Pittsburgh City Paper and Visit Pittsburgh event calendars (could not be fetched; events group is short and has no North Hills listings)",
+    "Pennsylvania American Water lists a main break in Pittsburgh on Dec. 23 with no location given in the result; not included because the affected area could not be determined"
+  ]
+}

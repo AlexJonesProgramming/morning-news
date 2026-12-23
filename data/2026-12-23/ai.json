@@ -1,0 +1,78 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "Someone Used AI to Rewrite VS Code in Rust",
+          "meta": "Better Stack",
+          "summary": "A hands-on test of RSCode, an open-source Rust rewrite of VS Code built by AI agents that swaps Electron for GPUI: it was faster to first edit on a fresh clone, but VS Code won by almost 14 seconds on a working copy of the same commit (no transcript available, summarised from the description).",
+          "url": "https://www.youtube.com/watch?v=6qOvjcLRq38",
+          "source": "YouTube"
+        },
+        {
+          "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+          "meta": "Two Minute Papers",
+          "summary": "Covers OpenAI's December 19 preprint on the Birch and Swinnerton-Dyer conjecture for elliptic curves over Q (no transcript available, summarised from the title and description).",
+          "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Moonshot launches Kimi K3.2 Flash, its first Flash-tier model",
+          "meta": "Moonshot AI - model release, December 22",
+          "summary": "The smaller model has a 1-million-token context window and native image and video input, with announced API pricing of $0.30 per million input tokens and $1.20 per million output tokens. It is live in Kimi.ai, Kimi Work and Kimi Code now; API access and open weights are planned for the coming weeks, and Moonshot says its K3.1 Pro flagship remains stronger on complex work.",
+          "url": "https://siliconangle.com/2026-12-22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work",
+          "source": "SiliconANGLE"
+        },
+        {
+          "title": "Anthropic reports results of its first 14-day speed limit on AI self-improvement",
+          "meta": "Anthropic - safety policy",
+          "summary": "Anthropic says it completed its first waiting period under a pilot announced November 30, in which a new frontier model can be used for safety work but not capabilities research for 14 days. It is a concrete test of whether a lab can actually hold a new model back from accelerating its own successor.",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "source": "Anthropic"
+        },
+        {
+          "title": "micro1 to acquire OpenHands for more than $100 million",
+          "meta": "micro1 / OpenHands - acquisition, announced December 21",
+          "summary": "The AI data company is buying the open-source agent platform, with Graham Neubig joining as VP of Research. Both companies say nothing changes for current OpenHands users, but users will be able to opt into free tokens in exchange for sharing data back with micro1 for model training.",
+          "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+          "source": "micro1"
+        },
+        {
+          "title": "Meta sued over claims its Muse AI agent read Signal messages",
+          "meta": "Meta - lawsuit",
+          "summary": "A California man alleges in a new federal lawsuit that Meta's Muse AI assistant accessed his health records, financial accounts and encrypted Signal messages without permission. It is an early legal test of how much access a personal agent can take on a user's device.",
+          "url": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app",
+          "source": "Bloomberg Law"
+        },
+        {
+          "title": "Reflection AI opens gated access to its 839B Beam 2.0 Base weights",
+          "meta": "Reflection AI - model access program",
+          "summary": "Approved enterprises can apply to build and own custom post-trained models on Beam 2.0 Base, a sparse mixture-of-experts model with 839 billion total parameters and 39 billion active. Access runs through a Trusted Access Program rather than an open download.",
+          "url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models",
+          "source": "VentureBeat"
+        },
+        {
+          "title": "Google DeepMind releases CellGemma, an open model for predicting cell responses to drugs",
+          "meta": "Google DeepMind - open model release",
+          "summary": "CellGemma is built on Gemma 4 E4B, released under Apache 2.0, and predicts how human cells' gene expression shifts in response to drugs or genetic perturbations. Google says it is small enough to run large virtual screens on a single workstation GPU.",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+          "source": "Google"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run (web extract backend not configured), so TechCrunch, The Verge and Hacker News front pages were not checked and all stories are from search-result snippets only",
+    "Transcripts unavailable for all three videos",
+    "Better Stack video 'Programming Languages Are Dying Because of AI' was listed again but omitted because it was already reported",
+    "CellGemma: exact release date not confirmed (search results suggest the last few days)",
+    "OpenAI's Birch and Swinnerton-Dyer proof claim (announced December 19): outside coverage such as Quanta and Scientific American could not be opened to check for expert verification status"
+  ]
+}
