@@ -1,0 +1,91 @@
+{
+  "section": "movies",
+  "groups": [
+    {
+      "heading": "New and changed release dates",
+      "items": [
+        {
+          "title": "Untitled M. Night Shyamalan film",
+          "meta": "Fall 2028 (September 22, 2028 per ComingSoon)",
+          "summary": "Warner Bros. Pictures said Wednesday it will release a new, untitled film written and directed by M. Night Shyamalan; this is a new date. Deadline's summary says fall 2028, and ComingSoon, citing Deadline, gives September 22, 2028.",
+          "url": "https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537",
+          "source": "Deadline"
+        },
+        {
+          "title": "The Revenge of La Llorona",
+          "meta": "May 21, 2027, moved from February 2027 (February 26, 2027 per MovieFilm.Biz)",
+          "summary": "New Line's horror sequel to the 2019 film, directed by Santiago Menghini, is delayed about three months and now opens against Bad Fairies and the live-action How to Train Your Dragon 2.",
+          "url": "https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537",
+          "source": "Deadline"
+        },
+        {
+          "title": "Nasty",
+          "meta": "September 17, 2027",
+          "summary": "Warner Bros. Clockwork has set a wide release for Mary Bronstein's film starring Jenna Ortega as an Olympic-hopeful gymnast and Rose Byrne as her coach; this is a new date, after the film had been eyeing November 2027. It keeps its title after Universal withdrew an objection tied to its Christmas comedy Naughty.",
+          "url": "https://variety.com/2026/film/news/jenna-ortega-nasty-movie-wins-title-aniston-naughty-1236983975/",
+          "source": "Variety"
+        },
+        {
+          "title": "Animal Friends",
+          "meta": "Removed from the calendar, was January 22, 2027",
+          "summary": "Warner Bros. has unset the Legendary-produced live-action/hybrid comedy with no new date given; Deadline says the film has had six release dates since moving from Sony in 2024.",
+          "url": "https://deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537",
+          "source": "Deadline"
+        },
+        {
+          "title": "Karoshi",
+          "meta": "February 5, 2027, moved from January 29, 2027",
+          "summary": "Lionsgate's wide release is delayed one week, according to The Numbers' schedule changes logged Tuesday, December 22. Box Office Mojo's change log appears to show the same move recorded on an earlier date, so this may not be new.",
+          "url": "https://www.the-numbers.com/movies/release-schedule-changes",
+          "source": "The Numbers"
+        },
+        {
+          "title": "Adventures in Odyssey: The Movie",
+          "meta": "April 10, 2027",
+          "summary": "Angel Studios will release the film wide; this is a new date, logged by The Numbers on Monday, December 21.",
+          "url": "https://www.the-numbers.com/movies/release-schedule-changes",
+          "source": "The Numbers"
+        }
+      ]
+    },
+    {
+      "heading": "Opening this weekend",
+      "items": [
+        {
+          "title": "Jumanji: Open World",
+          "meta": "Friday, December 25, 2026 - Sony",
+          "summary": "Director Jake Kasdan and stars Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan return for the third film in the series, opening at 3,292 locations with previews from Thursday at 2 p.m.",
+          "url": "https://deadline.com/2026/12/box-office-doomsday-dune-3-jumanji-projection-1237257257/",
+          "source": "Deadline"
+        },
+        {
+          "title": "The Angry Birds Movie 3",
+          "meta": "Opened Wednesday, December 23, 2026 - Paramount",
+          "summary": "The animated sequel, directed by John Rice, has Jason Sudeikis and Rachel Bloom returning as Red and Silver, now raising three children on Bird Island; it got a two-day head start on the Christmas Day openers.",
+          "url": "https://lamorningpost.com/article/christmas-week-at-the-movies-angry-birds-3-jumanji-and-werwulf-open",
+          "source": "LA Morning Post"
+        },
+        {
+          "title": "Werwulf",
+          "meta": "Friday, December 25, 2026 - Focus Features / Universal",
+          "summary": "A horror film opening wide on Christmas Day, which Boxoffice Pro forecasts at a $12M to $17M domestic opening weekend.",
+          "url": "https://www.boxofficepro.com/long-range-forecast-werwulf-mr-irrelevant-vie-for-moviegoer-attention-as-avengers-doomsday-dominates-christmas-weekend/",
+          "source": "Boxoffice Pro"
+        },
+        {
+          "title": "Mr. Irrelevant: The John Tuggle Story",
+          "meta": "Friday, December 25, 2026 - Paramount",
+          "summary": "An NFL-themed film opening wide on Christmas Day, which Boxoffice Pro forecasts at an $8M to $12M domestic opening weekend.",
+          "url": "https://www.boxofficepro.com/long-range-forecast-werwulf-mr-irrelevant-vie-for-moviegoer-attention-as-avengers-doomsday-dominates-christmas-weekend/",
+          "source": "Boxoffice Pro"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run (extract backend error), so every item is based on search-result excerpts rather than full articles",
+    "Box Office Mojo release calendar for December 25, 2026 and The Numbers release schedule could not be fetched, so the opening-this-weekend list may be missing smaller wide openers",
+    "The Hollywood Reporter and TheWrap were not checked directly for the last 24-36 hours",
+    "Full list of dates in Warner Bros.' Wednesday release-date shuffle (Deadline) could not be read beyond the excerpt"
+  ]
+}

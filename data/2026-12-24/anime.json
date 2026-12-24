@@ -1,0 +1,91 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Reincarnated as a Sword gets a third season",
+          "meta": "TV series, season 3 - no premiere window given in the source snippet",
+          "summary": "The anime's official website announced a third season on Wednesday with an announcement commercial and visual.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "A Returner's Magic Should Be Special gets a third season",
+          "meta": "TV series, season 3 - no premiere window given in the source snippet",
+          "summary": "A third season was announced as the anime's second season finished airing on Wednesday, with staff sharing a commemorative illustration.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Good Smile Company's The God of Combined Series gets a second TV anime",
+          "meta": "TV series - 2027",
+          "summary": "A teaser video announced on Thursday that a second television anime in Good Smile Company's Gattaishin Series project will launch in 2027. The first series, Dandivine, aired its final episode the same day.",
+          "url": "https://m.animenewsnetwork.com/",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life anime to continue with THUG Arc",
+          "meta": "TV anime continuation - format and date not given in the source snippet",
+          "summary": "The anime's official website revealed that the series will continue with the Hangure Arc (THUG Arc) and unveiled a visual for it.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Latair the Earth short anime gets a second season",
+          "meta": "TV short series, season 2 - March 2027",
+          "summary": "The anime's official website announced on Wednesday that a second season of the children's picture book adaptation will debut in March 2027 on NHK Educational TV.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Shiritsu Para no Maru Koko web anime shorts get a TV run",
+          "meta": "TV anime shorts - 2027",
+          "summary": "Plott's short web anime channel Shiritsu Para no Maru Koko (Para no Maru Private High School) announced on Wednesday that it will have a television broadcast of anime shorts in 2027.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
+          "source": "Anime News Network"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "Sekiro: No Defeat anime premieres January 6",
+          "meta": "January 6, 2027 - premiere date; the source snippet does not say whether it is a TV or streaming date or which region",
+          "summary": "The staff of the anime based on FromSoftware's Sekiro: Shadows Die Twice revealed the main promotional video, the opening song and a January 6 premiere on Wednesday.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "The Demons Are Planning Something Good premieres in April 2027",
+          "meta": "April 2027 - Japan, TV",
+          "summary": "Kadokawa unveiled a teaser promotional video and additional cast and staff, narrowing the previously announced 2027 window to an April 2027 premiere.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Fall in Love, You False Angels premieres in April 2027",
+          "meta": "April 2027 - Japan, TV",
+          "summary": "The official website for the TV anime of Coco Uzuki's romantic comedy manga presented a new Christmas visual and announced an April 2027 premiere.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Aoharu Once More short anime premieres January 8",
+          "meta": "January 8, 2027 (early morning) - Japan, TV on TV Tokyo, with streaming shortly after",
+          "summary": "The BL short anime premieres on TV Tokyo in Japan early on January 8, 2027, with streaming starting minutes later. The ending theme and a second promotional video were also released.",
+          "url": "https://animeonrecord.com/",
+          "source": "Anime On Record"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing could not be fetched directly (page extraction unavailable this run); coverage is from search result snippets for Dec 22-24 and may be incomplete",
+    "Crunchyroll News could not be fetched directly; only search snippets were seen, without usable article links",
+    "Article bodies were not read, so details beyond the headline facts (for example premiere windows for the Reincarnated as a Sword and A Returner's Magic Should Be Special third seasons, and the platform for Sekiro: No Defeat) are unconfirmed",
+    "US or North American theatrical date announcements were not separately searched"
+  ]
+}
