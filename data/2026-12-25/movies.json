@@ -1,0 +1,50 @@
+{
+  "section": "movies",
+  "groups": [
+    {
+      "heading": "Opening this weekend",
+      "items": [
+        {
+          "title": "Jumanji: Open World",
+          "meta": "December 25, 2026 - Sony",
+          "summary": "Jake Kasdan's adventure-comedy sequel reuniting Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan opens Christmas Day in 3,292 theaters.",
+          "url": "https://yahoo.com/entertainment/movies/box-office-results/articles/doomsday-dune-3-jumanji-open-161500556.html",
+          "source": "Deadline (via Yahoo)"
+        },
+        {
+          "title": "Werwulf",
+          "meta": "December 25, 2026 - Focus Features",
+          "summary": "Robert Eggers' R-rated period werewolf horror film starring Aaron Taylor-Johnson, listed by Deadline among this weekend's wide openers.",
+          "url": "https://yahoo.com/entertainment/movies/box-office-results/articles/doomsday-dune-3-jumanji-open-161500556.html",
+          "source": "Deadline (via Yahoo)"
+        },
+        {
+          "title": "The Angry Birds Movie 3",
+          "meta": "Opened Wednesday, December 23, 2026 - Paramount",
+          "summary": "The animated threequel from Paramount and Rovio opened two days ahead of Christmas and plays its first weekend now.",
+          "url": "https://yahoo.com/entertainment/movies/box-office-results/articles/doomsday-dune-3-jumanji-open-161500556.html",
+          "source": "Deadline (via Yahoo)"
+        },
+        {
+          "title": "Mr. Irrelevant",
+          "meta": "December 25, 2026 - Paramount / Skydance Sports",
+          "summary": "Football drama with David Corenswet as John Tuggle, the last pick of the 1983 NFL Draft who made the New York Giants roster, directed by Jonathan Levine.",
+          "url": "https://nacionale.com/en/articles/what-movies-come-out-christmas-day-2026-werwulf-jumanji-open-world-mr-irrelevant",
+          "source": "Nacionale"
+        },
+        {
+          "title": "The Debut",
+          "meta": "Expands wide this weekend - A24",
+          "summary": "Jesse Eisenberg's film starring Julianne Moore as a housewife cast in a community theater production, with Paul Giamatti as the director, goes wide this weekend after a December 11 opening.",
+          "url": "https://yahoo.com/entertainment/movies/box-office-results/articles/doomsday-dune-3-jumanji-open-161500556.html",
+          "source": "Deadline (via Yahoo)"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so The Numbers release schedule and Box Office Mojo calendar could not be read; results rely on search snippets only",
+    "Deadline, Variety, The Hollywood Reporter and TheWrap release-date stories from the last 24-36 hours could not be checked directly; searches surfaced no release-date changes newer than the already-reported December 23 Warner Bros. moves",
+    "Exact day of The Debut's wide expansion was not stated in the sources seen"
+  ]
+}

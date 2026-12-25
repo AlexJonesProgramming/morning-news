@@ -1,0 +1,102 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "Snow showers and slick roads possible through Christmas morning",
+          "meta": "Until 1 PM Friday, Dec. 25, Allegheny County including Ross Township",
+          "summary": "A National Weather Service special weather statement issued at 6:35 PM Thursday says scattered snow showers could bring rapidly changing visibility, localized accumulations of up to an inch and wind gusts of 30 to 40 mph. Pavement temperatures below freezing may cause slick spots on roads through the morning.",
+          "url": "https://pittsburghfeed.com/special-weather-statement-for-allegheny-county-until-1-pm-friday",
+          "source": "PittsburghFeed (National Weather Service alert)"
+        },
+        {
+          "title": "Bus-only lanes on Forbes and Fifth avenues in Uptown start Jan. 4",
+          "meta": "Painting began Tuesday, Dec. 22; lanes go into service Jan. 4, 2027, Forbes and Fifth avenues, Uptown",
+          "summary": "Pittsburgh Regional Transit is painting temporary white bus-only lanes on Forbes and Fifth avenues in Uptown, scheduled to go into service on Jan. 4, 2027. PRT says the exclusive lanes are meant to keep buses out of rush-hour traffic and make service more reliable.",
+          "url": "https://wearepittsburgh.org/news/2026/12/21/uptown-bus-only-lanes-forbes-fifth",
+          "source": "We Are Pittsburgh"
+        },
+        {
+          "title": "Allegheny County Christmas tree recycling listed for after the holidays",
+          "meta": "Listed on the county events calendar under 28 Dec 2026; county recycling stations",
+          "summary": "The Allegheny County events calendar says live Christmas trees can be brought to a county recycling station after the holidays to be recycled into mulch for the county parks. The listing seen did not show station locations or an end date.",
+          "url": "https://www.alleghenycounty.us/Events-Directory",
+          "source": "Allegheny County"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Kiki's Delivery Service at Rangos Giant Cinema",
+          "meta": "Mon., Dec. 28, 7 p.m., Kamin Science Center, One Allegheny Ave., North Side",
+          "summary": "A big-screen showing of the 1989 Studio Ghibli film. Tickets are $10-12 and it is open to all ages.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-24-wed-dec-30/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Lord of the Rings trivia with Quiztina",
+          "meta": "Mon., Dec. 28, 8 p.m., doors at 7 p.m., Mr. Smalls Cafe, 400 Lincoln Ave., Millvale",
+          "summary": "A free, all-ages Lord of the Rings trivia night in Millvale.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-24-wed-dec-30/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "A Winter Caravan Tour: Alan Getto, Caylan Hays, Danny Malone and The Star Family Singers",
+          "meta": "Tue., Dec. 29, 8 p.m., doors at 7 p.m., The Government Center, 715 East St., North Side",
+          "summary": "A four-act concert bill at the North Side record shop and venue. Tickets are $15.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-24-wed-dec-30/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Experimental Guitar Night x Festivus XXI x Seinfeld Trivia Contest",
+          "meta": "Wed., Dec. 30, 7-10 p.m., Poetry Lounge, 313 North Ave., Millvale",
+          "summary": "An evening of experimental guitar acts combined with a Festivus celebration and a Seinfeld trivia contest. Admission is $10.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-24-wed-dec-30/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Kennywood Holiday Lights Photo Walk",
+          "meta": "Sun., Dec. 27, 4-7 p.m., Kennywood, 4800 Kennywood Blvd., West Mifflin",
+          "summary": "Bodega Film Lab and PGH Creative host a photo walk through Kennywood's Holiday Lights. It is included with regular admission and registration is required.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-24-wed-dec-30/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Pittsburgh Classic Movie Club presents The Shop Around the Corner",
+          "meta": "Mon., Dec. 28, 7-9:30 p.m., Andrew Carnegie Free Library and Music Hall, 300 Beechwood Ave., Carnegie",
+          "summary": "A free, all-ages screening of the classic film. Registration is recommended.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-24-wed-dec-30/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Maybe Happy Ending",
+          "meta": "Tue, Dec 29 - Sun, Jan 3, 2027, Benedum Center",
+          "summary": "The touring Broadway musical opens in the PNC Broadway in Pittsburgh series. City Paper lists the Tuesday performance at 7:30 p.m. with tickets from $48.97 to $172.87.",
+          "url": "https://trustarts.org/pct_home/first-night/events",
+          "source": "Pittsburgh Cultural Trust"
+        },
+        {
+          "title": "Thank You, Jimmy Stewart!",
+          "meta": "Wed., Dec. 30, 7:30 p.m., Greer Cabaret Theater, 655 Penn Ave., Downtown",
+          "summary": "A theater performance at the Greer Cabaret Theater. Tickets are $35-40.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-24-wed-dec-30/",
+          "source": "Pittsburgh City Paper"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run (extract backend misconfigured), so everything comes from search result snippets only",
+    "West View Borough site (westviewborough.com) could not be fetched",
+    "Ross Township and North Hills School District announcements not checked",
+    "Pittsburgh Regional Transit alerts page could not be fetched",
+    "PennDOT District 11: an 'Interstate 79 Restrictions Saturday in Allegheny County' advisory is listed but its details could not be read; no advisories for the week of Dec. 28 beyond those already reported were confirmed",
+    "TribLive North Hills, WESA, Post-Gazette, WTAE, WPXI and PublicSource not checked",
+    "North Hills-specific event calendars (Northland Library, North Park) returned no usable details",
+    "Allegheny County Christmas tree recycling dates and locations could not be confirmed beyond the calendar snippet"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "Windows Just Got an Open-Source Nvidia Driver",
+          "meta": "Better Stack",
+          "summary": "A hands-on test of nvdriver, an open-source Nvidia driver rebuilt in Rust with the help of AI agents, covering getting it running on Windows, fixing crashes, running Cyberpunk, benchmarks against Nvidia's own driver and what does not work yet.",
+          "url": "https://www.youtube.com/watch?v=wq9vL1idh3k",
+          "source": "YouTube"
+        },
+        {
+          "title": "The Next Y2K Bug Already Hit Production",
+          "meta": "Better Stack",
+          "summary": "Not AI: a look at the Year 2038 signed 32-bit timestamp bug, with tests in MySQL and JavaScript and advice on checking database columns, certificates and long-lived secrets.",
+          "url": "https://www.youtube.com/watch?v=yzt0nh1scOc",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Tencent releases open weights for Hy4.1 flash",
+          "meta": "Tencent - open-weight model release",
+          "summary": "Tencent published Hy4.1 flash and an INT4 build on Hugging Face, ModelScope and AtomGit under the Tencent Hy License: 220B total parameters with 12B active per token, text and image input, a 1M-token context and day-zero vLLM and SGLang support. Most reports date the release December 24, though one outlet says the weights appeared in the repository on December 22.",
+          "url": "https://siloadout.com/releases/2026-12-24-hy4-1-flash-open-weights-tencent",
+          "source": "SIloadout"
+        },
+        {
+          "title": "Update: Trump says he will sign the AI chip export control bill",
+          "meta": "US government - policy",
+          "summary": "President Trump told NBC News on Thursday that he will sign the export control bill Congress passed, which further restricts AI chips going to China.",
+          "url": "https://www.foxnews.com/live-news/openai-employee-experimental-ai-model-agents-planned-wedding-12-24-26",
+          "source": "Fox News"
+        },
+        {
+          "title": "New York's AI Training Data Transparency Act takes effect",
+          "meta": "New York - state law",
+          "summary": "According to a roundup citing Mayer Brown, developers must publish training data documentation by January 1, 2027 for generative models released since January 1, 2022, though the law sets no penalties. A separate Stop Deepfakes Act on provenance data applies from June 17, 2027.",
+          "url": "https://postcutoff.com/e/2026-12-24-ai-news-roundup-december-23-24/index.md",
+          "source": "Postcutoff"
+        },
+        {
+          "title": "Dutch court bans Meta smart glasses sales and limits AI training on footage",
+          "meta": "Meta - court ruling",
+          "summary": "An Amsterdam court ruled Thursday that the glasses' design will foreseeably lead to large-scale privacy violations and banned sales in the Netherlands immediately, with penalties of 100,000 euros a day possible from January 18. Meta also may not process recordings of Dutch residents or train AI on them without a valid legal basis under EU privacy law.",
+          "url": "http://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands",
+          "source": "The Next Web"
+        },
+        {
+          "title": "Update: GLM-5.4 gets text-only llama.cpp support a day after its weights",
+          "meta": "Z.ai - open-weight model",
+          "summary": "Agents Camp reports text-only llama.cpp support for GLM-5.4 arrived on December 24 in build b13688. The custom license requires a Z.ai security review for model-as-a-service businesses with more than $1 billion in revenue.",
+          "url": "https://agentscamp.com/news/2026-12-24-zai-glm-5-4-open-weights-loop-transformer",
+          "source": "Agents Camp"
+        },
+        {
+          "title": "Justice Department drops its case against Colorado's AI law",
+          "meta": "US Justice Department - legal",
+          "summary": "The DOJ said on December 23 that it dismissed its claims because Colorado repealed the 2024 algorithmic discrimination law; xAI had already withdrawn its own suit. A replacement law covering AI used in admissions and hiring applies from January 1, 2027.",
+          "url": "https://casrai.org/news/doj-drops-colorado-ai-law-case-2026",
+          "source": "CASRAI"
+        },
+        {
+          "title": "Anthropic adds 'super intelligence' throughout its IPO filing after an SEC letter",
+          "meta": "Anthropic - company filing",
+          "summary": "SEC staff said omitting the term used in Trump's AI order could be confusing, and mentions in Anthropic's filing rose from one to 27, according to a brief citing The Next Web.",
+          "url": "https://wesy.ai/briefs/policy/2026-12-24",
+          "source": "wesy.ai"
+        },
+        {
+          "title": "SK Hynix commits $10 billion to an AI and chip investment fund",
+          "meta": "SK Hynix - funding",
+          "summary": "The board approved on December 23 putting $10 billion into an externally managed fund for AI and semiconductor companies during 2027, paid in quarterly instalments, with the filing following a day later.",
+          "url": "https://postcutoff.com/e/2026-12-24-ai-news-roundup-december-23-24/index.md",
+          "source": "Postcutoff"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so top stories are written from search result snippets only and no article was read in full",
+    "Primary sources not checked directly: OpenAI, Anthropic and Google blogs, Hugging Face model cards",
+    "Transcripts unavailable for both Better Stack videos",
+    "Two Minute Papers and AI Engineer: no new videos listed; feed status not confirmed"
+  ]
+}
