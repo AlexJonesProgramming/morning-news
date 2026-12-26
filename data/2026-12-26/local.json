@@ -1,0 +1,78 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Christmas Festival of Lessons and Carols",
+          "meta": "Sunday, December 27; 10:00 a.m., Christ Episcopal Church, North Hills",
+          "summary": "The church's Christmas-season service of familiar readings and well-known carols, combined with Holy Eucharist Rite II. There is no Sunday School or Adult Forum that day.",
+          "url": "https://christchurchpgh.org/winter-2026-27",
+          "source": "Christ Episcopal Church, North Hills"
+        },
+        {
+          "title": "Zoo Lights Drive-Thru",
+          "meta": "Saturday, Dec. 26, and Sunday, Dec. 27, 5-10 p.m., Pittsburgh Zoo & Aquarium; select nights through January 3, 2027",
+          "summary": "A drive-through holiday display of eco-friendly lights, illuminated animals, yuletide scenes and Pittsburgh icons, seen from your own car.",
+          "url": "https://nextpittsburgh.com/events/14-things-to-do-this-weekend-in-pittsburgh-dec-24-27-2026",
+          "source": "NEXTpittsburgh"
+        },
+        {
+          "title": "Holiday Magic Winter Flower Show and Light Garden",
+          "meta": "Saturday, Dec. 26, and Sunday, Dec. 27, listed as 9:30 a.m.-5 p.m. and 9:30 a.m.-11 p.m., Phipps Conservatory and Botanical Gardens; runs until Jan. 10",
+          "summary": "This year's show features floral displays in metallics and jewel tones, topiary and an outdoor garden of LED lights. The source lists two sets of hours without saying which day each applies to.",
+          "url": "https://nextpittsburgh.com/events/14-things-to-do-this-weekend-in-pittsburgh-dec-24-27-2026",
+          "source": "NEXTpittsburgh"
+        },
+        {
+          "title": "Holiday Lights Tour in Downtown Pittsburgh",
+          "meta": "Saturday, Dec. 26, and Sunday, Dec. 27, 5-7 p.m., Downtown Pittsburgh",
+          "summary": "A guided walking tour by Walk the Burgh Tours past Downtown's Christmas trees, the nativity scene replica and holiday decorations, with city history along the way. Tickets are sold through Walk the Burgh.",
+          "url": "https://nextpittsburgh.com/events/14-things-to-do-this-weekend-in-pittsburgh-dec-24-27-2026",
+          "source": "NEXTpittsburgh"
+        },
+        {
+          "title": "The Friend's House is Here",
+          "meta": "Sat, Dec 26 - Thu, Jan 7, 2027, Harris Theater",
+          "summary": "A film run opening today at the Pittsburgh Cultural Trust's Harris Theater, Downtown. Showtimes are on the Trust's listing.",
+          "url": "https://trustarts.org/production/all",
+          "source": "Pittsburgh Cultural Trust"
+        },
+        {
+          "title": "Joe Grushecky and the House Rockers with The Silencers",
+          "meta": "Dec. 26 at Crafthouse",
+          "summary": "The Pittsburgh rock veteran plays tonight with The Silencers. The concert calendar gives no start time.",
+          "url": "https://triblive.com/aande/music/2026-pittsburgh-area-concert-calendar",
+          "source": "TribLive"
+        },
+        {
+          "title": "A Ray Charles Review by Clinton Clegg and Check Your Bucket",
+          "meta": "Dec. 30 at Club Cafe",
+          "summary": "Clinton Clegg leads a Ray Charles tribute night with Check Your Bucket. The concert calendar gives no start time.",
+          "url": "https://triblive.com/aande/music/2026-pittsburgh-area-concert-calendar",
+          "source": "TribLive"
+        },
+        {
+          "title": "Winter Wonderlights",
+          "meta": "November 27, 2026 - January 2, 2027, Pittsburgh Botanic Garden",
+          "summary": "A walk-through light display with interactive lights, a forest of light and fog and a 70-foot tunnel of light, in its final week.",
+          "url": "https://visitpittsburgh.com/events-festivals/holidays",
+          "source": "Visit Pittsburgh"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so no source could be opened directly; everything here comes from search result snippets",
+    "West View Borough site (westviewborough.com) not checked",
+    "Ross Township announcements not checked",
+    "PennDOT District 11 travel advisories: search returned only older releases, nothing for this week",
+    "Pittsburgh Regional Transit alerts and detours page could not be read",
+    "Allegheny County and City of Pittsburgh announcements not checked",
+    "National Weather Service Pittsburgh warnings could not be read",
+    "Utility outages and boil-water notices (Duquesne Light, West View Water, PWSA) not checked",
+    "WESA, Post-Gazette, WTAE, KDKA, WPXI and PublicSource: no items from the last 36 hours surfaced in search",
+    "No 'Could affect you' items were found; with the gaps above this does not mean there is no news"
+  ]
+}

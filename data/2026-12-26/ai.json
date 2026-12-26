@@ -1,0 +1,83 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "Claude Found A New World Beyond Neptune",
+          "meta": "Better Stack",
+          "summary": "Per the description (no transcript available), it walks through the prompt a PhD student used to have Claude find a dwarf planet candidate in over a thousand public TESS images in under five hours, how Claude tested its own search with fake objects, and how the find was confirmed in images going back to 2010.",
+          "url": "https://www.youtube.com/watch?v=N9Dak7PLULA",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "PromptLayer shuts down for good after attackers stole customers' AI provider keys",
+          "meta": "PromptLayer - security breach and company closure (notice dated Dec 22)",
+          "summary": "PromptLayer says an attacker stole customer API keys for third-party AI providers on December 18-19 and accessed account and workspace information, and that its dashboard and API will stay offline permanently. If you ever stored an OpenAI, Anthropic or other provider key with it, coverage says to treat it as compromised and rotate it.",
+          "url": "https://www.promptlayer.com/",
+          "source": "PromptLayer"
+        },
+        {
+          "title": "Fermion Research squeezes a 26.4B reasoning model into 4.8 GB",
+          "meta": "Fermion Research - open model release (Dec 23)",
+          "summary": "Neutrino-2 is a looped reasoning model built on Thinking Machines Lab's Inkling-2-Mini and compressed 11x; Fermion says it keeps 98.8% of the official release's accuracy across nine benchmarks and runs at up to 102.1 tokens per second on a 16 GB M5 MacBook Air. The figures are the company's own.",
+          "url": "https://fermionresearch.com/research/neutrino-2/",
+          "source": "Fermion Research"
+        },
+        {
+          "title": "MBZUAI has Claude write a transformer's weights directly, with no gradient training",
+          "meta": "MBZUAI - research paper",
+          "summary": "Researchers used Claude Opus 5.5 to synthesize all 19,936 parameters of a looped transformer in 39 minutes for $19, reporting 100% accuracy on combinatorial puzzles such as mazes and 20-disk Tower of Hanoi. It is a concrete demonstration of programming a network in weight space rather than training it.",
+          "url": "https://arxiv.org/abs/2612.41432",
+          "source": "arXiv"
+        },
+        {
+          "title": "Nvidia's Dory 2.0 4B reruns its own layers up to four times per token",
+          "meta": "Nvidia - open-weight model release (Dec 22)",
+          "summary": "Nemotron-Labs Dory 2.0 4B lets each request loop a shared 24-layer block one to four times on the same 4.12B parameters; Nvidia reports its 13-benchmark average rising from 43.3 to 58.6 and SWE-bench Verified from 47.1 to 65.5, with 44% fewer output tokens at four loops. It ships on Hugging Face in BF16, NVFP4 and GGUF formats with a 256K context.",
+          "url": "https://ai.zhiliao168.com/en/article/2026/12/nvidia-dory-2-0-4b-looped-transformer-4-loops",
+          "source": "AI Pulse"
+        },
+        {
+          "title": "Anthropic and a mathematician publish a 77-million-line Lean library of quantum topology",
+          "meta": "Anthropic - research and open-source release (Dec 23)",
+          "summary": "A guest post by quantum topologist David Jordan describes formalizing his field in Lean with Anthropic engineers, producing a public repository and a toolkit for building, testing and auditing formal mathematics at scale. Coverage puts it at 421 landmark results across roughly 77 million lines written by Claude agents.",
+          "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+          "source": "Anthropic"
+        },
+        {
+          "title": "Jensen Huang says Nvidia will become a frontier AI model company",
+          "meta": "Nvidia - company strategy (interview released Dec 22)",
+          "summary": "Nvidia's chief executive said the company intends to become a frontier AI model developer, building models as well as the hardware that trains them. That would put the main chip supplier in direct competition with the labs that buy from it.",
+          "url": "https://malpass.co/top-ai-stories-2026-12-25",
+          "source": "malpass.co"
+        },
+        {
+          "title": "India opens a public consultation on how to regulate AI",
+          "meta": "India MeitY - policy (Dec 24)",
+          "summary": "The IT ministry released a consultation paper on a regulatory framework for AI on December 24, asking among other things whether India needs a dedicated AI law and covering deepfake fraud and agentic AI. Comments are open until January 31, 2027.",
+          "url": "https://www.thehindu.com/news/national/it-ministry-puts-out-ai-regulation-consultation-paper/article71853903.ece",
+          "source": "The Hindu"
+        },
+        {
+          "title": "Update: Z.ai lowers the revenue threshold in its GLM-5.4 license to $1 billion",
+          "meta": "Z.ai - open-weight license change",
+          "summary": "After opening the GLM-5.4 weights, Z.ai cut the revenue bar in the model's license to $1 billion, according to Startup Fortune via LLM Digest. Check the license terms before shipping a product on the model.",
+          "url": "https://www.llm-digest.com/daily/2026-12-25",
+          "source": "LLM Digest"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Better Stack video transcript unavailable; summary is from the description only",
+    "Page extraction was unavailable this run (TechCrunch, The Verge and Hacker News front pages could not be fetched), so top stories are drawn from search result snippets and not confirmed against full articles",
+    "Holiday news was thin: most top stories date from Dec 22-24 rather than the last 24-36 hours"
+  ]
+}
