@@ -1,0 +1,62 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Black Clover anime gets a 'Final Season'",
+          "meta": "New season - no premiere date given",
+          "summary": "Black Clover's second season ended on Saturday with an announcement that production on a 'Final Season' has been green-lit. No premiere window was stated.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Blue Box gets a third season",
+          "meta": "New season - no premiere date given",
+          "summary": "The official Blue Box website announced on Sunday that the anime will receive a third season, following the second season's final episode. No premiere window was stated.",
+          "url": "https://animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "A Tale of the Secret Saint gets a second season",
+          "meta": "New season - no premiere date given",
+          "summary": "The first season ended on Saturday with an announcement that a second season has been green-lit. A main-cast event is also set for July 11, 2027; no premiere window was stated.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Cosmic Princess Kaguya! spinoff manga Cho Kaguya Meshi! gets an anime",
+          "meta": "Anime adaptation - format and date not confirmed in the coverage seen",
+          "summary": "Staff of the Cosmic Princess Kaguya! film announced during an online live concert on Saturday that the spinoff manga Cho Kaguya Meshi! (Cosmic Meal Kaguya!) is getting an anime.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-26/cosmic-princess-kaguya-film-spinoff-manga-gets-anime/.245237",
+          "source": "Anime News Network"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "One-Punch Man season 3 part 2 gets US streaming date",
+          "meta": "January 9, 2027 - US streaming on Hulu, 6:30 AM PT, same day as the Japan premiere; English dub from February 27, 2027",
+          "summary": "Viz Media says One-Punch Man season 3 part 2 debuts January 9, 2027, coinciding with its Japanese premiere, with Hulu carrying it in the US. Dubbed episodes begin rolling out on February 27, 2027.",
+          "url": "https://animenewsnetwork.com/press-release/2026-12-27/viz-media-announces-return-of-global-anime-phenomenon-one-punch-man-with-season-3-part-2-set-for-/.245257",
+          "source": "Anime News Network (Viz Media press release)"
+        },
+        {
+          "title": "Millennium Family TV anime premieres in April 2027",
+          "meta": "April 2027 - Japan TV (TBS and 27 affiliated channels, plus BS11)",
+          "summary": "The staff for the TV anime of Sho Kasugai's Millennium Family manga revealed its first promotional video and an April 2027 premiere on TBS and affiliates. Masato Jinbo is directing at PartsCraft.",
+          "url": "https://animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
+          "source": "Anime News Network"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing and Crunchyroll News pages could not be fetched directly (page extraction backend unavailable); coverage comes from search results only, so some stories may be missing",
+    "Ghost Meets Gal! (Cardfight!! Vanguard mini anime) season 2 was reported for 2027 by Crunchyroll News, but no usable source link was returned, so it is not listed",
+    "Details of the Cosmic Princess Kaguya! spinoff anime (format, date) could not be confirmed from the full article"
+  ]
+}

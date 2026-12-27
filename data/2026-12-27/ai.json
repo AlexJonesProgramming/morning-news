@@ -1,0 +1,90 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "Someone Built Figma, but for Coding Agents",
+          "meta": "Better Stack",
+          "summary": "A look at OpenPencil, a free open-source Figma alternative that reads and writes real .fig files and is driven by Claude Code over MCP; in their round trip every instance, variable and auto layout frame survived, but OpenPencil's own save had reset 22 of 89 text layers to the kit's defaults.",
+          "url": "https://www.youtube.com/watch?v=fb1tnXO9Bow",
+          "source": "YouTube"
+        },
+        {
+          "title": "NEW: Skydive's $100 Price Just Got Awkward",
+          "meta": "Better Stack",
+          "summary": "A demo of Freefall, a free open-source voice and screen agent that controls a Mac with any model including local ones, compared with OpenSky and with OpenAI's Skydive on the $100 ChatGPT Pro plan.",
+          "url": "https://www.youtube.com/watch?v=y3iiko9AFZc",
+          "source": "YouTube"
+        },
+        {
+          "title": "ArkType Says 15x Faster Than Zod. Is It?",
+          "meta": "Better Stack",
+          "summary": "ArkType 3 and its new @ark/aot build-time precompile plugin are benchmarked against Zod on bundle size, speed and startup, with the stated catch being slower builds and a bigger bundle if you upgrade without the plugin.",
+          "url": "https://www.youtube.com/watch?v=SgeFuI7ba8c",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Ant Group releases 560B Ling-3.3-flash open weights under MIT",
+          "meta": "Ant Group (inclusionAI) - open-weight model release, Dec 25",
+          "summary": "Ling-3.3-flash is a multimodal mixture-of-experts model with about 560B total and 25B active parameters and a roughly 1M-token context, MIT licensed with no revenue cap. The FP8 weights are 566.7 GB, the official recipe targets 8 H200/B200-class GPUs, and community GGUF builds only load in a llama.cpp fork, not stock llama.cpp.",
+          "url": "https://dev.to/shivaysinghrajput/running-ling-33-flash-5667gb-of-fp8-an-8xh200-recipe-and-the-llamacpp-fork-catch-53de",
+          "source": "DEV Community"
+        },
+        {
+          "title": "OpenMOSS releases ETA-RL-27B, a robot agent trained with no human demonstrations",
+          "meta": "OpenMOSS - open-weight model release, Dec 26",
+          "summary": "The Apache 2.0 model is fine-tuned from Qwen3.8-27B purely with simulation reinforcement learning and drives robots by writing code through an MCP interface from coding harnesses such as Codex and OpenCode. OpenMOSS reports 76.00% on unseen VLABench tasks versus 23.89% for the base model; all figures are self-reported and not independently reproduced.",
+          "url": "https://huggingface.co/OpenMOSS-Team/ETA-RL-27B",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "Amazon in talks to open its store to Meta and OpenAI agents",
+          "meta": "Amazon, Meta, OpenAI - company news, Dec 26",
+          "summary": "The Financial Times reports, citing people familiar with the matter, that Amazon is discussing connecting Meta's and OpenAI's AI agents to its store, which it blocks today. No deal has been announced; The Next Web quotes CEO Andy Jassy saying talks with a couple of agent makers are pretty far along.",
+          "url": "https://ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+          "source": "Financial Times"
+        },
+        {
+          "title": "DeepMind's MultiVerse benchmark: the best agent still fails about 30% of everyday tasks",
+          "meta": "Google DeepMind - research benchmark",
+          "summary": "MultiVerse runs 12 models through replicas of Gmail, Slack and other services, and coverage puts the top agent at about 70% across 35 apps. In 29.5% of attempts agents went ahead without asking the simulated user for information they needed, which is the failure mode to design around when building agents.",
+          "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+          "source": "The Decoder"
+        },
+        {
+          "title": "Paribu says an AI-assisted attacker took $13.58 million from its hot wallet",
+          "meta": "Paribu - security incident report",
+          "summary": "The Turkish crypto exchange's preliminary report says the December 22 theft of about $13.58 million in 39 withdrawals began with a flaw in a third-party security product, and its CEO said investigators found evidence of advanced AI use without naming a tool or model. Coverage also cites a stolen GitHub session cookie and deployment keys, a reminder to treat CI and repo access as part of the wallet's attack surface.",
+          "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie",
+          "source": "ShiftDelete.Net"
+        },
+        {
+          "title": "Apple fixed 798 iOS flaws in 2026, more than double 2025, as AI speeds bug finding",
+          "meta": "Apple, Google - security",
+          "summary": "Wired reports Apple addressed 798 iOS vulnerabilities in 2026 against 356 in 2025, and Android Security Bulletins rose from 555 to 755, with AI tools credited for faster discovery. The practical effect is more frequent patch cycles for anything you ship or maintain.",
+          "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+          "source": "WIRED"
+        },
+        {
+          "title": "China to speed up rules backing use of legally obtained data for AI training",
+          "meta": "China National Data Administration - policy, Dec 25",
+          "summary": "State broadcaster CCTV reported that the National Data Administration plans to accelerate rules supporting the use of legally obtained data for AI training and inference, announced at its annual work conference in Beijing.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "Bloomberg"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Transcripts unavailable for all three Better Stack videos; summaries are from titles and descriptions only",
+    "Page extraction was unavailable this run (TechCrunch, The Verge and Hacker News front pages not checked); top stories are based on search result snippets only",
+    "The Decoder article on DeepMind's MultiVerse is paywalled; details come from secondary coverage"
+  ]
+}
