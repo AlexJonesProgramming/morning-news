@@ -1,0 +1,85 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "Anthropic's New Rust Clone Ditches Unit Tests (Rattle)",
+          "meta": "Better Stack",
+          "summary": "A look at Rattle, Anthropic's Rust-like language that will not compile until a proof shows the code meets a contract you write, with an AI agent writing the proof instead of you writing unit tests.",
+          "url": "https://www.youtube.com/watch?v=FtyFLpTJlQc",
+          "source": "YouTube"
+        },
+        {
+          "title": "AI Finally Learned When to Shut Up...",
+          "meta": "Better Stack",
+          "summary": "A hands-on test of Cohere Transcribe 2 Nano, a 568 MB open-source speech-to-text model that runs offline on a Mac at about 3x the speed of Whisper Large V3 Turbo in their test, with limits including no live streaming, no speaker names and trouble with noisy audio.",
+          "url": "https://www.youtube.com/watch?v=tPjhp8pnf08",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Google DeepMind adds cryptanalysis safeguards to Gemini Carbon and Neon",
+          "meta": "Google DeepMind - policy and model safeguards",
+          "summary": "Google is updating its Generative AI Prohibited Use Policy to explicitly ban using its models to weaken widely used cryptography, and has started rolling out safeguards on its latest Gemini models that block such requests. It says post-quantum migration, defensive security work, textbook cryptography and proof checking remain supported, but acknowledges some unnecessary refusals are possible.",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "source": "Google DeepMind"
+        },
+        {
+          "title": "AI-powered hack hits more than 50 Chinese payment firms, Caixin reports",
+          "meta": "China - security incident",
+          "summary": "Reuters, citing Caixin, reports that hackers using AI breached settlement accounts at more than 50 third-party payment firms in China, with one company losing millions of yuan. Caixin said the latest wave of attacks took place on Thursday night.",
+          "url": "https://money.usnews.com/investing/news/articles/2026-12-27/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports",
+          "source": "Reuters via U.S. News"
+        },
+        {
+          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+          "meta": "Singapore - legal, chip export enforcement",
+          "summary": "The Associated Press reports that Singapore has charged Megaspeed over alleged illegal transfers of Nvidia AI chips. Only the headline was available at run time, so details of the charges are not included here.",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "source": "NPR (AP)"
+        },
+        {
+          "title": "MiniMax says its M4 model laid out a 55nm AI accelerator using Chinese EDA tools",
+          "meta": "MiniMax - research claim",
+          "summary": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm chip for the attention step in large language models, and claims a 7.86x efficiency edge. The design has only been tested on FPGAs so far, and the figures are the company's own.",
+          "url": "https://gazewire.com/technology-innovation/semiconductors/minimax-claims-7-86x-efficiency-edge-for-chinese-designed-ai-accelerator",
+          "source": "Gazewire"
+        },
+        {
+          "title": "Musk says Grok 4.8 will use a 1.8-trillion-parameter looped model, with a 3.6T model in training",
+          "meta": "xAI - model announcement",
+          "summary": "Elon Musk said Grok 4.8 will use a 1.8-trillion-parameter looped model after it outperformed an earlier version in internal tests, with a beta expected shortly after Christmas. He said training has begun on a larger 3.6T model and will take around 20 days.",
+          "url": "https://www.livemint.com/technology/elon-musk-reveals-grok-4-8-upgrade-and-new-3-6t-ai-model-says-training-will-take-around-20-days-11798381880699.html",
+          "source": "LiveMint"
+        },
+        {
+          "title": "SK Hynix starts early mass production of 32GB HBM4E memory for AI systems",
+          "meta": "SK Hynix - hardware",
+          "summary": "SK Hynix announced on December 27 that it has begun early mass production of HBM4E, its next-generation DRAM for AI systems, starting with an 8-high 32GB stack. Early output will supply production-grade units to multiple global customers.",
+          "url": "https://www.unite.ai/sk-hynix-starts-early-mass-production-of-32gb-hbm4e-for-ai-systems/",
+          "source": "Unite.AI"
+        },
+        {
+          "title": "SLAI and AutoKernel introduce Orion, an optimization solver that does not use LLMs",
+          "meta": "Shenzhen Loop Area Institute and AutoKernel - research release",
+          "summary": "The team says Orion handles linear, quadratic, discrete, continuous and nonlinear optimization problems and outperforms the best commercial software on 1,200 held-out problems. The results are self-reported and the commercial solvers compared against are not named; a demo is available for operations research experts.",
+          "url": "https://marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel",
+          "source": "MarkTechPost"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run (extract backend error), so all items are based on search result snippets only; TechCrunch AI, Hacker News front page and Hugging Face blog could not be checked",
+    "Transcripts were unavailable for all Better Stack videos",
+    "No new videos listed from Two Minute Papers or AI Engineer; the pre-run output does not say whether those feeds were checked successfully",
+    "A YouTube short claimed the AI chip export bill took effect without Trump's signature; this could not be confirmed from a reliable outlet and was left out",
+    "Better Stack's 'Someone Built Figma, but for Coding Agents' was listed again but omitted because it was already reported"
+  ]
+}
