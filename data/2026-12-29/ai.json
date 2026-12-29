@@ -1,0 +1,91 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "OpenAI's New Models Are Getting Ridiculous",
+          "meta": "Better Stack",
+          "summary": "A run-through of OpenAI's Voyager demos for GPT-Ada, including a processor design that boots Linux, a JavaScript engine one engineer built in two days, and a car body with 9.3% less drag, plus who can get access.",
+          "url": "https://www.youtube.com/watch?v=DetLmMANpW8",
+          "source": "YouTube"
+        },
+        {
+          "title": "Claude in January vs December (Same Prompt)",
+          "meta": "Better Stack",
+          "summary": "Claude Opus 4.5, Opus 5 and Opus 5.6 each get 7 hours, a cloud GPU and Blender to rebuild Hamilton's Silverstone 2022 overtake in 3D, and the three films are compared side by side; the Opus 5.6 run cost $403 at API prices.",
+          "url": "https://www.youtube.com/watch?v=MN0w_7LUGec",
+          "source": "YouTube"
+        },
+        {
+          "title": "This Font Underlines AI Slop",
+          "meta": "Better Stack",
+          "summary": "A look at Slop Sans, a font that underlines AI-sounding text as you type, and Geist Mono Highlight, a font that syntax highlights code, both working without any JavaScript, including how fonts can run rules and whether that is safe.",
+          "url": "https://www.youtube.com/watch?v=S16NiG5y6sw",
+          "source": "YouTube"
+        },
+        {
+          "title": "AI Engineer Rewind 2026 — 24 Hours of the Best AI Engineering Talks of the Year",
+          "meta": "AI Engineer",
+          "summary": "Announcement of a 24-hour live watch party of prerecorded 2026 AI Engineer talks, counting down to the most-watched one, running from December 31 at 12:00 AM Pacific to January 1 at 12:00 AM Pacific.",
+          "url": "https://www.youtube.com/watch?v=86bbfbOkC_Y",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Anthropic removes undisclosed device-scanning module from Claude Desktop",
+          "meta": "Anthropic - privacy / product",
+          "summary": "Anthropic disabled a device-fingerprinting module called Umber Finch in Claude Desktop for Windows and macOS after a researcher uncovered it. Reports say the test ran December 15 to 27 on fewer than 10 percent of Free, Pro, Max and Ultra desktop accounts and was meant to detect bulk-created resold accounts.",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+          "source": "BleepingComputer"
+        },
+        {
+          "title": "Mistral discloses breach of Vibe coding sandboxes",
+          "meta": "Mistral AI - security incident",
+          "summary": "Mistral told customers an intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. If you used Vibe then, other coverage says notified customers should rotate any secrets that were in those sandboxes.",
+          "url": "https://www.securityweek.com/",
+          "source": "SecurityWeek"
+        },
+        {
+          "title": "Ant's inclusionAI releases weights for LLaDA3.0-Live, a full-duplex voice model",
+          "meta": "Ant Group - open-weights release",
+          "summary": "Weights for the Mandarin and English speech-to-speech model, which can listen while speaking and handle interruptions, appeared on Hugging Face on December 28; its Thinker has 7.9B parameters with 1.3B active. It is self-host only, the benchmark figures are vendor-reported, and the code is Apache 2.0 while the weights list no license.",
+          "url": "https://superpowerdaily.com/posts/ant-s-inclusionai-publishes-a-downloadable-voice-model-that-listens-while-speaking",
+          "source": "Superpower Daily"
+        },
+        {
+          "title": "Sand AI open-sources its 482B MAGI-2 audio-video model",
+          "meta": "Sand AI - open-weights release",
+          "summary": "Sand AI published ungated weights and inference code on December 28 for MAGI-2, a joint audio-video generation model with 482B total and about 27B active parameters that outputs 540p and 720p. It uses a custom community license rather than Apache or MIT, so check the terms before building on it.",
+          "url": "https://newaimodels.org/open-weight-ai-models",
+          "source": "New AI Models"
+        },
+        {
+          "title": "Reflection says quantized Beam runs on half the Nvidia GPUs",
+          "meta": "Reflection AI / Nvidia - open-weights update",
+          "summary": "FP8 and NVFP4 versions of Reflection's 501B open-weight Beam model are reported to serve the full 1M-token context on four Nvidia B300 GPUs instead of eight while keeping about 99% of benchmark scores, with a drafter that makes generation 2 to 3 times faster per user.",
+          "url": "https://daily.rclabs.in/day/2026-12-28",
+          "source": "AI Daily by rclabs (citing The Next Web)"
+        },
+        {
+          "title": "Tencent Hunyuan releases HyDeNovo-1.0 weights for protein design",
+          "meta": "Tencent - open-weights release",
+          "summary": "Tencent's Hyra team announced HyDeNovo-1.0 on December 28, an all-atom biomolecular sequence and structure design model with about 471M core parameters. Weights are downloadable from a GitHub release in an MIT-licensed repo, with no hosted API.",
+          "url": "https://newaimodels.org/open-weight-ai-models",
+          "source": "New AI Models"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so stories are based on search result snippets only; TechCrunch, The Verge, Hacker News and company blogs could not be read directly",
+    "Mistral Vibe breach: no direct article link was retrievable, so the item links to the SecurityWeek front page where the headline appeared",
+    "Kakao's Hearts AI agent closed beta in KakaoTalk (December 29) was seen in search results but without a usable source link, so it is not included",
+    "All four video transcripts were unavailable; video summaries are from titles and descriptions only"
+  ]
+}

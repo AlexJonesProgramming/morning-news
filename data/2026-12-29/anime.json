@@ -1,0 +1,55 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Gridman Universe announces 'Next Gridman Project' anime",
+          "meta": "New anime project - no format or premiere window given",
+          "summary": "A new Gridman anime titled Next Gridman Project was announced at the ULTRAMAN x GRIDMAN Special Night Dream Hero Show event, with an announcement video and concept visual. Okamoto (Mecha-Ude) directs at TriF Studio; ANN dates the announcement to Monday, while MyAnimeList says Sunday.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-28/gridman-universe-announces-next-gridman-project-anime/.245299",
+          "source": "Anime News Network"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "Kyoto Animation's RuriDragon TV anime sets fall 2027 debut",
+          "meta": "Fall 2027 - Japan TV",
+          "summary": "The anime's official website opened Monday with a teaser video, teaser visual, main cast and staff, and a fall 2027 debut. No exact date, broadcaster or overseas streaming service has been reported.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Psyren delays episodes 11-13 to March 28",
+          "meta": "March 28, 2027 - Japan TV",
+          "summary": "The Psyren anime's official account announced Monday that episodes 11-13, the Kagetora Rescue Arc, will air together on March 28 after delays during the broadcast. The announcement notes the schedule is subject to change.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "HIDIVE to stream Tsugumi Project from January 7",
+          "meta": "January 7, 2027 - US streaming (HIDIVE); January 7 at 11:30 p.m. JST - Japan TV (Tokyo MX)",
+          "summary": "HIDIVE announced Monday that it will stream the Tsugumi Project TV anime starting January 7 in the U.S., Canada, the U.K., Ireland, Australia and New Zealand. The series debuts in Japan on Tokyo MX on January 7 at 11:30 p.m.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
+          "source": "Anime News Network"
+        },
+        {
+          "title": "Update: Monster Strike's Mera x Death streams first two episodes early on YouTube",
+          "meta": "December 29, 2026 at 8:00 p.m. JST - Japan streaming (YouTube); TV premiere January 5, 2027",
+          "summary": "The first two episodes will premiere early on the Monster Strike official YouTube channel on Tuesday at 8:00 p.m. JST, ahead of the January 5 TV premiere in Japan. Whether the early stream is viewable outside Japan was not stated.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
+          "source": "Anime News Network"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing page could not be fetched directly (extraction backend unavailable); coverage is from search results only",
+    "Crunchyroll News listing page could not be fetched directly; coverage is from search results only",
+    "Items posted on December 29 itself may be missing: search surfaced only headlines for that date"
+  ]
+}
