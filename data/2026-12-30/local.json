@@ -1,0 +1,81 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "International Art House Classics: Rocco and His Brothers (1960)",
+          "meta": "Jan 3-Jan 5, Harris Theater",
+          "summary": "A screening of the 1960 Italian film as part of a classic cinema series, with two showings listed.",
+          "url": "https://trustarts.org/production/111273/international-art-house-classics-rocco-and-his-brothers-1960",
+          "source": "Pittsburgh Cultural Trust via Steel City Cellar"
+        },
+        {
+          "title": "It's a Beautiful Day to Be You, final days at the Children's Museum",
+          "meta": "Closes January 3, 2027; open Monday-Sunday 10 am-5 pm, closed Jan 1; Children's Museum of Pittsburgh, North Side",
+          "summary": "The exhibit inspired by Mister Rogers, Daniel Tiger and Donkey Hodie closes this weekend.",
+          "url": "https://familyweekendguide.com/pittsburgh/weekend/2027-01-01",
+          "source": "Family Weekend Guide"
+        },
+        {
+          "title": "Half-price admission at Kamin Science Center, final days",
+          "meta": "Nov. 28-Jan. 3, 2027, Kamin Science Center, North Shore",
+          "summary": "Half-price general admission to the five floors of interactive exhibits runs through Sunday. The listing notes the center is closed Tuesdays from Labor Day through Memorial Day.",
+          "url": "https://familyweekendguide.com/pittsburgh/weekend/2027-01-01",
+          "source": "Family Weekend Guide"
+        },
+        {
+          "title": "Electronic House Show",
+          "meta": "Saturday, January 2, doors at 6:30pm, music starts at 7pm, Ask a punk",
+          "summary": "A house concert hosted by Emerson Voss with local musicians, DJs and visual artists, including Stephen Duchina, Amby Doosters, AKVIRA and DJ Exit Wound.",
+          "url": "https://arcane.city/events/electronic-house-show",
+          "source": "Arcane City"
+        },
+        {
+          "title": "The Gloom Room: 2nd Anniversary Soiree",
+          "meta": "Sat, Jan 2, 8 PM, Squirrel Hill Sports Bar",
+          "summary": "A free 21-and-over goth and industrial dance night marking the party's second year, with karaoke alongside the dancing.",
+          "url": "https://arcane.city/events/the-gloom-room-2nd-anniversary-soiree",
+          "source": "Arcane City via Steel City Cellar"
+        },
+        {
+          "title": "Lelantus: Pittsburgh, New Year's Edition",
+          "meta": "Saturday, January 2, 2027, 9 PM-2 AM, The Distillery Complex, 59 S 2nd St, Pittsburgh, PA 15219",
+          "summary": "The Germany-based label and event collective brings BLACK BOX b2b SESLI for an all-night set with live dancers, live painting and immersive lighting. 21 and over.",
+          "url": "https://stayhappening.com/e/lelantus-pittsburgh-%E2%80%94-new-year%E2%80%99s-edition-E2IT04IRTA4",
+          "source": "Stay Happening"
+        },
+        {
+          "title": "Inoculated City with Skeletonized, Sucker, In Country",
+          "meta": "Sun, Jan 3, 8 PM, Roboto Project",
+          "summary": "Peace punk band Inoculated City from Huntsville, Alabama headlines, joined by local acts Skeletonized, Sucker and In Country.",
+          "url": "https://arcane.city/events/inoculated-city-skeletonized-sucker-in-country",
+          "source": "Arcane City via Steel City Cellar"
+        },
+        {
+          "title": "Music Trivia with Brian Siewiorek",
+          "meta": "Mon, Jan 4, 7 PM, Spirit, Lawrenceville",
+          "summary": "A music trivia night at Spirit in Lawrenceville.",
+          "url": "https://www.spiritpgh.com/calendar/3n5jzza6h5333aj-76mcx-zmaam-34b5n-77g9f-fk3bt-nxws5-r63kx",
+          "source": "Spirit via Steel City Cellar"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run (extract backend error), so every item comes from search-result snippets only and no source page was opened to confirm details",
+    "No 'Could affect you' items: no new road, transit, utility, government or safety notice from the last 24-36 hours turned up in search, but the sources below could not be read directly",
+    "National Weather Service Pittsburgh: the search snippet showed a Special Weather Statement active on the map as of 6:34 am Dec 30, but its text and affected area could not be read",
+    "West View Borough site (westviewborough.com)",
+    "Ross Township and North Hills School District announcements",
+    "Pittsburgh Regional Transit alerts and detours pages",
+    "PennDOT District 11 advisories newer than mid-December",
+    "511PA live alerts",
+    "TribLive, WESA, Post-Gazette, WTAE, KDKA, WPXI, PublicSource current headlines",
+    "Allegheny County and City of Pittsburgh press releases",
+    "Pittsburgh Water and Pennsylvania American Water outage and boil-water pages",
+    "Pittsburgh City Paper events calendar",
+    "No North Hills or West View events were found; all events listed are in Pittsburgh"
+  ]
+}

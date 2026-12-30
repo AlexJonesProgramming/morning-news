@@ -1,0 +1,71 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "Google says an attacker copied code from two Gemini 4 models",
+          "meta": "Google - security breach",
+          "summary": "Google disclosed that on December 24 and 25 an intruder used a vulnerability involving an employee credential to get into a standalone cloud testing environment and copy code from Gemini 4 Hydrogen and Gemini 4 Carbon. Google says it blocked the access; coverage notes it reported no signs of model tampering or customer-data access and has not said whether model weights were taken.",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+          "source": "Reuters"
+        },
+        {
+          "title": "Five frontier AI CEOs set to testify before House committee on February 9",
+          "meta": "US Congress - policy",
+          "summary": "Incoming House Energy and Commerce chairman Frank Pallone announced a February 9, 2027 hearing with the CEOs of leading frontier AI companies. Reports name the heads of Anthropic, Google, Meta, OpenAI and SpaceX as having agreed to appear.",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+          "source": "House Energy and Commerce Committee Democrats"
+        },
+        {
+          "title": "Former OpenAI and Anthropic researchers allege weakened safety reviews in sworn statements",
+          "meta": "OpenAI, Anthropic, Meta - legal",
+          "summary": "Reuters examined sworn declarations from seven researchers, filed by four state attorneys general in a lawsuit seeking independent safety review before more advanced model releases, alleging the companies waived safety reviews and backtracked on commitments. OpenAI and Anthropic dispute the claims, which are untested in court.",
+          "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+          "source": "Reuters"
+        },
+        {
+          "title": "Update: Anthropic says its iOS and Android apps also carried the device-check code",
+          "meta": "Anthropic - privacy",
+          "summary": "Anthropic apologized for the hidden device check and said the desktop test ran December 15 to 27 on under 10% of personal accounts, with collected data being deleted. It also said the Claude mobile apps carried related code: the mobile test is off, but the code stays on phones until the next app update.",
+          "url": "https://wesy.ai/briefs/news/2026-12-29",
+          "source": "wesy.ai (citing The Decoder and OfficeChai)"
+        },
+        {
+          "title": "OpenBMB releases open weights for MiniCPM-o 5.5, a full-duplex multimodal model",
+          "meta": "OpenBMB - open-weights release",
+          "summary": "MiniCPM-o 5.5 is a mixture-of-experts model with about 35 billion total and 3 billion active parameters that keeps processing live audio and video while it speaks, reasons or waits on tool calls. The weights are ungated under Apache 2.0, with quantized checkpoints, six days after the hosted API launched.",
+          "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "ByteDance unveils SeedWorld, a controllable world model",
+          "meta": "ByteDance Seed - model preview",
+          "summary": "SeedWorld generates realistic interactive worlds with sound, where characters can be controlled by text, keyboard or mouse and object motion and camera viewpoint can be specified; a robotics version doubles as a simulator. The SeedWorld 1.0 preview is limited to invited enterprise partners for now.",
+          "url": "https://seed.bytedance.com/en/blog/world-model-seedworld-launch",
+          "source": "ByteDance Seed"
+        },
+        {
+          "title": "AWS previews Bedrock Managed Agents for OpenAI",
+          "meta": "AWS, OpenAI - product preview",
+          "summary": "Amazon Web Services previewed a service for long-running agents that runs the Codex agent loop inside Bedrock, with inference on Bedrock and execution in the customer's own environment. It gives teams already on AWS a managed way to run OpenAI agents without moving workloads.",
+          "url": "https://techtrendsnewsupdate.substack.com/p/tech-trends-news-update-morning-brief-af6",
+          "source": "Tech Trends News Update"
+        },
+        {
+          "title": "OpenAI tells staff revenue now comes before user growth as its IPO nears",
+          "meta": "OpenAI - company",
+          "summary": "A note from Greg Brockman seen by the Financial Times ties the shift to using computing power more efficiently. A separate briefing says the FT also reported that OpenAI missed its fourth-quarter revenue target.",
+          "url": "https://wesy.ai/briefs/news/2026-12-29",
+          "source": "wesy.ai (citing The Decoder and the Financial Times)"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run (extract backend error), so TechCrunch, The Verge and Hacker News front pages were not checked and all items are based on search result snippets rather than full articles",
+    "Better Stack video 'OpenAI's New Models Are Getting Ridiculous' was the only new channel video and was already reported yesterday, so the channels group is omitted; its transcript was also unavailable",
+    "The AWS, Anthropic mobile and OpenAI revenue items link to news briefings because the original articles (The Decoder, OfficeChai, Financial Times) did not appear in search results"
+  ]
+}
