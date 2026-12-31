@@ -1,0 +1,104 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "Landslide closes part of the East Busway, all PRT busway service detoured",
+          "meta": "Since Monday, Dec. 28; closed between 26th Street and the Port Authority Police station until at least Dec. 31",
+          "summary": "Pittsburgh Regional Transit is detouring all service on the Martin Luther King Jr. East Busway after large rocks and debris from an active landslide reached the outbound lane. WTAE reports the section will stay closed until at least Dec. 31; a reopening was not confirmed in this morning's check.",
+          "url": "https://www.wtae.com/article/landslide-martin-luther-king-jr-east-busway/74805172",
+          "source": "WTAE"
+        },
+        {
+          "title": "PRT detours 20 bus routes Downtown today for First Night",
+          "meta": "Thursday, December 31, downtown Pittsburgh",
+          "summary": "Pittsburgh Regional Transit says it will detour 20 bus routes in downtown Pittsburgh on Thursday, December 31, for the city's annual First Night festivities. The affected routes were not listed in the summary seen; check PRT before heading in.",
+          "url": "https://www.rideprt.org/newsroom/news-releases/",
+          "source": "Pittsburgh Regional Transit"
+        },
+        {
+          "title": "Allegheny County switches delinquent real estate tax collector on Jan. 1",
+          "meta": "Effective January 1, 2027, Allegheny County",
+          "summary": "County Treasurer Erica Rocchi Brusselars announced that Keystone Collections Group replaces Jordan Tax Service as the county's third-party delinquent real estate tax collector. Beginning January 1, 2027, all delinquent county real estate tax payments must be directed to Keystone.",
+          "url": "https://alleghenycountytreasurer.us/News-articles/Keystone-Collections-Contract-Announcement",
+          "source": "Allegheny County Treasurer"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Holiday Model Train Display",
+          "meta": "Saturday, January 2, 11:00 AM - 5:00 PM, Western Pennsylvania Model Railroad Museum, 5507 Lakeside Drive, Gibsonia",
+          "summary": "An HO train display of more than 5,000 square feet depicting Pittsburgh to Cumberland, Maryland in the 1950s, with a local O gauge group and the Pittsburgh Lego group as guest displays. $12 adult, $6 children.",
+          "url": "https://community.pghcitypaper.com/events?eventCategory=9618755&page=5",
+          "source": "Pittsburgh City Paper Events"
+        },
+        {
+          "title": "Jingle Bell Flock",
+          "meta": "Mon., Jan. 4, 11 a.m. and 2 p.m., National Aviary, 700 Arch St., North Side",
+          "summary": "Listed as a music event at the National Aviary, included with regular admission and open to all ages.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-31-wed-jan-6/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Three Rivers Waterkeeper presents What's in Pittsburgh's Rivers?",
+          "meta": "Wed., Jan. 6, 6-7 p.m., Carnegie Library of Pittsburgh - Allegheny, 1230 Federal St., North Side",
+          "summary": "A free talk from Three Rivers Waterkeeper at the North Side branch of the Carnegie Library.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-31-wed-jan-6/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Story Club PGH Presents: Story Slam! (Bad Habits)",
+          "meta": "Tue., Jan. 5, 7-8 p.m., City of Asylum-Alphabet City, 40 W. North Ave., North Side",
+          "summary": "Open mic storytellers share six-minute true stories on a monthly theme, hosted by comedian Alan Olifson. Free, registration required, livestream available.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-31-wed-jan-6/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Michael Caine retrospective at Row House Hollywood",
+          "meta": "Starts Sat., Jan. 2, showtimes vary, continues through Thu., Jan. 7, Row House Hollywood, 1449 Potomac Ave., Dormont",
+          "summary": "A tribute retrospective that includes Alfie, Get Carter, Dirty Rotten Scoundrels and The Dark Knight. Tickets $13.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-31-wed-jan-6/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "The Reckoning: the music of R.E.M.",
+          "meta": "Sat., Jan. 2, 7:30 p.m. - 10:30 p.m., City Winery Pittsburgh, 1627 Smallman Street, Strip District",
+          "summary": "The R.E.M. tribute band returns to City Winery for its annual holiday show. Tickets listed at $36.",
+          "url": "https://community.pghcitypaper.com/events/29162730/the-reckoning-10680fc4",
+          "source": "Pittsburgh City Paper Events"
+        },
+        {
+          "title": "50 First Jokes",
+          "meta": "Sat., Jan. 2, 8 p.m., doors at 5 p.m., Bottlerocket Social Hall, 1226 Arlington Ave., Allentown",
+          "summary": "A comedy show at Bottlerocket Social Hall. $5.",
+          "url": "https://www.pghcitypaper.com/listings/this-weeks-top-events/pittsburghs-top-events-thu-dec-31-wed-jan-6/",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "The Mocktail Mixer - Dry January Edition",
+          "meta": "Tue., Jan. 5, 6:00 p.m. - 9:00 p.m., Soldiers and Sailors Memorial Hall, 4141 Fifth Ave., Oakland",
+          "summary": "Non-alcoholic drinks from more than 25 Pittsburgh restaurants, bars and breweries, plus a marketplace of local makers and DJ music, presented by the nonprofit Teetotal Initiative. Admission $40, ages 21 and over.",
+          "url": "https://community.pghcitypaper.com/events/29162820/the-mocktail-mixer-dry-january-edition-ae140bd3",
+          "source": "Pittsburgh City Paper Events"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so every item rests on search-result summaries rather than full articles",
+    "West View Borough site (westviewborough.com) not checked",
+    "Ross Township announcements not checked",
+    "North Hills School District notices not checked",
+    "PennDOT District 11 travel advisories not checked",
+    "PRT alerts page: list of the 20 First Night detoured routes and current East Busway status not confirmed",
+    "National Weather Service warnings for Allegheny County not checked",
+    "TribLive North Hills, WESA, Post-Gazette, KDKA, WPXI and PublicSource front pages not checked directly",
+    "Utility outage and boil-water notices: search returned nothing current, not verified at the utilities",
+    "West View and North Hills event calendars (West View Hub, Patch North Hills) not checked"
+  ]
+}

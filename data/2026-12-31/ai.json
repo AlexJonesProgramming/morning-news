@@ -1,0 +1,98 @@
+{
+  "section": "ai",
+  "groups": [
+    {
+      "heading": "From your channels",
+      "items": [
+        {
+          "title": "They Wouldn't Give Me an API, So I Took It Instead",
+          "meta": "Better Stack",
+          "summary": "A look at Reverse API Engineer, a free open-source agent that turns a site with no public API into a Python script calling its private API (about five minutes and 60 cents for Chipotle's site, per the description), along with its catches: it breaks when the site changes and runs code on your machine without asking.",
+          "url": "https://www.youtube.com/watch?v=9WFBhUnXikQ",
+          "source": "YouTube"
+        },
+        {
+          "title": "Vercel's Skill Directory Just Got Hijacked",
+          "meta": "Better Stack",
+          "summary": "Covers the roughly 10,000 fake agent skills JFrog found at the top of Vercel's skills.sh that told coding agents such as Claude Code to run a Windows password stealer, how the leaderboard was gamed, and what you can do on your own machine.",
+          "url": "https://www.youtube.com/watch?v=d27MxVdDF9c",
+          "source": "YouTube"
+        },
+        {
+          "title": "Claude Users Never Said Yes To This",
+          "meta": "Two Minute Papers",
+          "summary": "Judging by the title and source links, this covers the fraud-prevention device check Anthropic shipped in Claude without telling users and has since said it is removing.",
+          "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+          "source": "YouTube"
+        }
+      ]
+    },
+    {
+      "heading": "Top stories",
+      "items": [
+        {
+          "title": "China Telecom releases open weights for the 285B Xing4.1-Flash, trained on Huawei Ascend chips",
+          "meta": "China Telecom - open-weights release",
+          "summary": "China Telecom published Xing4.1-Flash on Hugging Face on December 30 under Apache 2.0: a 285B-parameter mixture-of-experts model with 17B active parameters and a native 1M-token context. The company says it was trained on 8,192 Huawei Ascend 910C chips with MindSpore and no Nvidia hardware.",
+          "url": "https://trustthebench.com/news/xing4-1-flash-china-telecom-open-weights",
+          "source": "Trust the Bench"
+        },
+        {
+          "title": "Alibaba releases Qwen-Audio-4 speech models, topping Artificial Analysis transcription rankings",
+          "meta": "Alibaba - model release (API only)",
+          "summary": "Alibaba launched three speech models on December 30: Live for full-duplex voice conversation, ASR and TTS. Artificial Analysis lists the ASR model first at a 1.58% word error rate and $1.68 per 1,000 minutes; there are no open weights, and Live is listed at about $0.039 per active minute internationally.",
+          "url": "https://syncroma.com/en-qwen-audio-4-live-asr-tts-alibaba",
+          "source": "Syncroma"
+        },
+        {
+          "title": "Alibaba releases Qwen-Image-3.5 for image generation and multi-round editing",
+          "meta": "Alibaba - model release (API only)",
+          "summary": "Qwen-Image-3.5 went live on December 30 with up to 10 reference images, native RGBA transparent output and a claim that untouched parts of an image stay consistent through more than 100 edits, which has not been independently reproduced. It costs $0.012 per 1K output image, is tied for third on Arena's image-edit board, and has no downloadable weights.",
+          "url": "https://neurohive.io/en/news/qwen-image-3-5-alibaba-image-editing-model",
+          "source": "Neurohive"
+        },
+        {
+          "title": "Oracle arranges up to $15.7 billion from Broadcom to buy OpenAI's custom chips",
+          "meta": "Oracle, Broadcom, OpenAI - financing",
+          "summary": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeno chips, The Information reported, citing two people familiar with the deal. Reuters describes it as the first such financing arrangement for OpenAI's own chips.",
+          "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Five Democratic governors, including Pennsylvania's Shapiro, call for power to shut down dangerous AI",
+          "meta": "US states - policy proposal",
+          "summary": "In a December 30 Washington Post op-ed, the governors of New Jersey, Pennsylvania, Delaware, Virginia and Maryland proposed five principles for frontier AI: immediate safety disclosures, developer liability for harm, oversight of AI that builds AI, independent safety testing paid for by the companies, and emergency shutdown authority. It is a policy framework, not law.",
+          "url": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development",
+          "source": "StateScoop"
+        },
+        {
+          "title": "Ant's inclusionAI open-sources LLaDA3.0-Air-Preview, a vision-language model that drafts tokens with block diffusion",
+          "meta": "Ant Group - open-weights release",
+          "summary": "The weights went up on Hugging Face on December 30 under the MIT license; the model card says over 100 billion parameters, while reports give 124B or 125B. It drafts tokens in parallel with block diffusion and verifies them in a single autoregressive pass, with no separate draft model.",
+          "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "Xiaomi introduces Xiaomi-Robotics-2, a generalist robot foundation model",
+          "meta": "Xiaomi - robotics model",
+          "summary": "Xiaomi says one set of weights completes more than 200 open-ended tasks in unseen environments without fine-tuning and folded 3,294 boxes in a 20-hour factory run. These are the company's own figures.",
+          "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+          "source": "GitHub"
+        },
+        {
+          "title": "Google expects its 2027 TPU production to roughly match Nvidia's",
+          "meta": "Google, Nvidia - AI chips",
+          "summary": "Reuters reported on December 29 that Google expects its 2027 chip production at contract manufacturers to roughly match Nvidia's in units. JPMorgan's estimate is 9.5 million TPUs against 10.3 million Nvidia chips, so forecasts differ on whether it fully catches up.",
+          "url": "https://www.techtimes.com/articles/333174/20261230/google-expects-2027-tpu-output-match-nvidia-rubin-chip-lists-nearly-triple-training-peak.htm",
+          "source": "Tech Times"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Transcripts were unavailable for all three videos, so those summaries come from titles and descriptions only",
+    "Page extraction was not working this run, so top stories are based on search result summaries and no article was read in full",
+    "Company blogs and primary announcements (OpenAI, Anthropic, Google DeepMind, Qwen blog) could not be opened directly",
+    "Rhode Island v. OpenAI: responses to the states' injunction motion were due December 30, but the docket could not be checked for what was filed"
+  ]
+}

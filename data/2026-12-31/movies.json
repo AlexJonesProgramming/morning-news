@@ -1,0 +1,23 @@
+{
+  "section": "movies",
+  "groups": [
+    {
+      "heading": "Opening this weekend",
+      "items": [
+        {
+          "title": "Pendulum",
+          "meta": "January 1, 2027 - Vertical",
+          "summary": "R-rated horror thriller from Black Swan writer Mark Heyman in which a couple (Joseph Gordon-Levitt and Phoebe Dynevor) seek healing at a secluded New Mexico new-age retreat whose leader (Jacki Weaver) may be hiding something sinister.",
+          "url": "https://www.boxofficemojo.com/calendar/2027-01-01",
+          "source": "Box Office Mojo"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so everything is from search result snippets only",
+    "The Numbers release schedule changes for the week of December 28, 2026 (only the week of December 21 was visible in search)",
+    "Box Office Mojo calendar seen only in part: a second January 1 title, Run Amok, is listed but its release scale was not visible, so it is not included",
+    "Variety, The Hollywood Reporter and TheWrap release date stories from December 29-31 (no direct results; Deadline searches surfaced no new US date stories in that window)"
+  ]
+}
