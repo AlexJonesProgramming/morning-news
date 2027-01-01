@@ -1,0 +1,34 @@
+{
+  "section": "anime",
+  "groups": [
+    {
+      "heading": "New anime announced",
+      "items": [
+        {
+          "title": "Monogatari Off & Monster Season gets new episode 'Yoimonogatari: Mayoi Snail'",
+          "meta": "New episode - no release date announced",
+          "summary": "Aniplex announced on Thursday another new episode of the MONOGATARI Series: OFF & MONSTER Season anime, titled Yoimonogatari: Mayoi Snail, with a teaser trailer. The announcement followed the New Year's Eve broadcast of the Wazamonogatari: Karen Ogre special in Japan; no release date has been given.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-31/monogatari-off-and-monster-season-anime-gets-new-yoimonogatari-episode/.245351",
+          "source": "Anime News Network"
+        }
+      ]
+    },
+    {
+      "heading": "Release dates",
+      "items": [
+        {
+          "title": "Jack-of-All-Trades, Party of None season 2 debuts in July 2027",
+          "meta": "July 2027 - Japan TV premiere window (no exact date)",
+          "summary": "The anime's staff revealed that the second season will debut in July 2027, alongside a teaser visual. Hiroyuki Kanbe is again directing at animation studio42; Crunchyroll streamed the first season.",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357",
+          "source": "Anime News Network"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Anime News Network news listing could not be fetched directly (page extraction unavailable); ANN coverage is from search results for Dec 31 and Jan 1 only and may be incomplete",
+    "Crunchyroll News could not be fetched or searched",
+    "Wit Studio's original anime LONA (April premiere in Japan, HIDIVE stream) released its first four minutes; could not confirm whether the April window is newly announced, so it is not listed"
+  ]
+}

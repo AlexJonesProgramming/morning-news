@@ -1,0 +1,82 @@
+{
+  "section": "local",
+  "groups": [
+    {
+      "heading": "Could affect you",
+      "items": [
+        {
+          "title": "Lane and shoulder restrictions on Bigelow Boulevard Monday through Wednesday",
+          "meta": "Jan. 4-6, 9 a.m. to 3 p.m. each day, Route 380 (Bigelow Boulevard) between I-579 and Herron Avenue, Pittsburgh; weather permitting",
+          "summary": "Drilling work will close a shoulder on eastbound Bigelow Boulevard between I-579 and Herron Avenue and restrict a lane westbound between Herron Avenue and I-579.",
+          "url": "https://pennwatch.org/drilling-to-cause-lane-shoulder-restrictions-on-bigelow-boulevard-in-pittsburgh-jan-4-6",
+          "source": "PennWatch"
+        },
+        {
+          "title": "Overnight single-lane restrictions on the Parkway East start Monday",
+          "meta": "Weeknights 9:00 PM to 5:00 AM from Monday, Jan. 4 through mid-January, I-376 between the Squirrel Hill Tunnel and the Oakland (Exit 73B) exit; weather permitting",
+          "summary": "PennDOT says CCTV inspection work will require overnight single-lane closures on I-376 in each direction. Lane restrictions will also occur on the Squirrel Hill/Homestead (Exit 74) interchange ramps, but all ramps stay open.",
+          "url": "https://pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-east-overnight-lane--ramp-restrictions-begin-monda",
+          "source": "PennDOT District 11"
+        },
+        {
+          "title": "West Busway weekend closures for Berry Street Tunnel work begin Jan. 8",
+          "meta": "Consecutive weekends in both directions from Jan. 8 through fall 2027, West Busway at the Berry Street Tunnel",
+          "summary": "PRT says buses will use the West Busway ramps at Ingram Avenue and Chartiers Avenue to enter and exit the busway during the closures. Ingram and Sheridan station platforms will not be served, with temporary stops set up at the ramp locations.",
+          "url": "https://engage.rideprt.org/berry-street-tunnel",
+          "source": "Pittsburgh Regional Transit"
+        }
+      ]
+    },
+    {
+      "heading": "Events",
+      "items": [
+        {
+          "title": "Sound Bath",
+          "meta": "Sat., Jan. 2, 7:30 p.m., Rooted In Sound, 209 Commercial Ave, Aspinwall",
+          "summary": "A meditation session built around gongs and Himalayan singing bowls, held weekly on Thursdays and Saturdays. Admission is $35.",
+          "url": "https://community.pghcitypaper.com/events/29162312/sound-bath-d3c7347a",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "Justin Fabus and Mary Ours",
+          "meta": "Jan. 2, Crafthouse",
+          "summary": "Listed on TribLive's 2027 Pittsburgh area concert calendar. The listing seen gave no start time.",
+          "url": "https://triblive.com/aande/music/2027-pittsburgh-area-concert-calendar/",
+          "source": "TribLive"
+        },
+        {
+          "title": "Steelers Watch Party at the Pellman Electric Attic Stage",
+          "meta": "Sun., Jan. 3, 12:00 p.m. - 5:00 p.m., Sunny Days Arena at the Venue, 1701 Lincoln Highway, Suite 247, North Versailles",
+          "summary": "Free, all-ages watch party for Steelers at Titans, with doors at noon and kickoff at 1 p.m. ET. An optional all-you-can-eat tailgate buffet is $22 per person.",
+          "url": "https://community.pghcitypaper.com/events/29162966/steelers-watch-party-at-the-pellman-electric-attic-stage-7db320fe",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "PGH Tango Open House",
+          "meta": "Wednesday, January 6, 2027, 7:00 PM, Wightman School, Room 306, 5604 Solway St, Squirrel Hill",
+          "summary": "An introduction to Argentine tango with no experience or partner needed. Free for brand-new dancers, $10 for experienced dancers attending the Milonga.",
+          "url": "https://community.pghcitypaper.com/events/29162868/pgh-tango-open-house-5d20f0ad",
+          "source": "Pittsburgh City Paper"
+        },
+        {
+          "title": "REvival - A Tony! Toni! Tone! Experience",
+          "meta": "Thu., Jan. 7, 7:30 p.m. - 10:30 p.m., City Winery Pittsburgh, 1627 Smallman Street, Strip District",
+          "summary": "A three-piece tribute from Cleveland playing the R&B group's hits. Tickets are $30 and doors open at 6:00 PM.",
+          "url": "https://community.pghcitypaper.com/events/29162874/revival-a-tony-toni-tone-experience-ef437f0b",
+          "source": "Pittsburgh City Paper"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so everything comes from search result snippets only",
+    "West View Borough site (westviewborough.com) not checked",
+    "Ross Township announcements and calendar not checked",
+    "North Hills School District notices not checked",
+    "Pittsburgh Regional Transit live alerts and detours page not checked",
+    "Allegheny County and City of Pittsburgh announcements not checked directly",
+    "TribLive, WESA, Post-Gazette, WTAE, KDKA, WPXI and PublicSource local news from the last 24-36 hours not checked",
+    "Weather warnings, utility outages and boil-water notices not checked",
+    "No West View or North Hills events found; Visit Pittsburgh and venue calendars not checked"
+  ]
+}

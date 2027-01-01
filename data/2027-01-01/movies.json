@@ -1,0 +1,23 @@
+{
+  "section": "movies",
+  "groups": [
+    {
+      "heading": "Opening this weekend",
+      "items": [
+        {
+          "title": "Pendulum",
+          "meta": "Opens Friday, January 1, 2027 - Vertical Entertainment",
+          "summary": "The weekend's only new wide release, reported at 1,187 screens: a horror thriller written and directed by Mark Heyman and produced by Darren Aronofsky, with Joseph Gordon-Levitt and Phoebe Dynevor as a couple at a New Mexico retreat led by Jacki Weaver.",
+          "url": "https://www.moviesdock.com/2026/12/new-year-weekend-at-box-office-what.html",
+          "source": "MoviesDock"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    "Page extraction was unavailable this run, so nothing could be read in full; all checks relied on search-result snippets only.",
+    "Deadline, Variety, The Hollywood Reporter and TheWrap: searches returned no release date stories from the last 24-36 hours, but the sites themselves could not be opened to confirm there were none.",
+    "Box Office Mojo release schedule changes page (https://www.boxofficemojo.com/calendar/changes/) and The Numbers release schedule could not be opened.",
+    "Screendollars release changes page lists new wide dates with no announcement date visible in the snippet, so they were left out as unconfirmed for the time window: The Judgement (Carl Jackson Entertainment, 03/12/2027), The Count of Monte Cristo (Carl Jackson Entertainment, 10/06/2028), Maserati: The Brothers (Magenta Light Studios, 01/29/2027)."
+  ]
+}
